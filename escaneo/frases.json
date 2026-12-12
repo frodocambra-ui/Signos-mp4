@@ -1,0 +1,2388 @@
+{
+ "version": "2026-12-12",
+ "idioma": "lse",
+ "formato": "frases de uso diario en orden de la lengua de signos (LSE). orden_signos = nombres de palabra que existen en esta carpeta y en videos/lse/palabras/. Para reconocer rápido: tras reconocer un signo, mirar primero transiciones[signo]; inicios = signos que abren frase. palabras[].archivo = parte de esta carpeta con la plantilla. video/puntos = null (aún sin vídeo de frase escaneado).",
+ "gramatica_general": [
+  "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+  "Sujeto + objeto + verbo (SOV), sin artículos.",
+  "Lugar primero, luego lo que está allí; sin verbo «estar».",
+  "Adjetivo después del nombre; sin «ser/estar».",
+  "Posesivo (MÍO/TUYO) después del nombre.",
+  "Interrogativo al final, con cara de pregunta.",
+  "Petición: objeto + verbo, «por favor» al final.",
+  "Saludo y después la persona o la pregunta."
+ ],
+ "n_frases": 57,
+ "vocabulario": [
+  "abuelo",
+  "adios",
+  "agua",
+  "ahora",
+  "autobus",
+  "ayuda",
+  "año",
+  "beber",
+  "biblioteca",
+  "buenas-noches",
+  "buenas-tardes",
+  "buenos-dias",
+  "cita",
+  "coche",
+  "comer",
+  "comprar",
+  "conducir",
+  "cual",
+  "cuando-futuro",
+  "cuanto",
+  "deber",
+  "dentista",
+  "dolor",
+  "domingo",
+  "donde",
+  "dormir",
+  "encantar",
+  "entender",
+  "enviar",
+  "escribir",
+  "esqui",
+  "estudiante",
+  "familia",
+  "feliz",
+  "feliz-navidad",
+  "fiebre",
+  "futbol",
+  "gimnasio",
+  "gracias",
+  "gustar",
+  "hambriento",
+  "helado",
+  "hermano",
+  "hija",
+  "hola",
+  "hora",
+  "invierno",
+  "ir",
+  "jugar",
+  "leche",
+  "leer",
+  "llegar",
+  "lunes",
+  "madre",
+  "medico",
+  "mesa",
+  "metro",
+  "mi-mio",
+  "naranja",
+  "natacion",
+  "navidad",
+  "necesitar",
+  "padre",
+  "pagar",
+  "pan",
+  "pareja",
+  "pasta",
+  "pastillas",
+  "pizarra",
+  "poder",
+  "por-favor",
+  "por-que",
+  "que",
+  "que-tal",
+  "querer",
+  "quien",
+  "radiografia",
+  "regalo",
+  "rojo",
+  "sabado",
+  "salir",
+  "sed",
+  "sentar",
+  "tener",
+  "tenis",
+  "trabajar",
+  "triste",
+  "tu",
+  "turron",
+  "urgencias",
+  "venir",
+  "verano",
+  "vestido",
+  "viernes",
+  "vivir",
+  "whatsapp",
+  "yo",
+  "zumo"
+ ],
+ "inicios": [
+  "ahora",
+  "autobus",
+  "biblioteca",
+  "buenas-noches",
+  "buenas-tardes",
+  "buenos-dias",
+  "domingo",
+  "feliz-navidad",
+  "gracias",
+  "hermano",
+  "hija",
+  "hola",
+  "hora",
+  "invierno",
+  "lunes",
+  "madre",
+  "medico",
+  "mesa",
+  "navidad",
+  "padre",
+  "pagar",
+  "pizarra",
+  "regalo",
+  "sabado",
+  "tu",
+  "verano",
+  "vestido",
+  "viernes",
+  "whatsapp",
+  "yo"
+ ],
+ "transiciones": {
+  "abuelo": [
+   "venir"
+  ],
+  "agua": [
+   "querer"
+  ],
+  "ahora": [
+   "yo"
+  ],
+  "autobus": [
+   "llegar",
+   "trabajar"
+  ],
+  "ayuda": [
+   "necesitar"
+  ],
+  "año": [
+   "cuanto"
+  ],
+  "beber": [
+   "querer"
+  ],
+  "biblioteca": [
+   "donde",
+   "yo"
+  ],
+  "buenas-noches": [
+   "yo"
+  ],
+  "buenas-tardes": [
+   "que-tal"
+  ],
+  "buenos-dias": [
+   "que-tal"
+  ],
+  "cita": [
+   "tener"
+  ],
+  "coche": [
+   "conducir"
+  ],
+  "comer": [
+   "querer"
+  ],
+  "comprar": [
+   "querer"
+  ],
+  "dentista": [
+   "cita"
+  ],
+  "dolor": [
+   "medico"
+  ],
+  "domingo": [
+   "abuelo",
+   "familia"
+  ],
+  "enviar": [
+   "por-favor"
+  ],
+  "escribir": [
+   "por-favor"
+  ],
+  "esqui": [
+   "gustar"
+  ],
+  "familia": [
+   "mi-mio"
+  ],
+  "feliz-navidad": [
+   "familia"
+  ],
+  "fiebre": [
+   "pastillas"
+  ],
+  "futbol": [
+   "jugar"
+  ],
+  "gimnasio": [
+   "ir"
+  ],
+  "gracias": [
+   "adios"
+  ],
+  "helado": [
+   "querer"
+  ],
+  "hermano": [
+   "mi-mio"
+  ],
+  "hija": [
+   "mi-mio"
+  ],
+  "hola": [
+   "que-tal"
+  ],
+  "hora": [
+   "que"
+  ],
+  "invierno": [
+   "esqui"
+  ],
+  "ir": [
+   "necesitar"
+  ],
+  "leer": [
+   "gustar"
+  ],
+  "llegar": [
+   "hora"
+  ],
+  "lunes": [
+   "yo"
+  ],
+  "madre": [
+   "mi-mio"
+  ],
+  "medico": [
+   "donde",
+   "necesitar"
+  ],
+  "mesa": [
+   "leche"
+  ],
+  "metro": [
+   "ir"
+  ],
+  "mi-mio": [
+   "coche",
+   "comer",
+   "estudiante",
+   "medico",
+   "salir",
+   "tenis"
+  ],
+  "naranja": [
+   "querer"
+  ],
+  "natacion": [
+   "gustar"
+  ],
+  "navidad": [
+   "turron"
+  ],
+  "necesitar": [
+   "por-favor"
+  ],
+  "padre": [
+   "mi-mio",
+   "tu"
+  ],
+  "pagar": [
+   "cuanto"
+  ],
+  "pan": [
+   "comprar"
+  ],
+  "pareja": [
+   "mi-mio"
+  ],
+  "pasta": [
+   "encantar"
+  ],
+  "pastillas": [
+   "necesitar"
+  ],
+  "pizarra": [
+   "escribir"
+  ],
+  "querer": [
+   "cual",
+   "por-favor",
+   "que"
+  ],
+  "radiografia": [
+   "necesitar"
+  ],
+  "regalo": [
+   "gracias"
+  ],
+  "rojo": [
+   "yo"
+  ],
+  "sabado": [
+   "futbol"
+  ],
+  "sentar": [
+   "poder"
+  ],
+  "tenis": [
+   "jugar"
+  ],
+  "trabajar": [
+   "deber"
+  ],
+  "triste": [
+   "por-que"
+  ],
+  "tu": [
+   "año",
+   "beber",
+   "comer",
+   "entender",
+   "querer",
+   "quien",
+   "triste",
+   "venir",
+   "vivir"
+  ],
+  "turron": [
+   "comer"
+  ],
+  "urgencias": [
+   "ir"
+  ],
+  "venir": [
+   "cuando-futuro"
+  ],
+  "verano": [
+   "natacion"
+  ],
+  "vestido": [
+   "rojo"
+  ],
+  "viernes": [
+   "yo"
+  ],
+  "vivir": [
+   "donde"
+  ],
+  "whatsapp": [
+   "enviar"
+  ],
+  "yo": [
+   "agua",
+   "autobus",
+   "ayuda",
+   "dentista",
+   "dolor",
+   "dormir",
+   "feliz",
+   "fiebre",
+   "gimnasio",
+   "gustar",
+   "hambriento",
+   "helado",
+   "leer",
+   "metro",
+   "pan",
+   "pareja",
+   "pasta",
+   "radiografia",
+   "sed",
+   "sentar",
+   "trabajar",
+   "triste",
+   "urgencias",
+   "zumo"
+  ],
+  "zumo": [
+   "naranja"
+  ]
+ },
+ "frases": [
+  {
+   "id": "hola-que-tal",
+   "frase": "Hola, ¿qué tal?",
+   "orden_signos": [
+    "hola",
+    "que-tal"
+   ],
+   "glosa": "HOLA QUE-TAL",
+   "gramatica": "Saludo y después la persona o la pregunta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "hola",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "que-tal",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "buenos-dias-que-tal",
+   "frase": "Buenos días, ¿qué tal?",
+   "orden_signos": [
+    "buenos-dias",
+    "que-tal"
+   ],
+   "glosa": "BUENOS-DIAS QUE-TAL",
+   "gramatica": "Saludo y después la persona o la pregunta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "buenos-dias",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "que-tal",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "buenas-tardes-que-tal",
+   "frase": "Buenas tardes, ¿qué tal?",
+   "orden_signos": [
+    "buenas-tardes",
+    "que-tal"
+   ],
+   "glosa": "BUENAS-TARDES QUE-TAL",
+   "gramatica": "Saludo y después la persona o la pregunta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "buenas-tardes",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "que-tal",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "buenas-noches-yo-dormir",
+   "frase": "Buenas noches, me voy a dormir.",
+   "orden_signos": [
+    "buenas-noches",
+    "yo",
+    "dormir"
+   ],
+   "glosa": "BUENAS-NOCHES YO DORMIR",
+   "gramatica": "Saludo y después la persona o la pregunta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "buenas-noches",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "gracias-adios",
+   "frase": "Gracias, adiós.",
+   "orden_signos": [
+    "gracias",
+    "adios"
+   ],
+   "glosa": "GRACIAS ADIOS",
+   "gramatica": "Saludo y después la persona o la pregunta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "gracias",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "adios",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "regalo-gracias",
+   "frase": "Muchas gracias por el regalo.",
+   "orden_signos": [
+    "regalo",
+    "gracias"
+   ],
+   "glosa": "REGALO GRACIAS",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "regalo",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gracias",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "feliz-navidad-familia",
+   "frase": "¡Feliz Navidad, familia!",
+   "orden_signos": [
+    "feliz-navidad",
+    "familia"
+   ],
+   "glosa": "FELIZ-NAVIDAD FAMILIA",
+   "gramatica": "Saludo y después la persona o la pregunta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "feliz-navidad",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-vivir-donde",
+   "frase": "¿Dónde vives?",
+   "orden_signos": [
+    "tu",
+    "vivir",
+    "donde"
+   ],
+   "glosa": "TU VIVIR DONDE",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "preguntas",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vivir",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "donde",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-año-cuanto",
+   "frase": "¿Cuántos años tienes?",
+   "orden_signos": [
+    "tu",
+    "año",
+    "cuanto"
+   ],
+   "glosa": "TU AÑO CUANTO",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "preguntas",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "año",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cuanto",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-venir-cuando-futuro",
+   "frase": "¿Cuándo vienes?",
+   "orden_signos": [
+    "tu",
+    "venir",
+    "cuando-futuro"
+   ],
+   "glosa": "TU VENIR CUANDO-FUTURO",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "preguntas",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "venir",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cuando-futuro",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-comer-querer-que",
+   "frase": "¿Qué quieres comer?",
+   "orden_signos": [
+    "tu",
+    "comer",
+    "querer",
+    "que"
+   ],
+   "glosa": "TU COMER QUERER QUE",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "preguntas",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comer",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "querer",
+     "archivo": "q.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "que",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-beber-querer-que",
+   "frase": "¿Qué quieres beber?",
+   "orden_signos": [
+    "tu",
+    "beber",
+    "querer",
+    "que"
+   ],
+   "glosa": "TU BEBER QUERER QUE",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "preguntas",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "beber",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "querer",
+     "archivo": "q.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "que",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-querer-cual",
+   "frase": "¿Cuál quieres?",
+   "orden_signos": [
+    "tu",
+    "querer",
+    "cual"
+   ],
+   "glosa": "TU QUERER CUAL",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "preguntas",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "querer",
+     "archivo": "q.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cual",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "padre-tu-quien",
+   "frase": "¿Quién es tu padre?",
+   "orden_signos": [
+    "padre",
+    "tu",
+    "quien"
+   ],
+   "glosa": "PADRE TU QUIEN",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "preguntas",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "padre",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "quien",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hora-que",
+   "frase": "¿Qué hora es?",
+   "orden_signos": [
+    "hora",
+    "que"
+   ],
+   "glosa": "HORA QUE",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "preguntas",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "hora",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "que",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-triste-por-que",
+   "frase": "¿Por qué estás triste?",
+   "orden_signos": [
+    "tu",
+    "triste",
+    "por-que"
+   ],
+   "glosa": "TU TRISTE POR-QUE",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "preguntas",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "triste",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "por-que",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-entender",
+   "frase": "¿Me entiendes?",
+   "orden_signos": [
+    "tu",
+    "entender"
+   ],
+   "glosa": "TU ENTENDER",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "preguntas",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "entender",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-sentar-poder",
+   "frase": "¿Puedo sentarme?",
+   "orden_signos": [
+    "yo",
+    "sentar",
+    "poder"
+   ],
+   "glosa": "YO SENTAR PODER",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "preguntas",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sentar",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "poder",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "biblioteca-donde",
+   "frase": "¿Dónde está la biblioteca?",
+   "orden_signos": [
+    "biblioteca",
+    "donde"
+   ],
+   "glosa": "BIBLIOTECA DONDE",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "preguntas",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "biblioteca",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "donde",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "medico-donde",
+   "frase": "¿Dónde está el médico?",
+   "orden_signos": [
+    "medico",
+    "donde"
+   ],
+   "glosa": "MEDICO DONDE",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "preguntas",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "medico",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "donde",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-agua-querer-por-favor",
+   "frase": "Quiero agua, por favor.",
+   "orden_signos": [
+    "yo",
+    "agua",
+    "querer",
+    "por-favor"
+   ],
+   "glosa": "YO AGUA QUERER POR-FAVOR",
+   "gramatica": "Petición: objeto + verbo, «por favor» al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agua",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "querer",
+     "archivo": "q.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "por-favor",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-zumo-naranja-querer",
+   "frase": "Quiero un zumo de naranja.",
+   "orden_signos": [
+    "yo",
+    "zumo",
+    "naranja",
+    "querer"
+   ],
+   "glosa": "YO ZUMO NARANJA QUERER",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "zumo",
+     "archivo": "z.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "naranja",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "querer",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-pan-comprar-querer",
+   "frase": "Quiero comprar pan.",
+   "orden_signos": [
+    "yo",
+    "pan",
+    "comprar",
+    "querer"
+   ],
+   "glosa": "YO PAN COMPRAR QUERER",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pan",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "querer",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-hambriento",
+   "frase": "Tengo hambre.",
+   "orden_signos": [
+    "yo",
+    "hambriento"
+   ],
+   "glosa": "YO HAMBRIENTO",
+   "gramatica": "Adjetivo después del nombre; sin «ser/estar».",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "hambriento",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-sed",
+   "frase": "Tengo sed.",
+   "orden_signos": [
+    "yo",
+    "sed"
+   ],
+   "glosa": "YO SED",
+   "gramatica": "Adjetivo después del nombre; sin «ser/estar».",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sed",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-pasta-encantar",
+   "frase": "Me encanta la pasta.",
+   "orden_signos": [
+    "yo",
+    "pasta",
+    "encantar"
+   ],
+   "glosa": "YO PASTA ENCANTAR",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pasta",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "encantar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-helado-querer",
+   "frase": "Quiero un helado.",
+   "orden_signos": [
+    "yo",
+    "helado",
+    "querer"
+   ],
+   "glosa": "YO HELADO QUERER",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "helado",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "querer",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mesa-leche",
+   "frase": "La leche está en la mesa.",
+   "orden_signos": [
+    "mesa",
+    "leche"
+   ],
+   "glosa": "MESA LECHE",
+   "gramatica": "Lugar primero, luego lo que está allí; sin verbo «estar».",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "mesa",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "leche",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "navidad-turron-comer",
+   "frase": "En Navidad comemos turrón.",
+   "orden_signos": [
+    "navidad",
+    "turron",
+    "comer"
+   ],
+   "glosa": "NAVIDAD TURRON COMER",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "navidad",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "turron",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comer",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pagar-cuanto",
+   "frase": "¿Cuánto pago?",
+   "orden_signos": [
+    "pagar",
+    "cuanto"
+   ],
+   "glosa": "PAGAR CUANTO",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "pagar",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cuanto",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-dolor-medico-necesitar",
+   "frase": "Me duele, necesito un médico.",
+   "orden_signos": [
+    "yo",
+    "dolor",
+    "medico",
+    "necesitar"
+   ],
+   "glosa": "YO DOLOR MEDICO NECESITAR",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolor",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "medico",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "necesitar",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-fiebre-pastillas-necesitar",
+   "frase": "Tengo fiebre, necesito pastillas.",
+   "orden_signos": [
+    "yo",
+    "fiebre",
+    "pastillas",
+    "necesitar"
+   ],
+   "glosa": "YO FIEBRE PASTILLAS NECESITAR",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fiebre",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pastillas",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "necesitar",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "lunes-yo-dentista-cita-tener",
+   "frase": "El lunes tengo cita con el dentista.",
+   "orden_signos": [
+    "lunes",
+    "yo",
+    "dentista",
+    "cita",
+    "tener"
+   ],
+   "glosa": "LUNES YO DENTISTA CITA TENER",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "lunes",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dentista",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cita",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tener",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-urgencias-ir-necesitar",
+   "frase": "Necesito ir a urgencias.",
+   "orden_signos": [
+    "yo",
+    "urgencias",
+    "ir",
+    "necesitar"
+   ],
+   "glosa": "YO URGENCIAS IR NECESITAR",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "urgencias",
+     "archivo": "u.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ir",
+     "archivo": "i.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "necesitar",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-radiografia-necesitar",
+   "frase": "Necesito una radiografía.",
+   "orden_signos": [
+    "yo",
+    "radiografia",
+    "necesitar"
+   ],
+   "glosa": "YO RADIOGRAFIA NECESITAR",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "radiografia",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "necesitar",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-ayuda-necesitar-por-favor",
+   "frase": "Necesito ayuda, por favor.",
+   "orden_signos": [
+    "yo",
+    "ayuda",
+    "necesitar",
+    "por-favor"
+   ],
+   "glosa": "YO AYUDA NECESITAR POR-FAVOR",
+   "gramatica": "Petición: objeto + verbo, «por favor» al final.",
+   "tema": "ayuda",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ayuda",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "necesitar",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "por-favor",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "whatsapp-enviar-por-favor",
+   "frase": "Envíame un WhatsApp, por favor.",
+   "orden_signos": [
+    "whatsapp",
+    "enviar",
+    "por-favor"
+   ],
+   "glosa": "WHATSAPP ENVIAR POR-FAVOR",
+   "gramatica": "Petición: objeto + verbo, «por favor» al final.",
+   "tema": "ayuda",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "whatsapp",
+     "archivo": "w.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "enviar",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "por-favor",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pizarra-escribir-por-favor",
+   "frase": "Escribe en la pizarra, por favor.",
+   "orden_signos": [
+    "pizarra",
+    "escribir",
+    "por-favor"
+   ],
+   "glosa": "PIZARRA ESCRIBIR POR-FAVOR",
+   "gramatica": "Petición: objeto + verbo, «por favor» al final.",
+   "tema": "ayuda",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "pizarra",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escribir",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "por-favor",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "domingo-familia-mi-mio-comer",
+   "frase": "El domingo como con mi familia.",
+   "orden_signos": [
+    "domingo",
+    "familia",
+    "mi-mio",
+    "comer"
+   ],
+   "glosa": "DOMINGO FAMILIA MI-MIO COMER",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "domingo",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mi-mio",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comer",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "madre-mi-mio-medico",
+   "frase": "Mi madre es médico.",
+   "orden_signos": [
+    "madre",
+    "mi-mio",
+    "medico"
+   ],
+   "glosa": "MADRE MI-MIO MEDICO",
+   "gramatica": "Posesivo (MÍO/TUYO) después del nombre.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "madre",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mi-mio",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "medico",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hermano-mi-mio-estudiante",
+   "frase": "Mi hermano es estudiante.",
+   "orden_signos": [
+    "hermano",
+    "mi-mio",
+    "estudiante"
+   ],
+   "glosa": "HERMANO MI-MIO ESTUDIANTE",
+   "gramatica": "Posesivo (MÍO/TUYO) después del nombre.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "hermano",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mi-mio",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "estudiante",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "padre-mi-mio-coche-conducir",
+   "frase": "Mi padre conduce el coche.",
+   "orden_signos": [
+    "padre",
+    "mi-mio",
+    "coche",
+    "conducir"
+   ],
+   "glosa": "PADRE MI-MIO COCHE CONDUCIR",
+   "gramatica": "Posesivo (MÍO/TUYO) después del nombre.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "padre",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mi-mio",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "coche",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "conducir",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hija-mi-mio-tenis-jugar",
+   "frase": "Mi hija juega al tenis.",
+   "orden_signos": [
+    "hija",
+    "mi-mio",
+    "tenis",
+    "jugar"
+   ],
+   "glosa": "HIJA MI-MIO TENIS JUGAR",
+   "gramatica": "Posesivo (MÍO/TUYO) después del nombre.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "hija",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mi-mio",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tenis",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jugar",
+     "archivo": "j.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "domingo-abuelo-venir",
+   "frase": "El domingo vienen los abuelos.",
+   "orden_signos": [
+    "domingo",
+    "abuelo",
+    "venir"
+   ],
+   "glosa": "DOMINGO ABUELO VENIR",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "domingo",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "abuelo",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "venir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "viernes-yo-pareja-mi-mio-salir",
+   "frase": "El viernes salgo con mi pareja.",
+   "orden_signos": [
+    "viernes",
+    "yo",
+    "pareja",
+    "mi-mio",
+    "salir"
+   ],
+   "glosa": "VIERNES YO PAREJA MI-MIO SALIR",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "viernes",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pareja",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mi-mio",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "salir",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ahora-yo-triste",
+   "frase": "Ahora estoy triste.",
+   "orden_signos": [
+    "ahora",
+    "yo",
+    "triste"
+   ],
+   "glosa": "AHORA YO TRISTE",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "sentimientos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "ahora",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "triste",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-feliz",
+   "frase": "Estoy feliz.",
+   "orden_signos": [
+    "yo",
+    "feliz"
+   ],
+   "glosa": "YO FELIZ",
+   "gramatica": "Adjetivo después del nombre; sin «ser/estar».",
+   "tema": "sentimientos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "feliz",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "lunes-yo-autobus-trabajar",
+   "frase": "El lunes voy a trabajar en autobús.",
+   "orden_signos": [
+    "lunes",
+    "yo",
+    "autobus",
+    "trabajar"
+   ],
+   "glosa": "LUNES YO AUTOBUS TRABAJAR",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "lunes",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "autobus",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "trabajar",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-trabajar-deber",
+   "frase": "Tengo que trabajar.",
+   "orden_signos": [
+    "yo",
+    "trabajar",
+    "deber"
+   ],
+   "glosa": "YO TRABAJAR DEBER",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "trabajar",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "deber",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-metro-ir",
+   "frase": "Voy en metro.",
+   "orden_signos": [
+    "yo",
+    "metro",
+    "ir"
+   ],
+   "glosa": "YO METRO IR",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "transporte",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "metro",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ir",
+     "archivo": "i.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "autobus-llegar-hora-que",
+   "frase": "¿A qué hora llega el autobús?",
+   "orden_signos": [
+    "autobus",
+    "llegar",
+    "hora",
+    "que"
+   ],
+   "glosa": "AUTOBUS LLEGAR HORA QUE",
+   "gramatica": "Interrogativo al final, con cara de pregunta.",
+   "tema": "transporte",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "autobus",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llegar",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "hora",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "que",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "sabado-futbol-jugar",
+   "frase": "El sábado jugamos al fútbol.",
+   "orden_signos": [
+    "sabado",
+    "futbol",
+    "jugar"
+   ],
+   "glosa": "SABADO FUTBOL JUGAR",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "sabado",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "futbol",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jugar",
+     "archivo": "j.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "verano-natacion-gustar",
+   "frase": "En verano me gusta nadar.",
+   "orden_signos": [
+    "verano",
+    "natacion",
+    "gustar"
+   ],
+   "glosa": "VERANO NATACION GUSTAR",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "verano",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "natacion",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gustar",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "invierno-esqui-gustar",
+   "frase": "En invierno me gusta esquiar.",
+   "orden_signos": [
+    "invierno",
+    "esqui",
+    "gustar"
+   ],
+   "glosa": "INVIERNO ESQUI GUSTAR",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "invierno",
+     "archivo": "i.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "esqui",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gustar",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "biblioteca-yo-leer-gustar",
+   "frase": "Me gusta leer en la biblioteca.",
+   "orden_signos": [
+    "biblioteca",
+    "yo",
+    "leer",
+    "gustar"
+   ],
+   "glosa": "BIBLIOTECA YO LEER GUSTAR",
+   "gramatica": "Lugar primero, luego lo que está allí; sin verbo «estar».",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "biblioteca",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "leer",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gustar",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "lunes-yo-gimnasio-ir",
+   "frase": "El lunes voy al gimnasio.",
+   "orden_signos": [
+    "lunes",
+    "yo",
+    "gimnasio",
+    "ir"
+   ],
+   "glosa": "LUNES YO GIMNASIO IR",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "lunes",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gimnasio",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ir",
+     "archivo": "i.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "vestido-rojo-yo-gustar",
+   "frase": "Me gusta el vestido rojo.",
+   "orden_signos": [
+    "vestido",
+    "rojo",
+    "yo",
+    "gustar"
+   ],
+   "glosa": "VESTIDO ROJO YO GUSTAR",
+   "gramatica": "Adjetivo después del nombre; sin «ser/estar».",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "vestido",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "rojo",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gustar",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  }
+ ]
+}

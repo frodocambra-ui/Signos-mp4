@@ -113,5 +113,11 @@
    "sha1": "da3ae886e9d4"
   }
  ],
- "fallos": []
+ "fallos": [],
+ "frases": {
+  "archivo": "frases.json",
+  "n": 68,
+  "bytes": 48247,
+  "sha1": "81c51b548dda"
+ }
 }
