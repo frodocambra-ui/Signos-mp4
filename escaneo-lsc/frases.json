@@ -12,10 +12,14 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 68,
+ "n_frases": 118,
  "vocabulario": [
+  "a-baix",
+  "a-dalt",
   "abric",
+  "abril",
   "adeu",
+  "agost",
   "agradar",
   "atletisme",
   "basquet",
@@ -32,6 +36,7 @@
   "cervesa",
   "ciclisme",
   "cullera",
+  "desembre",
   "dijous",
   "dilluns",
   "dimarts",
@@ -41,6 +46,7 @@
   "dolor",
   "dona",
   "dormir",
+  "entendre",
   "escola",
   "esglesia",
   "esqui",
@@ -48,6 +54,7 @@
   "faldilla",
   "familia",
   "farmacia",
+  "febrer",
   "fer",
   "forquilla",
   "fred",
@@ -60,13 +67,18 @@
   "jaqueta",
   "jugar",
   "juliol",
+  "juny",
   "llet",
   "llit",
+  "maig",
   "malament",
+  "marc",
   "mare",
   "menjar",
   "natacio",
   "negre",
+  "novembre",
+  "octubre",
   "oficina",
   "ordinador",
   "pa",
@@ -79,6 +91,7 @@
   "saber",
   "saltar",
   "samarreta",
+  "setembre",
   "seure",
   "si-us-plau",
   "taula",
@@ -89,8 +102,12 @@
   "voler"
  ],
  "inicios": [
+  "a-baix",
+  "a-dalt",
   "abric",
+  "abril",
   "adeu",
+  "agost",
   "bon-dia",
   "bona-nit",
   "bona-tarda",
@@ -103,6 +120,7 @@
   "cervesa",
   "ciclisme",
   "cullera",
+  "desembre",
   "dijous",
   "dilluns",
   "dimarts",
@@ -111,11 +129,14 @@
   "diumenge",
   "dolor",
   "dona",
+  "dormir",
   "escola",
   "esglesia",
+  "explicar",
   "faldilla",
   "familia",
   "farmacia",
+  "febrer",
   "forquilla",
   "fred",
   "ganivet",
@@ -125,9 +146,16 @@
   "hospital",
   "jaqueta",
   "juliol",
+  "juny",
   "llet",
+  "llit",
+  "maig",
+  "marc",
   "mare",
+  "novembre",
+  "octubre",
   "oficina",
+  "ordinador",
   "pa",
   "pastis",
   "perdo",
@@ -135,17 +163,38 @@
   "primavera",
   "saltar",
   "samarreta",
+  "setembre",
   "taula",
   "ulleres"
  ],
  "transiciones": {
+  "a-baix": [
+   "familia",
+   "mare",
+   "seure"
+  ],
+  "a-dalt": [
+   "dormir",
+   "familia",
+   "mare"
+  ],
   "abric": [
+   "a-baix",
    "bufanda",
    "negre",
-   "vermell"
+   "vermell",
+   "voler"
+  ],
+  "abril": [
+   "primavera"
   ],
   "adeu": [
-   "bona-tarda"
+   "bona-tarda",
+   "familia",
+   "mare"
+  ],
+  "agost": [
+   "natacio"
   ],
   "atletisme": [
    "agradar",
@@ -159,11 +208,13 @@
    "mare"
   ],
   "bona-nit": [
+   "familia",
    "llit",
    "mare"
   ],
   "bona-tarda": [
-   "familia"
+   "familia",
+   "mare"
   ],
   "bossa": [
    "vermell"
@@ -182,13 +233,16 @@
    "vermell"
   ],
   "camisa": [
+   "negre",
    "vermell"
   ],
   "casa": [
    "dona",
-   "familia"
+   "familia",
+   "home"
   ],
   "cervesa": [
+   "agradar",
    "voler"
   ],
   "ciclisme": [
@@ -198,10 +252,14 @@
   "cullera": [
    "voler"
   ],
+  "desembre": [
+   "fred"
+  ],
   "dijous": [
    "basquet"
   ],
   "dilluns": [
+   "ciclisme",
    "escola"
   ],
   "dimarts": [
@@ -214,16 +272,19 @@
    "tennis"
   ],
   "dissabte": [
+   "basquet",
    "futbol"
   ],
   "diumenge": [
    "atletisme",
    "casa",
    "esqui",
+   "familia",
    "futbol",
    "tennis"
   ],
   "dolor": [
+   "farmacia",
    "hospital"
   ],
   "dona": [
@@ -232,14 +293,20 @@
   "dormir": [
    "voler"
   ],
+  "entendre": [
+   "voler"
+  ],
   "escola": [
+   "a-dalt",
    "caminar",
    "familia",
-   "mare"
+   "mare",
+   "saltar"
   ],
   "esglesia": [
    "dona",
-   "familia"
+   "familia",
+   "mare"
   ],
   "esqui": [
    "agradar",
@@ -254,17 +321,25 @@
   ],
   "familia": [
    "menjar",
+   "pastis",
    "pensar"
   ],
   "farmacia": [
-   "dona"
+   "a-baix",
+   "dona",
+   "mare",
+   "voler"
+  ],
+  "febrer": [
+   "fred"
   ],
   "forquilla": [
    "ganivet",
    "voler"
   ],
   "fred": [
-   "abric"
+   "abric",
+   "jaqueta"
   ],
   "futbol": [
    "jugar"
@@ -289,20 +364,33 @@
   ],
   "jaqueta": [
    "negre",
-   "vermell"
+   "vermell",
+   "voler"
   ],
   "juliol": [
    "natacio"
   ],
+  "juny": [
+   "natacio"
+  ],
   "llet": [
+   "agradar",
    "voler"
   ],
   "llit": [
+   "a-dalt",
    "dormir"
+  ],
+  "maig": [
+   "tennis"
+  ],
+  "marc": [
+   "caminar"
   ],
   "mare": [
    "llet",
-   "malament"
+   "malament",
+   "ordinador"
   ],
   "menjar": [
    "voler"
@@ -314,11 +402,21 @@
    "agradar",
    "voler"
   ],
+  "novembre": [
+   "fred"
+  ],
+  "octubre": [
+   "escola"
+  ],
   "oficina": [
+   "a-dalt",
+   "dona",
    "home",
    "telefon"
   ],
   "ordinador": [
+   "a-dalt",
+   "entendre",
    "saber"
   ],
   "pa": [
@@ -331,6 +429,7 @@
    "voler"
   ],
   "perdo": [
+   "entendre",
    "explicar"
   ],
   "plat": [
@@ -338,18 +437,28 @@
    "voler"
   ],
   "primavera": [
+   "agradar",
    "caminar"
   ],
   "saltar": [
    "agradar"
   ],
   "samarreta": [
+   "negre",
    "vermell"
   ],
+  "setembre": [
+   "escola"
+  ],
   "seure": [
-   "si-us-plau"
+   "si-us-plau",
+   "voler"
+  ],
+  "si-us-plau": [
+   "entendre"
   ],
   "taula": [
+   "a-baix",
    "plat"
   ],
   "telefon": [
@@ -2594,6 +2703,1586 @@
     }
    ],
    "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "a-dalt-mare",
+   "frase": "La mare és a dalt.",
+   "orden_signos": [
+    "a-dalt",
+    "mare"
+   ],
+   "glosa": "A-DALT MARE",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "a-dalt",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mare",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "a-baix-mare",
+   "frase": "La mare és a baix.",
+   "orden_signos": [
+    "a-baix",
+    "mare"
+   ],
+   "glosa": "A-BAIX MARE",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "a-baix",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mare",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "a-dalt-familia",
+   "frase": "La família és a dalt.",
+   "orden_signos": [
+    "a-dalt",
+    "familia"
+   ],
+   "glosa": "A-DALT FAMILIA",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "a-dalt",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "a-baix-familia",
+   "frase": "La família és a baix.",
+   "orden_signos": [
+    "a-baix",
+    "familia"
+   ],
+   "glosa": "A-BAIX FAMILIA",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "a-baix",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "llit-a-dalt",
+   "frase": "El llit és a dalt.",
+   "orden_signos": [
+    "llit",
+    "a-dalt"
+   ],
+   "glosa": "LLIT A-DALT",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "llit",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "a-dalt",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "taula-a-baix",
+   "frase": "La taula és a baix.",
+   "orden_signos": [
+    "taula",
+    "a-baix"
+   ],
+   "glosa": "TAULA A-BAIX",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "taula",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "a-baix",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ordinador-a-dalt",
+   "frase": "L'ordinador és a dalt.",
+   "orden_signos": [
+    "ordinador",
+    "a-dalt"
+   ],
+   "glosa": "ORDINADOR A-DALT",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "ordinador",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "a-dalt",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "abric-a-baix",
+   "frase": "L'abric és a baix.",
+   "orden_signos": [
+    "abric",
+    "a-baix"
+   ],
+   "glosa": "ABRIC A-BAIX",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "abric",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "a-baix",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "a-baix-seure-si-us-plau",
+   "frase": "Seu a baix, si us plau.",
+   "orden_signos": [
+    "a-baix",
+    "seure",
+    "si-us-plau"
+   ],
+   "glosa": "A-BAIX SEURE SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "a-baix",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "seure",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "a-dalt-dormir-voler",
+   "frase": "Vull dormir a dalt.",
+   "orden_signos": [
+    "a-dalt",
+    "dormir",
+    "voler"
+   ],
+   "glosa": "A-DALT DORMIR VOLER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "a-dalt",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "a-baix-familia-menjar",
+   "frase": "A baix, la família menja.",
+   "orden_signos": [
+    "a-baix",
+    "familia",
+    "menjar"
+   ],
+   "glosa": "A-BAIX FAMILIA MENJAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "a-baix",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "oficina-a-dalt",
+   "frase": "L'oficina és a dalt.",
+   "orden_signos": [
+    "oficina",
+    "a-dalt"
+   ],
+   "glosa": "OFICINA A-DALT",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "oficina",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "a-dalt",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "farmacia-a-baix",
+   "frase": "La farmàcia és a baix.",
+   "orden_signos": [
+    "farmacia",
+    "a-baix"
+   ],
+   "glosa": "FARMACIA A-BAIX",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "farmacia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "a-baix",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "escola-a-dalt",
+   "frase": "L'escola és a dalt.",
+   "orden_signos": [
+    "escola",
+    "a-dalt"
+   ],
+   "glosa": "ESCOLA A-DALT",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "escola",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "a-dalt",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "perdo-entendre-voler",
+   "frase": "Perdó, vull entendre-ho.",
+   "orden_signos": [
+    "perdo",
+    "entendre",
+    "voler"
+   ],
+   "glosa": "PERDO ENTENDRE VOLER",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "perdo",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "entendre",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "explicar-si-us-plau-entendre-voler",
+   "frase": "Explica-m'ho, si us plau, vull entendre-ho.",
+   "orden_signos": [
+    "explicar",
+    "si-us-plau",
+    "entendre",
+    "voler"
+   ],
+   "glosa": "EXPLICAR SI-US-PLAU ENTENDRE VOLER",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "explicar",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "entendre",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mare-ordinador-entendre",
+   "frase": "La mare entén l'ordinador.",
+   "orden_signos": [
+    "mare",
+    "ordinador",
+    "entendre"
+   ],
+   "glosa": "MARE ORDINADOR ENTENDRE",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "mare",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ordinador",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "entendre",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "febrer-fred",
+   "frase": "Al febrer fa fred.",
+   "orden_signos": [
+    "febrer",
+    "fred"
+   ],
+   "glosa": "FEBRER FRED",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "tiempo",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "febrer",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fred",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "marc-caminar-agradar",
+   "frase": "Al març m'agrada caminar.",
+   "orden_signos": [
+    "marc",
+    "caminar",
+    "agradar"
+   ],
+   "glosa": "MARC CAMINAR AGRADAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "tiempo",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "marc",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "caminar",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agradar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "abril-primavera-agradar",
+   "frase": "A l'abril m'agrada la primavera.",
+   "orden_signos": [
+    "abril",
+    "primavera",
+    "agradar"
+   ],
+   "glosa": "ABRIL PRIMAVERA AGRADAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "tiempo",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "abril",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "primavera",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agradar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maig-tennis-jugar",
+   "frase": "Al maig jugo a tennis.",
+   "orden_signos": [
+    "maig",
+    "tennis",
+    "jugar"
+   ],
+   "glosa": "MAIG TENNIS JUGAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "maig",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tennis",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jugar",
+     "archivo": "j.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "juny-natacio-fer",
+   "frase": "Al juny faig natació.",
+   "orden_signos": [
+    "juny",
+    "natacio",
+    "fer"
+   ],
+   "glosa": "JUNY NATACIO FER",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "juny",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "natacio",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "agost-natacio-fer",
+   "frase": "A l'agost faig natació.",
+   "orden_signos": [
+    "agost",
+    "natacio",
+    "fer"
+   ],
+   "glosa": "AGOST NATACIO FER",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "agost",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "natacio",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "setembre-escola",
+   "frase": "Al setembre comença l'escola.",
+   "orden_signos": [
+    "setembre",
+    "escola"
+   ],
+   "glosa": "SETEMBRE ESCOLA",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "setembre",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escola",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "octubre-escola-caminar",
+   "frase": "A l'octubre vaig a l'escola caminant.",
+   "orden_signos": [
+    "octubre",
+    "escola",
+    "caminar"
+   ],
+   "glosa": "OCTUBRE ESCOLA CAMINAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "octubre",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escola",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "caminar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "novembre-fred",
+   "frase": "Al novembre fa fred.",
+   "orden_signos": [
+    "novembre",
+    "fred"
+   ],
+   "glosa": "NOVEMBRE FRED",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "tiempo",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "novembre",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fred",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "desembre-fred-abric-voler",
+   "frase": "Al desembre fa fred: vull l'abric.",
+   "orden_signos": [
+    "desembre",
+    "fred",
+    "abric",
+    "voler"
+   ],
+   "glosa": "DESEMBRE FRED ABRIC VOLER",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "tiempo",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "desembre",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fred",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "abric",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "adeu-mare",
+   "frase": "Adéu, mare!",
+   "orden_signos": [
+    "adeu",
+    "mare"
+   ],
+   "glosa": "ADEU MARE",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "adeu",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mare",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "adeu-familia",
+   "frase": "Adéu, família!",
+   "orden_signos": [
+    "adeu",
+    "familia"
+   ],
+   "glosa": "ADEU FAMILIA",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "adeu",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bona-tarda-mare",
+   "frase": "Bona tarda, mare!",
+   "orden_signos": [
+    "bona-tarda",
+    "mare"
+   ],
+   "glosa": "BONA-TARDA MARE",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bona-tarda",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mare",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bona-nit-familia",
+   "frase": "Bona nit, família!",
+   "orden_signos": [
+    "bona-nit",
+    "familia"
+   ],
+   "glosa": "BONA-NIT FAMILIA",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bona-nit",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "farmacia-mare",
+   "frase": "La mare és a la farmàcia.",
+   "orden_signos": [
+    "farmacia",
+    "mare"
+   ],
+   "glosa": "FARMACIA MARE",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "farmacia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mare",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "esglesia-mare",
+   "frase": "La mare és a l'església.",
+   "orden_signos": [
+    "esglesia",
+    "mare"
+   ],
+   "glosa": "ESGLESIA MARE",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "esglesia",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mare",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "casa-home",
+   "frase": "L'home és a casa.",
+   "orden_signos": [
+    "casa",
+    "home"
+   ],
+   "glosa": "CASA HOME",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "home",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "oficina-dona",
+   "frase": "La dona és a l'oficina.",
+   "orden_signos": [
+    "oficina",
+    "dona"
+   ],
+   "glosa": "OFICINA DONA",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "oficina",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dona",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "casa-familia",
+   "frase": "La família és a casa.",
+   "orden_signos": [
+    "casa",
+    "familia"
+   ],
+   "glosa": "CASA FAMILIA",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cadira-seure-voler",
+   "frase": "Vull seure a la cadira.",
+   "orden_signos": [
+    "cadira",
+    "seure",
+    "voler"
+   ],
+   "glosa": "CADIRA SEURE VOLER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "cadira",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "seure",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dormir-voler",
+   "frase": "Vull dormir.",
+   "orden_signos": [
+    "dormir",
+    "voler"
+   ],
+   "glosa": "DORMIR VOLER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pa-llet-agradar",
+   "frase": "M'agrada el pa amb llet.",
+   "orden_signos": [
+    "pa",
+    "llet",
+    "agradar"
+   ],
+   "glosa": "PA LLET AGRADAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "pa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llet",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agradar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "diumenge-familia-pastis-menjar",
+   "frase": "Diumenge la família menja pastís.",
+   "orden_signos": [
+    "diumenge",
+    "familia",
+    "pastis",
+    "menjar"
+   ],
+   "glosa": "DIUMENGE FAMILIA PASTIS MENJAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "diumenge",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pastis",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "plat-forquilla-voler-si-us-plau",
+   "frase": "Vull un plat i una forquilla, si us plau.",
+   "orden_signos": [
+    "plat",
+    "forquilla",
+    "voler",
+    "si-us-plau"
+   ],
+   "glosa": "PLAT FORQUILLA VOLER SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "plat",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "forquilla",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ganivet-cullera-voler-si-us-plau",
+   "frase": "Vull un ganivet i una cullera, si us plau.",
+   "orden_signos": [
+    "ganivet",
+    "cullera",
+    "voler",
+    "si-us-plau"
+   ],
+   "glosa": "GANIVET CULLERA VOLER SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "ganivet",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cullera",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cervesa-agradar",
+   "frase": "M'agrada la cervesa.",
+   "orden_signos": [
+    "cervesa",
+    "agradar"
+   ],
+   "glosa": "CERVESA AGRADAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "cervesa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agradar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dolor-farmacia-voler",
+   "frase": "Tinc dolor: vull anar a la farmàcia.",
+   "orden_signos": [
+    "dolor",
+    "farmacia",
+    "voler"
+   ],
+   "glosa": "DOLOR FARMACIA VOLER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "dolor",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "farmacia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "fred-jaqueta-voler",
+   "frase": "Fa fred: vull la jaqueta.",
+   "orden_signos": [
+    "fred",
+    "jaqueta",
+    "voler"
+   ],
+   "glosa": "FRED JAQUETA VOLER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "fred",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jaqueta",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "samarreta-negre-agradar",
+   "frase": "M'agrada la samarreta negra.",
+   "orden_signos": [
+    "samarreta",
+    "negre",
+    "agradar"
+   ],
+   "glosa": "SAMARRETA NEGRE AGRADAR",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "samarreta",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "negre",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agradar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "camisa-negre-voler",
+   "frase": "Vull la camisa negra.",
+   "orden_signos": [
+    "camisa",
+    "negre",
+    "voler"
+   ],
+   "glosa": "CAMISA NEGRE VOLER",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "camisa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "negre",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dilluns-ciclisme-fer",
+   "frase": "Dilluns faig ciclisme.",
+   "orden_signos": [
+    "dilluns",
+    "ciclisme",
+    "fer"
+   ],
+   "glosa": "DILLUNS CICLISME FER",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "dilluns",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ciclisme",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "escola-saltar-agradar",
+   "frase": "A l'escola m'agrada saltar.",
+   "orden_signos": [
+    "escola",
+    "saltar",
+    "agradar"
+   ],
+   "glosa": "ESCOLA SALTAR AGRADAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "escola",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "saltar",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agradar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dissabte-basquet-jugar",
+   "frase": "Dissabte jugo a bàsquet.",
+   "orden_signos": [
+    "dissabte",
+    "basquet",
+    "jugar"
+   ],
+   "glosa": "DISSABTE BASQUET JUGAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "dissabte",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "basquet",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jugar",
+     "archivo": "j.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
    "video": null,
    "puntos": null
   }
