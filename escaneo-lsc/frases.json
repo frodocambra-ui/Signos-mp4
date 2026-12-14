@@ -12,7 +12,7 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 203,
+ "n_frases": 241,
  "vocabulario": [
   "a-baix",
   "a-dalt",
@@ -20,6 +20,7 @@
   "abric",
   "abril",
   "adeu",
+  "aeroport",
   "agost",
   "agradar",
   "ajudar",
@@ -27,26 +28,37 @@
   "altra-vegada",
   "amic",
   "anar",
+  "arbre",
   "atletisme",
   "aviat",
+  "avui",
   "basquet",
   "biblioteca",
+  "boca",
   "bon-dia",
   "bona-nit",
   "bona-tarda",
   "bossa",
+  "botes",
+  "brac",
   "bufanda",
   "cadira",
+  "cama",
   "caminar",
   "camio",
   "camisa",
   "cansat",
   "casa",
+  "ceba",
   "cervesa",
   "ciclisme",
+  "classe",
+  "coll",
   "com-estas",
   "company",
   "content",
+  "cortina",
+  "cotxe",
   "cullera",
   "de-res",
   "dema",
@@ -56,14 +68,22 @@
   "dimarts",
   "dimecres",
   "dissabte",
+  "dit",
   "diumenge",
   "dolor",
   "dona",
   "dormir",
+  "dormitori",
+  "ensenyar",
   "entendre",
+  "entrepa",
+  "escala",
   "escola",
+  "escriure",
   "esglesia",
+  "esquena",
   "esqui",
+  "estiu",
   "estudiar",
   "explicar",
   "faldilla",
@@ -74,6 +94,7 @@
   "fer-falta",
   "fill",
   "fins",
+  "flor",
   "forquilla",
   "fred",
   "futbol",
@@ -81,6 +102,9 @@
   "gener",
   "germa",
   "gracies",
+  "gran",
+  "grip",
+  "guants",
   "hivern",
   "hola",
   "home",
@@ -89,17 +113,24 @@
   "jugar",
   "juliol",
   "juny",
+  "llapis",
   "llet",
   "llit",
   "maig",
   "malalt",
   "malament",
+  "mar",
   "marc",
   "mare",
   "menjar",
+  "metge",
+  "migdia",
   "molt-de-gust",
+  "muntanya",
+  "nado",
   "natacio",
   "negre",
+  "nena",
   "no",
   "nom",
   "nosaltres",
@@ -109,16 +140,25 @@
   "on",
   "ordinador",
   "pa",
+  "panxa",
   "parlar",
   "pastis",
   "pensar",
   "perdo",
+  "perdre",
+  "pernil",
+  "pitjor",
+  "pizza",
   "plat",
+  "plorar",
   "primavera",
+  "professor",
+  "pujar",
   "que",
   "quina-hora-es",
   "repetir",
   "restaurant",
+  "sabates",
   "saber",
   "saltar",
   "samarreta",
@@ -129,12 +169,17 @@
   "supermercat",
   "taula",
   "telefon",
+  "televisor",
   "tennis",
+  "tos",
   "treballar",
   "trist",
   "tu",
   "ulleres",
+  "ulls",
+  "vendre",
   "vermell",
+  "veure",
   "viure",
   "voler",
   "yo"
@@ -150,18 +195,27 @@
   "ajudar",
   "altra-vegada",
   "amic",
+  "arbre",
+  "avui",
+  "boca",
   "bon-dia",
   "bona-nit",
   "bona-tarda",
   "bossa",
+  "brac",
   "bufanda",
   "cadira",
+  "cama",
   "camio",
   "camisa",
   "casa",
+  "ceba",
   "cervesa",
   "ciclisme",
+  "classe",
   "com-estas",
+  "cortina",
+  "cotxe",
   "cullera",
   "desembre",
   "dijous",
@@ -169,12 +223,16 @@
   "dimarts",
   "dimecres",
   "dissabte",
+  "dit",
   "diumenge",
   "dolor",
   "dona",
   "dormir",
+  "dormitori",
+  "entrepa",
   "escola",
   "esglesia",
+  "estiu",
   "explicar",
   "faldilla",
   "familia",
@@ -182,6 +240,7 @@
   "febrer",
   "fer-falta",
   "fins",
+  "flor",
   "forquilla",
   "fred",
   "ganivet",
@@ -199,7 +258,10 @@
   "maig",
   "marc",
   "mare",
+  "migdia",
   "molt-de-gust",
+  "nado",
+  "nena",
   "no",
   "nosaltres",
   "novembre",
@@ -210,15 +272,20 @@
   "pa",
   "pastis",
   "perdo",
+  "pitjor",
+  "pizza",
   "plat",
   "primavera",
+  "professor",
   "que",
   "quina-hora-es",
   "repetir",
+  "sabates",
   "saltar",
   "samarreta",
   "setembre",
   "taula",
+  "televisor",
   "tu",
   "ulleres",
   "yo"
@@ -256,6 +323,9 @@
    "fins",
    "mare"
   ],
+  "aeroport": [
+   "anar"
+  ],
   "agost": [
    "natacio"
   ],
@@ -272,15 +342,24 @@
    "malalt",
    "yo"
   ],
+  "arbre": [
+   "gran"
+  ],
   "atletisme": [
    "agradar",
    "fer"
+  ],
+  "avui": [
+   "pitjor"
   ],
   "basquet": [
    "jugar"
   ],
   "biblioteca": [
    "estudiar"
+  ],
+  "boca": [
+   "dolor"
   ],
   "bon-dia": [
    "amic",
@@ -307,7 +386,14 @@
    "yo"
   ],
   "bossa": [
+   "perdre",
    "vermell"
+  ],
+  "botes": [
+   "guants"
+  ],
+  "brac": [
+   "dolor"
   ],
   "bufanda": [
    "vermell",
@@ -315,6 +401,9 @@
   ],
   "cadira": [
    "seure"
+  ],
+  "cama": [
+   "dolor"
   ],
   "caminar": [
    "agradar"
@@ -332,6 +421,9 @@
    "home",
    "viure"
   ],
+  "ceba": [
+   "agradar"
+  ],
   "cervesa": [
    "agradar",
    "voler"
@@ -339,6 +431,14 @@
   "ciclisme": [
    "atletisme",
    "fer"
+  ],
+  "classe": [
+   "ensenyar",
+   "estudiar",
+   "llapis"
+  ],
+  "coll": [
+   "dolor"
   ],
   "com-estas": [
    "amic",
@@ -349,6 +449,12 @@
   ],
   "content": [
    "gracies"
+  ],
+  "cortina": [
+   "vermell"
+  ],
+  "cotxe": [
+   "vendre"
   ],
   "cullera": [
    "voler"
@@ -379,6 +485,9 @@
    "basquet",
    "futbol"
   ],
+  "dit": [
+   "dolor"
+  ],
   "diumenge": [
    "atletisme",
    "casa",
@@ -397,9 +506,20 @@
   "dormir": [
    "voler"
   ],
+  "dormitori": [
+   "a-dalt",
+   "llit"
+  ],
   "entendre": [
    "repetir",
    "voler"
+  ],
+  "entrepa": [
+   "menjar",
+   "voler"
+  ],
+  "escala": [
+   "pujar"
   ],
   "escola": [
    "a-dalt",
@@ -414,9 +534,15 @@
    "familia",
    "mare"
   ],
+  "esquena": [
+   "dolor"
+  ],
   "esqui": [
    "agradar",
    "fer"
+  ],
+  "estiu": [
+   "mar"
   ],
   "explicar": [
    "si-us-plau"
@@ -429,6 +555,7 @@
    "adeu",
    "casa",
    "menjar",
+   "muntanya",
    "pastis",
    "pensar",
    "supermercat"
@@ -449,12 +576,16 @@
    "aviat",
    "dema"
   ],
+  "flor": [
+   "vermell"
+  ],
   "forquilla": [
    "ganivet",
    "voler"
   ],
   "fred": [
    "abric",
+   "botes",
    "jaqueta"
   ],
   "futbol": [
@@ -470,6 +601,12 @@
   "gracies": [
    "adeu",
    "de-res"
+  ],
+  "grip": [
+   "metge"
+  ],
+  "guants": [
+   "voler"
   ],
   "hivern": [
    "esqui",
@@ -501,6 +638,9 @@
   "juny": [
    "natacio"
   ],
+  "llapis": [
+   "escriure"
+  ],
   "llet": [
    "agradar",
    "voler"
@@ -511,6 +651,9 @@
   ],
   "maig": [
    "tennis"
+  ],
+  "mar": [
+   "anar"
   ],
   "marc": [
    "caminar"
@@ -523,9 +666,21 @@
   "menjar": [
    "voler"
   ],
+  "metge": [
+   "anar"
+  ],
+  "migdia": [
+   "entrepa"
+  ],
   "molt-de-gust": [
    "amic",
    "yo"
+  ],
+  "muntanya": [
+   "anar"
+  ],
+  "nado": [
+   "plorar"
   ],
   "natacio": [
    "fer"
@@ -533,6 +688,9 @@
   "negre": [
    "agradar",
    "voler"
+  ],
+  "nena": [
+   "plorar"
   ],
   "no": [
    "entendre"
@@ -564,7 +722,11 @@
   ],
   "pa": [
    "llet",
+   "pernil",
    "voler"
+  ],
+  "panxa": [
+   "dolor"
   ],
   "parlar": [
    "si-us-plau"
@@ -580,6 +742,10 @@
    "no",
    "quina-hora-es"
   ],
+  "pizza": [
+   "pernil",
+   "voler"
+  ],
   "plat": [
    "forquilla",
    "voler"
@@ -587,6 +753,9 @@
   "primavera": [
    "agradar",
    "caminar"
+  ],
+  "professor": [
+   "classe"
   ],
   "que": [
    "estudiar"
@@ -596,6 +765,9 @@
   ],
   "restaurant": [
    "treballar"
+  ],
+  "sabates": [
+   "perdre"
   ],
   "saltar": [
    "agradar"
@@ -624,6 +796,9 @@
   "telefon": [
    "parlar"
   ],
+  "televisor": [
+   "veure"
+  ],
   "tennis": [
    "jugar"
   ],
@@ -635,32 +810,49 @@
   "ulleres": [
    "vermell"
   ],
+  "ulls": [
+   "dolor"
+  ],
+  "vendre": [
+   "voler"
+  ],
   "vermell": [
    "agradar"
+  ],
+  "veure": [
+   "voler"
   ],
   "voler": [
    "si-us-plau"
   ],
   "yo": [
+   "aeroport",
    "alegre",
    "amic",
    "biblioteca",
    "cansat",
    "casa",
+   "coll",
    "company",
    "content",
+   "escala",
    "escola",
+   "esquena",
    "estudiar",
    "fill",
    "germa",
+   "grip",
    "malalt",
    "malament",
    "nom",
    "oficina",
+   "panxa",
    "restaurant",
    "sord",
+   "tos",
    "treballar",
-   "trist"
+   "trist",
+   "ulls"
   ]
  },
  "frases": [
@@ -7163,6 +7355,1184 @@
     {
      "palabra": "company",
      "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "migdia-entrepa-menjar",
+   "frase": "A migdia menjo un entrepà.",
+   "orden_signos": [
+    "migdia",
+    "entrepa",
+    "menjar"
+   ],
+   "glosa": "MIGDIA ENTREPA MENJAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "migdia",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "entrepa",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "entrepa-voler-si-us-plau",
+   "frase": "Vull un entrepà, si us plau.",
+   "orden_signos": [
+    "entrepa",
+    "voler",
+    "si-us-plau"
+   ],
+   "glosa": "ENTREPA VOLER SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "entrepa",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pizza-voler-si-us-plau",
+   "frase": "Vull una pizza, si us plau.",
+   "orden_signos": [
+    "pizza",
+    "voler",
+    "si-us-plau"
+   ],
+   "glosa": "PIZZA VOLER SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "pizza",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pizza-pernil",
+   "frase": "La pizza és de pernil.",
+   "orden_signos": [
+    "pizza",
+    "pernil"
+   ],
+   "glosa": "PIZZA PERNIL",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "pizza",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pernil",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ceba-agradar",
+   "frase": "M'agrada la ceba.",
+   "orden_signos": [
+    "ceba",
+    "agradar"
+   ],
+   "glosa": "CEBA AGRADAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "ceba",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agradar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pernil-pa",
+   "frase": "Pa amb pernil.",
+   "orden_signos": [
+    "pa",
+    "pernil"
+   ],
+   "glosa": "PA PERNIL",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "pa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pernil",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-panxa-dolor",
+   "frase": "Em fa mal la panxa.",
+   "orden_signos": [
+    "yo",
+    "panxa",
+    "dolor"
+   ],
+   "glosa": "YO PANXA DOLOR",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "panxa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolor",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-esquena-dolor",
+   "frase": "Em fa mal l'esquena.",
+   "orden_signos": [
+    "yo",
+    "esquena",
+    "dolor"
+   ],
+   "glosa": "YO ESQUENA DOLOR",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "esquena",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolor",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-coll-dolor",
+   "frase": "Em fa mal el coll.",
+   "orden_signos": [
+    "yo",
+    "coll",
+    "dolor"
+   ],
+   "glosa": "YO COLL DOLOR",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "coll",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolor",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-ulls-dolor",
+   "frase": "Em fan mal els ulls.",
+   "orden_signos": [
+    "yo",
+    "ulls",
+    "dolor"
+   ],
+   "glosa": "YO ULLS DOLOR",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ulls",
+     "archivo": "u.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolor",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-tos",
+   "frase": "Tinc tos.",
+   "orden_signos": [
+    "yo",
+    "tos"
+   ],
+   "glosa": "YO TOS",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tos",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-grip",
+   "frase": "Tinc la grip.",
+   "orden_signos": [
+    "yo",
+    "grip"
+   ],
+   "glosa": "YO GRIP",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "grip",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-grip-metge-anar",
+   "frase": "Tinc la grip: vaig al metge.",
+   "orden_signos": [
+    "yo",
+    "grip",
+    "metge",
+    "anar"
+   ],
+   "glosa": "YO GRIP METGE ANAR",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "grip",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "metge",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "nena-plorar",
+   "frase": "La nena plora.",
+   "orden_signos": [
+    "nena",
+    "plorar"
+   ],
+   "glosa": "NENA PLORAR",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "nena",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "plorar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "nado-plorar",
+   "frase": "El nadó plora.",
+   "orden_signos": [
+    "nado",
+    "plorar"
+   ],
+   "glosa": "NADO PLORAR",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "nado",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "plorar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "professor-classe-ensenyar",
+   "frase": "El professor ensenya a classe.",
+   "orden_signos": [
+    "professor",
+    "classe",
+    "ensenyar"
+   ],
+   "glosa": "PROFESSOR CLASSE ENSENYAR",
+   "gramatica": "Lloc primer, verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "professor",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "classe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ensenyar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "classe-estudiar",
+   "frase": "A classe estudio.",
+   "orden_signos": [
+    "classe",
+    "estudiar"
+   ],
+   "glosa": "CLASSE ESTUDIAR",
+   "gramatica": "Lloc primer, verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "classe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "estudiar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "classe-llapis-escriure",
+   "frase": "A classe escric amb el llapis.",
+   "orden_signos": [
+    "classe",
+    "llapis",
+    "escriure"
+   ],
+   "glosa": "CLASSE LLAPIS ESCRIURE",
+   "gramatica": "Lloc primer, verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "classe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llapis",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escriure",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "fred-botes-guants-voler",
+   "frase": "Fa fred: vull les botes i els guants.",
+   "orden_signos": [
+    "fred",
+    "botes",
+    "guants",
+    "voler"
+   ],
+   "glosa": "FRED BOTES GUANTS VOLER",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "fred",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "botes",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "guants",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "sabates-perdre",
+   "frase": "He perdut les sabates.",
+   "orden_signos": [
+    "sabates",
+    "perdre"
+   ],
+   "glosa": "SABATES PERDRE",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "sabates",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "perdre",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bossa-perdre",
+   "frase": "He perdut la bossa.",
+   "orden_signos": [
+    "bossa",
+    "perdre"
+   ],
+   "glosa": "BOSSA PERDRE",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bossa",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "perdre",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-aeroport-anar",
+   "frase": "Vaig a l'aeroport.",
+   "orden_signos": [
+    "yo",
+    "aeroport",
+    "anar"
+   ],
+   "glosa": "YO AEROPORT ANAR",
+   "gramatica": "Lloc primer, verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aeroport",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "familia-muntanya-anar",
+   "frase": "La família va a la muntanya.",
+   "orden_signos": [
+    "familia",
+    "muntanya",
+    "anar"
+   ],
+   "glosa": "FAMILIA MUNTANYA ANAR",
+   "gramatica": "Lloc primer, verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "muntanya",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "estiu-mar",
+   "frase": "A l'estiu vaig al mar.",
+   "orden_signos": [
+    "estiu",
+    "mar",
+    "anar"
+   ],
+   "glosa": "ESTIU MAR ANAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "estiu",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mar",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "televisor-veure-voler",
+   "frase": "Vull veure la televisió.",
+   "orden_signos": [
+    "televisor",
+    "veure",
+    "voler"
+   ],
+   "glosa": "TELEVISOR VEURE VOLER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "televisor",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "veure",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dormitori-a-dalt",
+   "frase": "El dormitori és a dalt.",
+   "orden_signos": [
+    "dormitori",
+    "a-dalt"
+   ],
+   "glosa": "DORMITORI A-DALT",
+   "gramatica": "Lloc primer, verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "dormitori",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "a-dalt",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dormitori-llit-dormir",
+   "frase": "Al dormitori dormo al llit.",
+   "orden_signos": [
+    "dormitori",
+    "llit",
+    "dormir"
+   ],
+   "glosa": "DORMITORI LLIT DORMIR",
+   "gramatica": "Lloc primer, verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "dormitori",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llit",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cortina-vermell",
+   "frase": "La cortina és vermella.",
+   "orden_signos": [
+    "cortina",
+    "vermell"
+   ],
+   "glosa": "CORTINA VERMELL",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "cortina",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vermell",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "arbre-gran",
+   "frase": "L'arbre és gran.",
+   "orden_signos": [
+    "arbre",
+    "gran"
+   ],
+   "glosa": "ARBRE GRAN",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "arbre",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gran",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "flor-vermell",
+   "frase": "La flor és vermella.",
+   "orden_signos": [
+    "flor",
+    "vermell"
+   ],
+   "glosa": "FLOR VERMELL",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "flor",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vermell",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-escala-pujar",
+   "frase": "Pujo l'escala.",
+   "orden_signos": [
+    "yo",
+    "escala",
+    "pujar"
+   ],
+   "glosa": "YO ESCALA PUJAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escala",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pujar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cotxe-vendre-voler",
+   "frase": "Vull vendre el cotxe.",
+   "orden_signos": [
+    "cotxe",
+    "vendre",
+    "voler"
+   ],
+   "glosa": "COTXE VENDRE VOLER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "cotxe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vendre",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dit-dolor",
+   "frase": "Em fa mal el dit.",
+   "orden_signos": [
+    "dit",
+    "dolor"
+   ],
+   "glosa": "DIT DOLOR",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "dit",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolor",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "brac-dolor",
+   "frase": "Em fa mal el braç.",
+   "orden_signos": [
+    "brac",
+    "dolor"
+   ],
+   "glosa": "BRAC DOLOR",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "brac",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolor",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cama-dolor",
+   "frase": "Em fa mal la cama.",
+   "orden_signos": [
+    "cama",
+    "dolor"
+   ],
+   "glosa": "CAMA DOLOR",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "cama",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolor",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "boca-dolor",
+   "frase": "Em fa mal la boca.",
+   "orden_signos": [
+    "boca",
+    "dolor"
+   ],
+   "glosa": "BOCA DOLOR",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "boca",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolor",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pitjor",
+   "frase": "És pitjor.",
+   "orden_signos": [
+    "pitjor"
+   ],
+   "glosa": "PITJOR",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 1,
+   "palabras": [
+    {
+     "palabra": "pitjor",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 24,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "avui-pitjor",
+   "frase": "Avui estic pitjor.",
+   "orden_signos": [
+    "avui",
+    "pitjor"
+   ],
+   "glosa": "AVUI PITJOR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "avui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pitjor",
+     "archivo": "p.json",
      "n_frames": 24
     }
    ],
