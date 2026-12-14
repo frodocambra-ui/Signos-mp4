@@ -2,7 +2,7 @@
  "version": "2026-12-13",
  "idioma": "lsc",
  "formato": "palabras con puntos (pose, mano_izq, mano_der, cara, blendshapes) por fotograma, centrados entre hombros (igual que escaneo/ de LSE)",
- "n_palabras": 439,
+ "n_palabras": 444,
  "partes": [
   {
    "archivo": "a.json",
@@ -30,9 +30,9 @@
   },
   {
    "archivo": "e.json",
-   "n": 19,
-   "bytes": 1604098,
-   "sha1": "27a35242464e"
+   "n": 20,
+   "bytes": 1685394,
+   "sha1": "097e2401d6d1"
   },
   {
    "archivo": "f.json",
@@ -42,9 +42,9 @@
   },
   {
    "archivo": "g.json",
-   "n": 14,
-   "bytes": 1130286,
-   "sha1": "4630467bde8e"
+   "n": 16,
+   "bytes": 1288922,
+   "sha1": "b64419b46ba8"
   },
   {
    "archivo": "h.json",
@@ -108,9 +108,9 @@
   },
   {
    "archivo": "t.json",
-   "n": 26,
-   "bytes": 2151110,
-   "sha1": "7a46e5d93b17"
+   "n": 28,
+   "bytes": 2310630,
+   "sha1": "f935d232370c"
   },
   {
    "archivo": "u.json",
