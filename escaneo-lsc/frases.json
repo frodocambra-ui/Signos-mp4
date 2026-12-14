@@ -12,7 +12,7 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 440,
+ "n_frases": 470,
  "vocabulario": [
   "a-baix",
   "a-dalt",
@@ -22,34 +22,47 @@
   "abans-d-ahir",
   "abric",
   "abril",
+  "aconsellar",
   "adeu",
+  "adormit",
   "aeroport",
+  "afectuos-afectuosa",
   "agafar",
   "agost",
   "agradar",
   "ahir",
   "aigua",
   "aixecar-se",
+  "aixecar-se-llevar-se",
   "ajudar",
   "al-voltant",
   "alegre",
+  "alegria",
   "alt-alta-persones-i-animals",
   "altra-persona",
   "altra-vegada",
+  "alumne-alumna",
   "amable",
   "ambulancia",
   "amic",
   "anar",
   "anar-a-buscar",
   "anar-a-visitar",
+  "anar-al-metge",
+  "aniversari-festa",
+  "ansios-ansiosa",
   "antipatic-antipatica",
   "any",
+  "apagar-llum",
+  "aplaudir-signants",
   "aprendre",
   "arbre",
+  "armari",
   "arribar",
   "arros",
   "ascensor",
   "aspiradora",
+  "assenyalar",
   "atletisme",
   "aturar-se",
   "autobus",
@@ -57,6 +70,7 @@
   "avi",
   "aviat",
   "avisar",
+  "avorriment",
   "avorrit",
   "avui",
   "baix-baixa-persona",
@@ -95,9 +109,11 @@
   "caminar",
   "camio",
   "camisa",
+  "cansament",
   "cansat",
   "car-cara",
   "carnaval",
+  "carrer",
   "carretera",
   "carta",
   "casa",
@@ -119,15 +135,21 @@
   "correu-electronic",
   "cortina",
   "cosi",
+  "cosir",
   "cotxe",
+  "covard-covarda",
   "crema-solar",
   "cuina",
   "cullera",
+  "curios-curiosa",
+  "curt-curta",
   "d-acord",
   "darrere",
   "davant",
   "de-res",
   "dema",
+  "deprimit-deprimida",
+  "desar",
   "desembre",
   "despatx",
   "despertador-vibrador",
@@ -151,17 +173,21 @@
   "dormitori",
   "dos",
   "dutxa",
+  "dutxar-se",
   "educat-educada",
   "ells",
+  "encendre-llum",
   "ensenyar",
   "entendre",
   "entrepa",
+  "enuig",
   "equipatge",
   "es-l-hora",
   "escala",
   "escola",
   "escola-d-adults",
   "escombra",
+  "escombrar",
   "escriure",
   "escuchar",
   "esglesia",
@@ -184,6 +210,7 @@
   "feina",
   "fer",
   "fer-falta",
+  "fer-un-peto",
   "festa",
   "fill",
   "finestra",
@@ -193,10 +220,12 @@
   "forn",
   "forquilla",
   "fort-forta",
+  "fosc-fosca",
   "fred",
   "fruita",
   "futbol",
   "futur",
+  "gandul-gandula",
   "ganivet",
   "garatge",
   "gasolinera",
@@ -211,6 +240,7 @@
   "gracies",
   "gran",
   "grip",
+  "gros-grossa",
   "guants",
   "guanyar",
   "guitarra",
@@ -235,6 +265,7 @@
   "lavabo",
   "lent-lenta",
   "llapis",
+  "llarg-llarga",
   "llegir",
   "lleig-lletja",
   "llet",
@@ -293,6 +324,7 @@
   "no",
   "no-saber",
   "noi",
+  "noia",
   "nom",
   "nosaltres",
   "nou",
@@ -350,8 +382,10 @@
   "portar",
   "potser",
   "present",
+  "prim-prima",
   "primavera",
   "professor",
+  "propina",
   "pujar",
   "quan",
   "quan-passat",
@@ -375,6 +409,8 @@
   "saltar",
   "samarreta",
   "segur-segura",
+  "sentiment",
+  "serios-seriosa",
   "setembre",
   "setmana",
   "seure",
@@ -384,6 +420,7 @@
   "simpatic",
   "sobre-damunt",
   "sofa",
+  "somriure",
   "sopa",
   "sopar",
   "sord",
@@ -414,6 +451,7 @@
   "trencar",
   "treure",
   "trist",
+  "tristesa",
   "trucar-per-telefon",
   "tu",
   "ulleres",
@@ -428,6 +466,7 @@
   "vendre",
   "venir",
   "vent",
+  "vergonya",
   "veritat",
   "vermell",
   "vespre",
@@ -457,10 +496,13 @@
   "ajudar",
   "altra-persona",
   "altra-vegada",
+  "alumne-alumna",
   "ambulancia",
   "amic",
+  "aniversari-festa",
   "arbre",
   "autobus",
+  "avi",
   "avui",
   "bar",
   "boca",
@@ -479,6 +521,7 @@
   "camio",
   "camisa",
   "carnaval",
+  "carrer",
   "casa",
   "ceba",
   "cervesa",
@@ -526,6 +569,7 @@
   "ganivet",
   "gat",
   "gener",
+  "germa",
   "gos",
   "got",
   "gracies",
@@ -540,6 +584,7 @@
   "juny",
   "lavabo",
   "lent-lenta",
+  "llapis",
   "llet",
   "llibre",
   "llit",
@@ -566,6 +611,7 @@
   "nit",
   "no",
   "noi",
+  "noia",
   "nosaltres",
   "novembre",
   "octubre",
@@ -597,6 +643,7 @@
   "rebedor",
   "rellotge",
   "repetir",
+  "restaurant",
   "sabates",
   "saltar",
   "samarreta",
@@ -664,6 +711,9 @@
    "fins",
    "mare"
   ],
+  "adormit": [
+   "llit"
+  ],
   "aeroport": [
    "anar"
   ],
@@ -676,15 +726,25 @@
   "aigua": [
    "voler"
   ],
+  "aixecar-se-llevar-se": [
+   "dutxar-se"
+  ],
   "ajudar": [
    "gracies",
    "si-us-plau"
+  ],
+  "alegria": [
+   "sentiment"
   ],
   "altra-persona": [
    "ajudar"
   ],
   "altra-vegada": [
    "si-us-plau"
+  ],
+  "alumne-alumna": [
+   "aconsellar",
+   "professor"
   ],
   "amable": [
    "simpatic"
@@ -699,6 +759,7 @@
    "cinema",
    "com-estas",
    "correu-electronic",
+   "deprimit-deprimida",
    "escola",
    "festa",
    "gracies",
@@ -711,8 +772,14 @@
   "anar": [
    "voler"
   ],
+  "aniversari-festa": [
+   "yo"
+  ],
   "any": [
    "yo"
+  ],
+  "apagar-llum": [
+   "dormir"
   ],
   "aprendre": [
    "voler"
@@ -720,6 +787,9 @@
   "arbre": [
    "al-voltant",
    "gran"
+  ],
+  "armari": [
+   "desar"
   ],
   "arribar": [
    "quan-passat"
@@ -745,8 +815,12 @@
    "anar"
   ],
   "avi": [
+   "afectuos-afectuosa",
    "casa",
    "visita"
+  ],
+  "avorriment": [
+   "televisor"
   ],
   "avorrit": [
    "jugar"
@@ -887,6 +961,9 @@
   "carnaval": [
    "yo"
   ],
+  "carrer": [
+   "llarg-llarga"
+  ],
   "carretera": [
    "cotxe"
   ],
@@ -900,6 +977,7 @@
    "dins-dintre",
    "dona",
    "dormir",
+   "escombrar",
    "familia",
    "fora",
    "home",
@@ -974,6 +1052,9 @@
    "simpatic",
    "veure"
   ],
+  "cosir": [
+   "ensenyar"
+  ],
   "cotxe": [
    "aturar-se",
    "car-cara",
@@ -982,6 +1063,9 @@
    "garatge",
    "parquing",
    "vendre"
+  ],
+  "covard-covarda": [
+   "no"
   ],
   "crema-solar": [
    "portar"
@@ -1008,6 +1092,9 @@
    "familia",
    "mati",
    "tranquil",
+   "yo"
+  ],
+  "deprimit-deprimida": [
    "yo"
   ],
   "desembre": [
@@ -1104,6 +1191,9 @@
   "ells": [
    "vosaltres"
   ],
+  "encendre-llum": [
+   "llibre"
+  ],
   "entendre": [
    "a-poc-a-poc",
    "repetir",
@@ -1191,6 +1281,7 @@
   ],
   "familia": [
    "adeu",
+   "aplaudir-signants",
    "carta",
    "casa",
    "centre-comercial",
@@ -1228,6 +1319,9 @@
   "fer-falta": [
    "ajudar"
   ],
+  "fer-un-peto": [
+   "somriure"
+  ],
   "festa": [
    "amic",
    "anar",
@@ -1250,6 +1344,9 @@
   "forquilla": [
    "ganivet",
    "voler"
+  ],
+  "fosc-fosca": [
+   "yo"
   ],
   "fred": [
    "abric",
@@ -1286,13 +1383,16 @@
    "fred"
   ],
   "germa": [
-   "casa"
+   "casa",
+   "enuig",
+   "gandul-gandula"
   ],
   "gorra": [
    "ulleres-de-sol"
   ],
   "gos": [
-   "casa"
+   "casa",
+   "gros-grossa"
   ],
   "got": [
    "buit-buida"
@@ -1389,6 +1489,7 @@
    "parlar"
   ],
   "llapis": [
+   "curt-curta",
    "escola",
    "escriure"
   ],
@@ -1442,7 +1543,8 @@
    "llet",
    "malament",
    "ordinador",
-   "pare"
+   "pare",
+   "yo"
   ],
   "mareig": [
    "vomit"
@@ -1547,6 +1649,7 @@
    "voler"
   ],
   "nen": [
+   "adormit",
    "avorrit",
    "casa",
    "escola",
@@ -1555,7 +1658,9 @@
    "petit-petita"
   ],
   "nena": [
+   "curios-curiosa",
    "plorar",
+   "tristesa",
    "valent-valenta"
   ],
   "nervios": [
@@ -1570,6 +1675,7 @@
   ],
   "nit": [
    "farmacia",
+   "fosc-fosca",
    "lluna",
    "poble",
    "yo"
@@ -1582,7 +1688,11 @@
    "signar"
   ],
   "noi": [
+   "covard-covarda",
    "timid-timida"
+  ],
+  "noia": [
+   "prim-prima"
   ],
   "nom": [
    "yo"
@@ -1757,13 +1867,22 @@
   "present": [
    "yo"
   ],
+  "prim-prima": [
+   "simpatic"
+  ],
   "primavera": [
    "agradar",
    "caminar"
   ],
   "professor": [
+   "alumne-alumna",
+   "assenyalar",
    "classe",
-   "llibre"
+   "llibre",
+   "serios-seriosa"
+  ],
+  "propina": [
+   "pagar"
   ],
   "quant": [
    "pagar"
@@ -1792,7 +1911,8 @@
   "restaurant": [
    "haver-hi",
    "sopar",
-   "treballar"
+   "treballar",
+   "yo"
   ],
   "sabates": [
    "perdre"
@@ -1918,6 +2038,9 @@
   "treure": [
    "voler"
   ],
+  "tristesa": [
+   "plorar"
+  ],
   "tu": [
    "ajudar",
    "arribar",
@@ -1970,7 +2093,8 @@
   ],
   "vespre": [
    "familia",
-   "sopa"
+   "sopa",
+   "yo"
   ],
   "veure": [
    "voler"
@@ -2004,15 +2128,24 @@
   ],
   "yo": [
    "aeroport",
+   "aixecar-se-llevar-se",
+   "ajudar",
    "alegre",
+   "alegria",
    "amic",
+   "anar-al-metge",
+   "ansios-ansiosa",
+   "apagar-llum",
+   "armari",
    "ascensor",
    "aspiradora",
    "avi",
+   "avorriment",
    "bar",
    "biblioteca",
    "cafe",
    "cafeteria",
+   "cansament",
    "cansat",
    "casa",
    "catala",
@@ -2023,10 +2156,12 @@
    "company",
    "content",
    "cosi",
+   "cosir",
    "despatx",
    "detergent",
    "diari",
    "dutxa",
+   "encendre-llum",
    "escala",
    "escola",
    "escola-d-adults",
@@ -2037,6 +2172,7 @@
    "estudiar",
    "familia",
    "febre",
+   "fer-un-peto",
    "fill",
    "futbol",
    "germa",
@@ -2063,6 +2199,7 @@
    "pa",
    "panxa",
    "parada-d-autobus",
+   "propina",
    "restaurant",
    "sord",
    "telefon",
@@ -2076,6 +2213,7 @@
    "tu",
    "ulls",
    "universitat",
+   "vergonya",
    "viatge"
   ]
  },
@@ -17531,6 +17669,1032 @@
     {
      "palabra": "portar",
      "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mati-yo-aixecar-se-llevar-se-dutxar-se",
+   "frase": "Al matí m'aixeco i em dutxo.",
+   "orden_signos": [
+    "mati",
+    "yo",
+    "aixecar-se-llevar-se",
+    "dutxar-se"
+   ],
+   "glosa": "MATI YO AIXECAR-SE-LLEVAR-SE DUTXAR-SE",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "mati",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aixecar-se-llevar-se",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dutxar-se",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "nit-fosc-fosca-yo-llum-apagar-llum-dormir",
+   "frase": "A la nit, quan és fosc, apago el llum i dormo.",
+   "orden_signos": [
+    "nit",
+    "fosc-fosca",
+    "yo",
+    "apagar-llum",
+    "dormir"
+   ],
+   "glosa": "NIT FOSC-FOSCA YO APAGAR-LLUM DORMIR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "nit",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fosc-fosca",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "apagar-llum",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "vespre-yo-llum-encendre-llum-llibre-llegir",
+   "frase": "Al vespre encenc el llum i llegeixo un llibre.",
+   "orden_signos": [
+    "vespre",
+    "yo",
+    "encendre-llum",
+    "llibre",
+    "llegir"
+   ],
+   "glosa": "VESPRE YO ENCENDRE-LLUM LLIBRE LLEGIR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "vespre",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "encendre-llum",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llibre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llegir",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-casa-escombrar",
+   "frase": "Escombro la casa.",
+   "orden_signos": [
+    "yo",
+    "casa",
+    "escombrar"
+   ],
+   "glosa": "YO CASA ESCOMBRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escombrar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mare-yo-cosir-ensenyar",
+   "frase": "La mare m'ensenya a cosir.",
+   "orden_signos": [
+    "mare",
+    "yo",
+    "cosir",
+    "ensenyar"
+   ],
+   "glosa": "MARE YO COSIR ENSENYAR",
+   "gramatica": "Subjecte (jo) per assenyalament, sense signe propi; verb al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "mare",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cosir",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ensenyar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "professor-alumne-alumna-aconsellar",
+   "frase": "El professor aconsella l'alumne.",
+   "orden_signos": [
+    "professor",
+    "alumne-alumna",
+    "aconsellar"
+   ],
+   "glosa": "PROFESSOR ALUMNE-ALUMNA ACONSELLAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "professor",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "alumne-alumna",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aconsellar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "alumne-alumna-professor-assenyalar",
+   "frase": "L'alumne assenyala el professor.",
+   "orden_signos": [
+    "alumne-alumna",
+    "professor",
+    "assenyalar"
+   ],
+   "glosa": "ALUMNE-ALUMNA PROFESSOR ASSENYALAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "alumne-alumna",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "professor",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "assenyalar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "aniversari-festa-yo-familia-aplaudir-signants",
+   "frase": "A la festa d'aniversari la família aplaudeix.",
+   "orden_signos": [
+    "aniversari-festa",
+    "yo",
+    "familia",
+    "aplaudir-signants"
+   ],
+   "glosa": "ANIVERSARI-FESTA YO FAMILIA APLAUDIR-SIGNANTS",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "aniversari-festa",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aplaudir-signants",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mare-yo-fer-un-peto-somriure",
+   "frase": "La mare em fa un petó i somriu.",
+   "orden_signos": [
+    "mare",
+    "yo",
+    "fer-un-peto",
+    "somriure"
+   ],
+   "glosa": "MARE YO FER-UN-PETO SOMRIURE",
+   "gramatica": "Subjecte (jo) per assenyalament, sense signe propi; verb al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "mare",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer-un-peto",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "somriure",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "nen-adormit-llit",
+   "frase": "El nen està adormit al llit.",
+   "orden_signos": [
+    "nen",
+    "adormit",
+    "llit"
+   ],
+   "glosa": "NEN ADORMIT LLIT",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "nen",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "adormit",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llit",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-alegria-sentiment",
+   "frase": "Tinc un sentiment d'alegria.",
+   "orden_signos": [
+    "yo",
+    "alegria",
+    "sentiment"
+   ],
+   "glosa": "YO ALEGRIA SENTIMENT",
+   "gramatica": "Subjecte (jo) per assenyalament, sense signe propi; verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "alegria",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sentiment",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "avui-yo-cansament",
+   "frase": "Avui tinc cansament.",
+   "orden_signos": [
+    "avui",
+    "yo",
+    "cansament"
+   ],
+   "glosa": "AVUI YO CANSAMENT",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "avui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cansament",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-avorriment-televisor-veure",
+   "frase": "Tinc avorriment: miro la televisió.",
+   "orden_signos": [
+    "yo",
+    "avorriment",
+    "televisor",
+    "veure"
+   ],
+   "glosa": "YO AVORRIMENT TELEVISOR VEURE",
+   "gramatica": "Subjecte (jo) per assenyalament, sense signe propi; verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "avorriment",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "televisor",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "veure",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "germa-enuig",
+   "frase": "El meu germà té enuig.",
+   "orden_signos": [
+    "germa",
+    "enuig"
+   ],
+   "glosa": "GERMA ENUIG",
+   "gramatica": "Subjecte (jo) per assenyalament, sense signe propi; verb al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "germa",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "enuig",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "nena-tristesa-plorar",
+   "frase": "La nena té tristesa i plora.",
+   "orden_signos": [
+    "nena",
+    "tristesa",
+    "plorar"
+   ],
+   "glosa": "NENA TRISTESA PLORAR",
+   "gramatica": "Subjecte (jo) per assenyalament, sense signe propi; verb al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "nena",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tristesa",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "plorar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-vergonya",
+   "frase": "Tinc vergonya.",
+   "orden_signos": [
+    "yo",
+    "vergonya"
+   ],
+   "glosa": "YO VERGONYA",
+   "gramatica": "Subjecte (jo) per assenyalament, sense signe propi; verb al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vergonya",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-ansios-ansiosa-examen",
+   "frase": "Estic ansiós per l'examen.",
+   "orden_signos": [
+    "yo",
+    "ansios-ansiosa"
+   ],
+   "glosa": "YO ANSIOS-ANSIOSA",
+   "gramatica": "Subjecte (jo) per assenyalament, sense signe propi; verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ansios-ansiosa",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "amic-deprimit-deprimida-yo-ajudar",
+   "frase": "L'amic està deprimit: l'ajudo.",
+   "orden_signos": [
+    "amic",
+    "deprimit-deprimida",
+    "yo",
+    "ajudar"
+   ],
+   "glosa": "AMIC DEPRIMIT-DEPRIMIDA YO AJUDAR",
+   "gramatica": "Subjecte (jo) per assenyalament, sense signe propi; verb al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "amic",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "deprimit-deprimida",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ajudar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "avi-afectuos-afectuosa",
+   "frase": "L'avi és afectuós.",
+   "orden_signos": [
+    "avi",
+    "afectuos-afectuosa"
+   ],
+   "glosa": "AVI AFECTUOS-AFECTUOSA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "avi",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "afectuos-afectuosa",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "nena-curios-curiosa",
+   "frase": "La nena és curiosa.",
+   "orden_signos": [
+    "nena",
+    "curios-curiosa"
+   ],
+   "glosa": "NENA CURIOS-CURIOSA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "nena",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "curios-curiosa",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "professor-serios-seriosa",
+   "frase": "El professor és seriós.",
+   "orden_signos": [
+    "professor",
+    "serios-seriosa"
+   ],
+   "glosa": "PROFESSOR SERIOS-SERIOSA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "professor",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "serios-seriosa",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "noi-covard-covarda-no",
+   "frase": "El noi no és covard.",
+   "orden_signos": [
+    "noi",
+    "covard-covarda",
+    "no"
+   ],
+   "glosa": "NOI COVARD-COVARDA NO",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "noi",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "covard-covarda",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "no",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "germa-gandul-gandula",
+   "frase": "El meu germà és gandul.",
+   "orden_signos": [
+    "germa",
+    "gandul-gandula"
+   ],
+   "glosa": "GERMA GANDUL-GANDULA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "germa",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gandul-gandula",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "noia-prim-prima-simpatic",
+   "frase": "La noia és prima i simpàtica.",
+   "orden_signos": [
+    "noia",
+    "prim-prima",
+    "simpatic"
+   ],
+   "glosa": "NOIA PRIM-PRIMA SIMPATIC",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "noia",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "prim-prima",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "simpatic",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "gos-gros-grossa",
+   "frase": "El gos és gros.",
+   "orden_signos": [
+    "gos",
+    "gros-grossa"
+   ],
+   "glosa": "GOS GROS-GROSSA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "gos",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gros-grossa",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "llapis-curt-curta",
+   "frase": "El llapis és curt.",
+   "orden_signos": [
+    "llapis",
+    "curt-curta"
+   ],
+   "glosa": "LLAPIS CURT-CURTA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "llapis",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "curt-curta",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "carrer-llarg-llarga",
+   "frase": "El carrer és llarg.",
+   "orden_signos": [
+    "carrer",
+    "llarg-llarga"
+   ],
+   "glosa": "CARRER LLARG-LLARGA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "carrer",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llarg-llarga",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "restaurant-yo-propina-pagar",
+   "frase": "Al restaurant pago la propina.",
+   "orden_signos": [
+    "restaurant",
+    "yo",
+    "propina",
+    "pagar"
+   ],
+   "glosa": "RESTAURANT YO PROPINA PAGAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "restaurant",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "propina",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pagar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-roba-armari-desar",
+   "frase": "Deso la roba a l'armari.",
+   "orden_signos": [
+    "yo",
+    "armari",
+    "desar"
+   ],
+   "glosa": "YO ARMARI DESAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "armari",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "desar",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dema-yo-anar-al-metge",
+   "frase": "Demà vaig al metge.",
+   "orden_signos": [
+    "dema",
+    "yo",
+    "anar-al-metge"
+   ],
+   "glosa": "DEMA YO ANAR-AL-METGE",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar-al-metge",
+     "archivo": "a.json",
      "n_frames": 24
     }
    ],
