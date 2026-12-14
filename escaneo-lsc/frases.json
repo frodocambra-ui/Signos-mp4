@@ -12,7 +12,7 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 421,
+ "n_frases": 440,
  "vocabulario": [
   "a-baix",
   "a-dalt",
@@ -24,10 +24,12 @@
   "abril",
   "adeu",
   "aeroport",
+  "agafar",
   "agost",
   "agradar",
   "ahir",
   "aigua",
+  "aixecar-se",
   "ajudar",
   "al-voltant",
   "alegre",
@@ -35,6 +37,7 @@
   "altra-persona",
   "altra-vegada",
   "amable",
+  "ambulancia",
   "amic",
   "anar",
   "anar-a-buscar",
@@ -46,21 +49,28 @@
   "arribar",
   "arros",
   "ascensor",
+  "aspiradora",
   "atletisme",
+  "aturar-se",
   "autobus",
   "autocar",
   "avi",
   "aviat",
+  "avisar",
   "avorrit",
   "avui",
   "baix-baixa-persona",
+  "banyera",
   "bar",
   "barat-barata",
   "basquet",
   "beure",
   "biblioteca",
+  "blanc",
   "blau",
   "boca",
+  "bomber-bombera",
+  "bombeta",
   "bon-any",
   "bon-dia",
   "bon-nadal",
@@ -81,12 +91,14 @@
   "calent-calenta",
   "calor",
   "cama",
+  "cambra-de-bany",
   "caminar",
   "camio",
   "camisa",
   "cansat",
   "car-cara",
   "carnaval",
+  "carretera",
   "carta",
   "casa",
   "catala",
@@ -95,6 +107,7 @@
   "cervesa",
   "ciclisme",
   "cinema",
+  "cinturo",
   "ciutat",
   "classe",
   "coll",
@@ -107,6 +120,7 @@
   "cortina",
   "cosi",
   "cotxe",
+  "crema-solar",
   "cuina",
   "cullera",
   "d-acord",
@@ -116,7 +130,9 @@
   "dema",
   "desembre",
   "despatx",
+  "despertador-vibrador",
   "despres",
+  "detergent",
   "diari",
   "diarrea",
   "dijous",
@@ -145,6 +161,7 @@
   "escala",
   "escola",
   "escola-d-adults",
+  "escombra",
   "escriure",
   "escuchar",
   "esglesia",
@@ -173,6 +190,7 @@
   "fins",
   "flor",
   "fora",
+  "forn",
   "forquilla",
   "fort-forta",
   "fred",
@@ -180,6 +198,8 @@
   "futbol",
   "futur",
   "ganivet",
+  "garatge",
+  "gasolinera",
   "gat",
   "gelat",
   "gener",
@@ -193,6 +213,7 @@
   "grip",
   "guants",
   "guanyar",
+  "guitarra",
   "haver-hi",
   "hivern",
   "hola",
@@ -202,6 +223,7 @@
   "hotel",
   "igual",
   "important",
+  "infermer-infermera",
   "institut",
   "interessar",
   "internet",
@@ -234,6 +256,7 @@
   "mareig",
   "mati",
   "matinada",
+  "menjador",
   "menjar",
   "mercat",
   "mes-d-una-vegada",
@@ -241,12 +264,15 @@
   "metge",
   "metro",
   "meu-meva",
+  "microones",
   "migdia",
   "millor",
   "missatge",
   "mitjons",
+  "mobles",
   "moc",
   "molt-de-gust",
+  "mosso-mossa-d-esquadra",
   "motxilla",
   "muntanya",
   "museu",
@@ -283,14 +309,20 @@
   "panxa",
   "paper",
   "parada-d-autobus",
+  "parada-de-taxi",
   "parc",
   "pare",
+  "paret",
   "parlar",
   "parquing",
+  "pas-de-vianants",
   "pasqua",
+  "passadis",
   "passaport",
   "passat",
+  "passeig",
   "passejar",
+  "pasta-de-dents",
   "pastis",
   "pensar",
   "per-exemple",
@@ -310,6 +342,7 @@
   "plorar",
   "pluja",
   "poble",
+  "policia",
   "pollastre",
   "poma",
   "por",
@@ -329,12 +362,16 @@
   "qui",
   "quina-hora-es",
   "rapid-rapida",
+  "raspall-de-dents",
+  "rebedor",
   "rellotge",
+  "rentadora",
   "repetir",
   "restaurant",
   "retard",
   "sabates",
   "saber",
+  "sabo",
   "saltar",
   "samarreta",
   "segur-segura",
@@ -350,6 +387,7 @@
   "sopa",
   "sopar",
   "sord",
+  "sorra",
   "sota-a-sota",
   "sovint",
   "supermercat",
@@ -368,6 +406,7 @@
   "timid-timida",
   "torrada",
   "tos",
+  "tovallola-bany",
   "tranquil",
   "treballador",
   "treballar",
@@ -382,6 +421,7 @@
   "ulls",
   "una-vegada",
   "universitat",
+  "urgencia",
   "vacances",
   "valent-valenta",
   "vei",
@@ -397,8 +437,10 @@
   "viure",
   "voler",
   "vomit",
+  "vorera",
   "vosaltres",
   "whatsapp",
+  "xampu",
   "yo"
  ],
  "inicios": [
@@ -415,12 +457,14 @@
   "ajudar",
   "altra-persona",
   "altra-vegada",
+  "ambulancia",
   "amic",
   "arbre",
   "autobus",
   "avui",
   "bar",
   "boca",
+  "bomber-bombera",
   "bon-dia",
   "bon-nadal",
   "bona-nit",
@@ -431,6 +475,7 @@
   "cadira",
   "cafe",
   "cama",
+  "cambra-de-bany",
   "camio",
   "camisa",
   "carnaval",
@@ -503,6 +548,7 @@
   "mare",
   "mati",
   "matinada",
+  "menjador",
   "mercat",
   "mes-d-una-vegada",
   "mes-tard",
@@ -511,6 +557,7 @@
   "migdia",
   "missatge",
   "molt-de-gust",
+  "mosso-mossa-d-esquadra",
   "nadal",
   "nado",
   "nen",
@@ -530,6 +577,7 @@
   "parc",
   "pasqua",
   "passat",
+  "passeig",
   "pastis",
   "per-exemple",
   "perdo",
@@ -537,6 +585,7 @@
   "pitjor",
   "pizza",
   "plat",
+  "platja",
   "poble",
   "potser",
   "present",
@@ -545,6 +594,7 @@
   "quant",
   "que",
   "quina-hora-es",
+  "rebedor",
   "rellotge",
   "repetir",
   "sabates",
@@ -566,6 +616,7 @@
   "ulleres",
   "una-vegada",
   "universitat",
+  "urgencia",
   "vacances",
   "vei",
   "vent",
@@ -638,6 +689,10 @@
   "amable": [
    "simpatic"
   ],
+  "ambulancia": [
+   "avisar",
+   "urgencia"
+  ],
   "amic": [
    "anar-a-visitar",
    "casa",
@@ -675,6 +730,9 @@
   "ascensor": [
    "pujar"
   ],
+  "aspiradora": [
+   "escombra"
+  ],
   "atletisme": [
    "agradar",
    "fer"
@@ -703,6 +761,9 @@
    "vespre",
    "yo"
   ],
+  "banyera": [
+   "dutxa"
+  ],
   "bar": [
    "entrepa",
    "esmorzar",
@@ -722,6 +783,12 @@
   ],
   "boca": [
    "dolor"
+  ],
+  "bomber-bombera": [
+   "policia"
+  ],
+  "bombeta": [
+   "nou"
   ],
   "bon-any": [
    "bones-festes"
@@ -799,6 +866,10 @@
   "cama": [
    "dolor"
   ],
+  "cambra-de-bany": [
+   "banyera",
+   "tovallola-bany"
+  ],
   "caminar": [
    "agradar"
   ],
@@ -815,6 +886,9 @@
   ],
   "carnaval": [
    "yo"
+  ],
+  "carretera": [
+   "cotxe"
   ],
   "carta": [
    "escriure"
@@ -863,6 +937,9 @@
   "cinema": [
    "anar"
   ],
+  "cinturo": [
+   "portar"
+  ],
   "ciutat": [
    "viure"
   ],
@@ -898,12 +975,19 @@
    "veure"
   ],
   "cotxe": [
+   "aturar-se",
    "car-cara",
    "casa",
+   "cinturo",
+   "garatge",
    "parquing",
    "vendre"
   ],
+  "crema-solar": [
+   "portar"
+  ],
   "cuina": [
+   "microones",
    "nevera"
   ],
   "cullera": [
@@ -932,9 +1016,15 @@
   "despatx": [
    "ordinador"
   ],
+  "despertador-vibrador": [
+   "aixecar-se"
+  ],
   "despres": [
    "dinar",
    "feina"
+  ],
+  "detergent": [
+   "rentadora"
   ],
   "diari": [
    "sofa"
@@ -1008,7 +1098,8 @@
    "persona"
   ],
   "dutxa": [
-   "dormir"
+   "dormir",
+   "haver-hi"
   ],
   "ells": [
    "vosaltres"
@@ -1046,6 +1137,9 @@
   ],
   "escola-d-adults": [
    "catala"
+  ],
+  "escombra": [
+   "voler"
   ],
   "escriure": [
    "si-us-plau"
@@ -1150,6 +1244,9 @@
    "bonic",
    "vermell"
   ],
+  "forn": [
+   "haver-hi"
+  ],
   "forquilla": [
    "ganivet",
    "voler"
@@ -1172,6 +1269,12 @@
   "ganivet": [
    "cullera",
    "voler"
+  ],
+  "garatge": [
+   "gasolinera"
+  ],
+  "gasolinera": [
+   "anar"
   ],
   "gat": [
    "taula"
@@ -1209,6 +1312,9 @@
   "guanyar": [
    "voler"
   ],
+  "guitarra": [
+   "musica"
+  ],
   "hivern": [
    "esqui",
    "fred",
@@ -1235,6 +1341,7 @@
    "casa",
    "mare",
    "on",
+   "portar",
    "treballar",
    "voler"
   ],
@@ -1246,6 +1353,9 @@
   ],
   "important": [
    "repetir"
+  ],
+  "infermer-infermera": [
+   "metge"
   ],
   "institut": [
    "estudiar"
@@ -1340,11 +1450,16 @@
   "mati": [
    "botiga",
    "cafe",
+   "despertador-vibrador",
    "parc",
+   "raspall-de-dents",
    "yo"
   ],
   "matinada": [
    "yo"
+  ],
+  "menjador": [
+   "mobles"
   ],
   "menjar": [
    "voler"
@@ -1361,6 +1476,7 @@
   ],
   "metge": [
    "anar",
+   "haver-hi",
    "hospital"
   ],
   "metro": [
@@ -1369,6 +1485,9 @@
   "meu-meva": [
    "amic",
    "casa"
+  ],
+  "microones": [
+   "forn"
   ],
   "migdia": [
    "arros",
@@ -1380,6 +1499,9 @@
   "mitjons": [
    "portar"
   ],
+  "mobles": [
+   "bombeta"
+  ],
   "moc": [
    "tos"
   ],
@@ -1387,6 +1509,9 @@
    "adeu",
    "amic",
    "yo"
+  ],
+  "mosso-mossa-d-esquadra": [
+   "carretera"
   ],
   "motxilla": [
    "llibre"
@@ -1398,6 +1523,7 @@
    "teatre"
   ],
   "musica": [
+   "agradar",
    "escuchar"
   ],
   "nadal": [
@@ -1425,6 +1551,7 @@
    "casa",
    "escola",
    "joc",
+   "pas-de-vianants",
    "petit-petita"
   ],
   "nena": [
@@ -1514,6 +1641,9 @@
   "parada-d-autobus": [
    "autobus"
   ],
+  "parada-de-taxi": [
+   "taxi"
+  ],
   "parc": [
    "arbre",
    "passejar"
@@ -1521,12 +1651,21 @@
   "pare": [
    "germa"
   ],
+  "paret": [
+   "blanc"
+  ],
   "parlar": [
    "qui",
    "si-us-plau"
   ],
+  "pas-de-vianants": [
+   "vorera"
+  ],
   "pasqua": [
    "yo"
+  ],
+  "passadis": [
+   "paret"
   ],
   "passaport": [
    "fer-falta"
@@ -1534,8 +1673,14 @@
   "passat": [
    "any"
   ],
+  "passeig": [
+   "parada-de-taxi"
+  ],
   "passejar": [
    "agradar"
+  ],
+  "pasta-de-dents": [
+   "agafar"
   ],
   "pastis": [
    "agradar",
@@ -1586,7 +1731,8 @@
    "voler"
   ],
   "platja": [
-   "anar"
+   "anar",
+   "sorra"
   ],
   "pluja": [
    "avui",
@@ -1595,6 +1741,9 @@
   "poble": [
    "bar",
    "festa"
+  ],
+  "policia": [
+   "ambulancia"
   ],
   "pollastre": [
    "menjar"
@@ -1625,8 +1774,17 @@
   "que": [
    "estudiar"
   ],
+  "raspall-de-dents": [
+   "pasta-de-dents"
+  ],
+  "rebedor": [
+   "passadis"
+  ],
   "rellotge": [
    "nou"
+  ],
+  "rentadora": [
+   "comprar"
   ],
   "repetir": [
    "si-us-plau"
@@ -1638,6 +1796,9 @@
   ],
   "sabates": [
    "perdre"
+  ],
+  "sabo": [
+   "haver-hi"
   ],
   "saltar": [
    "agradar"
@@ -1682,6 +1843,9 @@
    "escriure",
    "signar"
   ],
+  "sorra": [
+   "crema-solar"
+  ],
   "sovint": [
    "yo"
   ],
@@ -1702,6 +1866,7 @@
    "sota-a-sota"
   ],
   "taxi": [
+   "esperar",
    "hotel"
   ],
   "teatre": [
@@ -1735,6 +1900,9 @@
   "tos": [
    "malalt",
    "metge"
+  ],
+  "tovallola-bany": [
+   "xampu"
   ],
   "treballador": [
    "educat-educada"
@@ -1777,6 +1945,10 @@
   "universitat": [
    "estudiar"
   ],
+  "urgencia": [
+   "hospital",
+   "infermer-infermera"
+  ],
   "vacances": [
    "familia"
   ],
@@ -1817,6 +1989,9 @@
    "que",
    "si-us-plau"
   ],
+  "vorera": [
+   "caminar"
+  ],
   "vosaltres": [
    "amic",
    "venir"
@@ -1824,11 +1999,15 @@
   "whatsapp": [
    "escriure"
   ],
+  "xampu": [
+   "sabo"
+  ],
   "yo": [
    "aeroport",
    "alegre",
    "amic",
    "ascensor",
+   "aspiradora",
    "avi",
    "bar",
    "biblioteca",
@@ -1845,6 +2024,7 @@
    "content",
    "cosi",
    "despatx",
+   "detergent",
    "diari",
    "dutxa",
    "escala",
@@ -1862,6 +2042,7 @@
    "germa",
    "gorra",
    "grip",
+   "guitarra",
    "llibreta",
    "mal-de-panxa",
    "mal-de-queixal",
@@ -16600,6 +16781,760 @@
     }
    ],
    "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ambulancia-urgencia-hospital-portar",
+   "frase": "L'ambulància porta a urgències de l'hospital.",
+   "orden_signos": [
+    "ambulancia",
+    "urgencia",
+    "hospital",
+    "portar"
+   ],
+   "glosa": "AMBULANCIA URGENCIA HOSPITAL PORTAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "ambulancia",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "urgencia",
+     "archivo": "u.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "hospital",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "portar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "urgencia-infermer-infermera-metge-haver-hi",
+   "frase": "A urgències hi ha infermers i metges.",
+   "orden_signos": [
+    "urgencia",
+    "infermer-infermera",
+    "metge",
+    "haver-hi"
+   ],
+   "glosa": "URGENCIA INFERMER-INFERMERA METGE HAVER-HI",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "urgencia",
+     "archivo": "u.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "infermer-infermera",
+     "archivo": "i.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "metge",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bomber-bombera-policia-ambulancia-avisar",
+   "frase": "Els bombers, la policia i l'ambulància avisen.",
+   "orden_signos": [
+    "bomber-bombera",
+    "policia",
+    "ambulancia",
+    "avisar"
+   ],
+   "glosa": "BOMBER-BOMBERA POLICIA AMBULANCIA AVISAR",
+   "gramatica": "Subjecte (jo) per assenyalament, sense signe propi; verb al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "bomber-bombera",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "policia",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ambulancia",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "avisar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mosso-mossa-d-esquadra-carretera-cotxe-aturar-se",
+   "frase": "El mosso d'esquadra atura el cotxe a la carretera.",
+   "orden_signos": [
+    "mosso-mossa-d-esquadra",
+    "carretera",
+    "cotxe",
+    "aturar-se"
+   ],
+   "glosa": "MOSSO-MOSSA-D-ESQUADRA CARRETERA COTXE ATURAR-SE",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "mosso-mossa-d-esquadra",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "carretera",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cotxe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aturar-se",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "nen-pas-de-vianants-creuar-vorera-caminar",
+   "frase": "El nen creua pel pas de vianants i camina per la vorera.",
+   "orden_signos": [
+    "nen",
+    "pas-de-vianants",
+    "vorera",
+    "caminar"
+   ],
+   "glosa": "NEN PAS-DE-VIANANTS VORERA CAMINAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "nen",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pas-de-vianants",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vorera",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "caminar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "passeig-parada-de-taxi-taxi-esperar",
+   "frase": "Espero el taxi a la parada de taxi del passeig.",
+   "orden_signos": [
+    "passeig",
+    "parada-de-taxi",
+    "taxi",
+    "esperar"
+   ],
+   "glosa": "PASSEIG PARADA-DE-TAXI TAXI ESPERAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "passeig",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "parada-de-taxi",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "taxi",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "esperar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cotxe-garatge-gasolinera-anar",
+   "frase": "El cotxe és al garatge; vaig a la gasolinera.",
+   "orden_signos": [
+    "cotxe",
+    "garatge",
+    "gasolinera",
+    "anar"
+   ],
+   "glosa": "COTXE GARATGE GASOLINERA ANAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "cotxe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "garatge",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gasolinera",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mati-despertador-vibrador-aixecar-se",
+   "frase": "Al matí m'aixeco amb el despertador vibrador.",
+   "orden_signos": [
+    "mati",
+    "despertador-vibrador",
+    "aixecar-se"
+   ],
+   "glosa": "MATI DESPERTADOR-VIBRADOR AIXECAR-SE",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "mati",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "despertador-vibrador",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aixecar-se",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "rebedor-passadis-paret-blanc",
+   "frase": "Al rebedor i al passadís la paret és blanca.",
+   "orden_signos": [
+    "rebedor",
+    "passadis",
+    "paret",
+    "blanc"
+   ],
+   "glosa": "REBEDOR PASSADIS PARET BLANC",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "rebedor",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "passadis",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "paret",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "blanc",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "menjador-mobles-bombeta-nou",
+   "frase": "Els mobles i la bombeta del menjador són nous.",
+   "orden_signos": [
+    "menjador",
+    "mobles",
+    "bombeta",
+    "nou"
+   ],
+   "glosa": "MENJADOR MOBLES BOMBETA NOU",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "menjador",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mobles",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bombeta",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nou",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cambra-de-bany-banyera-dutxa",
+   "frase": "A la cambra de bany hi ha banyera i dutxa.",
+   "orden_signos": [
+    "cambra-de-bany",
+    "banyera",
+    "dutxa",
+    "haver-hi"
+   ],
+   "glosa": "CAMBRA-DE-BANY BANYERA DUTXA HAVER-HI",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "cambra-de-bany",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "banyera",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dutxa",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cambra-de-bany-tovallola-bany-xampu-sabo",
+   "frase": "A la cambra de bany hi ha la tovallola de bany, el xampú i el sabó.",
+   "orden_signos": [
+    "cambra-de-bany",
+    "tovallola-bany",
+    "xampu",
+    "sabo",
+    "haver-hi"
+   ],
+   "glosa": "CAMBRA-DE-BANY TOVALLOLA-BANY XAMPU SABO HAVER-HI",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "cambra-de-bany",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tovallola-bany",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "xampu",
+     "archivo": "x.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sabo",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mati-raspall-de-dents-pasta-de-dents-agafar",
+   "frase": "Al matí agafo el raspall de dents i la pasta de dents.",
+   "orden_signos": [
+    "mati",
+    "raspall-de-dents",
+    "pasta-de-dents",
+    "agafar"
+   ],
+   "glosa": "MATI RASPALL-DE-DENTS PASTA-DE-DENTS AGAFAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "mati",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "raspall-de-dents",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pasta-de-dents",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agafar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "rentadora-detergent-comprar",
+   "frase": "Compro detergent per a la rentadora.",
+   "orden_signos": [
+    "yo",
+    "detergent",
+    "rentadora",
+    "comprar"
+   ],
+   "glosa": "YO DETERGENT RENTADORA COMPRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "detergent",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "rentadora",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cuina-microones-forn",
+   "frase": "A la cuina hi ha el microones i el forn.",
+   "orden_signos": [
+    "cuina",
+    "microones",
+    "forn",
+    "haver-hi"
+   ],
+   "glosa": "CUINA MICROONES FORN HAVER-HI",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "cuina",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "microones",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "forn",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-aspiradora-escombra-voler",
+   "frase": "Vull l'aspiradora i l'escombra.",
+   "orden_signos": [
+    "yo",
+    "aspiradora",
+    "escombra",
+    "voler"
+   ],
+   "glosa": "YO ASPIRADORA ESCOMBRA VOLER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aspiradora",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escombra",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-guitarra-tocar-musica-agradar",
+   "frase": "M'agrada tocar la guitarra i la música.",
+   "orden_signos": [
+    "yo",
+    "guitarra",
+    "musica",
+    "agradar"
+   ],
+   "glosa": "YO GUITARRA MUSICA AGRADAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "guitarra",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "musica",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agradar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "platja-sorra-crema-solar-portar",
+   "frase": "A la platja, a la sorra, porto crema solar.",
+   "orden_signos": [
+    "platja",
+    "sorra",
+    "crema-solar",
+    "portar"
+   ],
+   "glosa": "PLATJA SORRA CREMA-SOLAR PORTAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "platja",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sorra",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "crema-solar",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "portar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cotxe-cinturo-portar",
+   "frase": "Al cotxe porto el cinturó.",
+   "orden_signos": [
+    "cotxe",
+    "cinturo",
+    "portar"
+   ],
+   "glosa": "COTXE CINTURO PORTAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "cotxe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cinturo",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "portar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
    "video": null,
    "puntos": null
   }
