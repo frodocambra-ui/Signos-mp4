@@ -12,7 +12,7 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 164,
+ "n_frases": 203,
  "vocabulario": [
   "a-baix",
   "a-dalt",
@@ -24,9 +24,11 @@
   "agradar",
   "ajudar",
   "alegre",
+  "altra-vegada",
   "amic",
   "anar",
   "atletisme",
+  "aviat",
   "basquet",
   "biblioteca",
   "bon-dia",
@@ -42,8 +44,12 @@
   "casa",
   "cervesa",
   "ciclisme",
+  "com-estas",
+  "company",
   "content",
   "cullera",
+  "de-res",
+  "dema",
   "desembre",
   "dijous",
   "dilluns",
@@ -65,7 +71,9 @@
   "farmacia",
   "febrer",
   "fer",
+  "fer-falta",
   "fill",
+  "fins",
   "forquilla",
   "fred",
   "futbol",
@@ -89,13 +97,16 @@
   "marc",
   "mare",
   "menjar",
+  "molt-de-gust",
   "natacio",
   "negre",
   "no",
+  "nom",
   "nosaltres",
   "novembre",
   "octubre",
   "oficina",
+  "on",
   "ordinador",
   "pa",
   "parlar",
@@ -104,6 +115,9 @@
   "perdo",
   "plat",
   "primavera",
+  "que",
+  "quina-hora-es",
+  "repetir",
   "restaurant",
   "saber",
   "saltar",
@@ -111,6 +125,7 @@
   "setembre",
   "seure",
   "si-us-plau",
+  "sord",
   "supermercat",
   "taula",
   "telefon",
@@ -133,6 +148,7 @@
   "adeu",
   "agost",
   "ajudar",
+  "altra-vegada",
   "amic",
   "bon-dia",
   "bona-nit",
@@ -145,6 +161,7 @@
   "casa",
   "cervesa",
   "ciclisme",
+  "com-estas",
   "cullera",
   "desembre",
   "dijous",
@@ -163,6 +180,8 @@
   "familia",
   "farmacia",
   "febrer",
+  "fer-falta",
+  "fins",
   "forquilla",
   "fred",
   "ganivet",
@@ -180,17 +199,22 @@
   "maig",
   "marc",
   "mare",
+  "molt-de-gust",
   "no",
   "nosaltres",
   "novembre",
   "octubre",
   "oficina",
+  "on",
   "ordinador",
   "pa",
   "pastis",
   "perdo",
   "plat",
   "primavera",
+  "que",
+  "quina-hora-es",
+  "repetir",
   "saltar",
   "samarreta",
   "setembre",
@@ -212,7 +236,8 @@
   ],
   "a-poc-a-poc": [
    "explicar",
-   "parlar"
+   "parlar",
+   "repetir"
   ],
   "abric": [
    "a-baix",
@@ -228,6 +253,7 @@
    "amic",
    "bona-tarda",
    "familia",
+   "fins",
    "mare"
   ],
   "agost": [
@@ -236,7 +262,11 @@
   "ajudar": [
    "si-us-plau"
   ],
+  "altra-vegada": [
+   "si-us-plau"
+  ],
   "amic": [
+   "com-estas",
    "escola",
    "gracies",
    "malalt",
@@ -254,20 +284,26 @@
   ],
   "bon-dia": [
    "amic",
+   "com-estas",
    "familia",
    "mare",
+   "molt-de-gust",
    "yo"
   ],
   "bona-nit": [
+   "com-estas",
    "familia",
+   "fins",
    "llit",
    "mare",
    "yo"
   ],
   "bona-tarda": [
    "amic",
+   "com-estas",
    "familia",
    "mare",
+   "molt-de-gust",
    "yo"
   ],
   "bossa": [
@@ -304,11 +340,21 @@
    "atletisme",
    "fer"
   ],
+  "com-estas": [
+   "amic",
+   "familia",
+   "mare",
+   "tu",
+   "yo"
+  ],
   "content": [
    "gracies"
   ],
   "cullera": [
    "voler"
+  ],
+  "de-res": [
+   "adeu"
   ],
   "desembre": [
    "fred"
@@ -352,6 +398,7 @@
    "voler"
   ],
   "entendre": [
+   "repetir",
    "voler"
   ],
   "escola": [
@@ -395,6 +442,13 @@
   "febrer": [
    "fred"
   ],
+  "fer-falta": [
+   "ajudar"
+  ],
+  "fins": [
+   "aviat",
+   "dema"
+  ],
   "forquilla": [
    "ganivet",
    "voler"
@@ -414,7 +468,8 @@
    "fred"
   ],
   "gracies": [
-   "adeu"
+   "adeu",
+   "de-res"
   ],
   "hivern": [
    "esqui",
@@ -425,6 +480,7 @@
    "bon-dia",
    "bona-nit",
    "bona-tarda",
+   "com-estas",
    "tu"
   ],
   "home": [
@@ -467,6 +523,10 @@
   "menjar": [
    "voler"
   ],
+  "molt-de-gust": [
+   "amic",
+   "yo"
+  ],
   "natacio": [
    "fer"
   ],
@@ -493,6 +553,10 @@
    "telefon",
    "treballar"
   ],
+  "on": [
+   "treballar",
+   "viure"
+  ],
   "ordinador": [
    "a-dalt",
    "entendre",
@@ -513,7 +577,8 @@
   "perdo": [
    "entendre",
    "explicar",
-   "no"
+   "no",
+   "quina-hora-es"
   ],
   "plat": [
    "forquilla",
@@ -522,6 +587,12 @@
   "primavera": [
    "agradar",
    "caminar"
+  ],
+  "que": [
+   "estudiar"
+  ],
+  "repetir": [
+   "si-us-plau"
   ],
   "restaurant": [
    "treballar"
@@ -557,7 +628,9 @@
    "jugar"
   ],
   "tu": [
-   "content"
+   "content",
+   "nom",
+   "sord"
   ],
   "ulleres": [
    "vermell"
@@ -574,6 +647,7 @@
    "biblioteca",
    "cansat",
    "casa",
+   "company",
    "content",
    "escola",
    "estudiar",
@@ -581,8 +655,10 @@
    "germa",
    "malalt",
    "malament",
+   "nom",
    "oficina",
    "restaurant",
+   "sord",
    "treballar",
    "trist"
   ]
@@ -5873,6 +5949,1224 @@
     }
    ],
    "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hola-bon-dia-com-estas",
+   "frase": "Hola, bon dia, com estàs?",
+   "orden_signos": [
+    "hola",
+    "bon-dia",
+    "com-estas"
+   ],
+   "glosa": "HOLA BON-DIA COM-ESTAS",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "hola",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bon-dia",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "com-estas",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hola-bona-tarda-com-estas",
+   "frase": "Hola, bona tarda, com estàs?",
+   "orden_signos": [
+    "hola",
+    "bona-tarda",
+    "com-estas"
+   ],
+   "glosa": "HOLA BONA-TARDA COM-ESTAS",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "hola",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bona-tarda",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "com-estas",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bona-nit-com-estas",
+   "frase": "Bona nit, com estàs?",
+   "orden_signos": [
+    "bona-nit",
+    "com-estas"
+   ],
+   "glosa": "BONA-NIT COM-ESTAS",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bona-nit",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "com-estas",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "com-estas",
+   "frase": "Com estàs?",
+   "orden_signos": [
+    "com-estas"
+   ],
+   "glosa": "COM-ESTAS",
+   "gramatica": "Interrogatiu al final, amb expressió facial de pregunta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 1,
+   "palabras": [
+    {
+     "palabra": "com-estas",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 24,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "com-estas-amic",
+   "frase": "Com estàs, amic?",
+   "orden_signos": [
+    "com-estas",
+    "amic"
+   ],
+   "glosa": "COM-ESTAS AMIC",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "com-estas",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "amic",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "com-estas-tu",
+   "frase": "Com estàs, tu?",
+   "orden_signos": [
+    "com-estas",
+    "tu"
+   ],
+   "glosa": "COM-ESTAS TU",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "com-estas",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hola-com-estas-familia",
+   "frase": "Hola, com estàs, família?",
+   "orden_signos": [
+    "hola",
+    "com-estas",
+    "familia"
+   ],
+   "glosa": "HOLA COM-ESTAS FAMILIA",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "hola",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "com-estas",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bona-tarda-com-estas-mare",
+   "frase": "Bona tarda, com estàs, mare?",
+   "orden_signos": [
+    "bona-tarda",
+    "com-estas",
+    "mare"
+   ],
+   "glosa": "BONA-TARDA COM-ESTAS MARE",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "bona-tarda",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "com-estas",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mare",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hola-bona-tarda-amic-com-estas",
+   "frase": "Hola, bona tarda, amic, com estàs?",
+   "orden_signos": [
+    "hola",
+    "bona-tarda",
+    "amic",
+    "com-estas"
+   ],
+   "glosa": "HOLA BONA-TARDA AMIC COM-ESTAS",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "hola",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bona-tarda",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "amic",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "com-estas",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hola-bon-dia-com-estas-yo-content-gracies",
+   "frase": "Hola, bon dia, com estàs? Estic content, gràcies.",
+   "orden_signos": [
+    "hola",
+    "bon-dia",
+    "com-estas",
+    "yo",
+    "content",
+    "gracies"
+   ],
+   "glosa": "HOLA BON-DIA COM-ESTAS YO CONTENT GRACIES",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "hola",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bon-dia",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "com-estas",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "content",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gracies",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "molt-de-gust",
+   "frase": "Molt de gust.",
+   "orden_signos": [
+    "molt-de-gust"
+   ],
+   "glosa": "MOLT-DE-GUST",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 1,
+   "palabras": [
+    {
+     "palabra": "molt-de-gust",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 24,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hola-bon-dia-molt-de-gust",
+   "frase": "Hola, bon dia, molt de gust.",
+   "orden_signos": [
+    "hola",
+    "bon-dia",
+    "molt-de-gust"
+   ],
+   "glosa": "HOLA BON-DIA MOLT-DE-GUST",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "hola",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bon-dia",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "molt-de-gust",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hola-bona-tarda-molt-de-gust",
+   "frase": "Hola, bona tarda, molt de gust.",
+   "orden_signos": [
+    "hola",
+    "bona-tarda",
+    "molt-de-gust"
+   ],
+   "glosa": "HOLA BONA-TARDA MOLT-DE-GUST",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "hola",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bona-tarda",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "molt-de-gust",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "molt-de-gust-amic",
+   "frase": "Molt de gust, amic.",
+   "orden_signos": [
+    "molt-de-gust",
+    "amic"
+   ],
+   "glosa": "MOLT-DE-GUST AMIC",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "molt-de-gust",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "amic",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "molt-de-gust-yo-nom",
+   "frase": "Molt de gust. El meu nom és...",
+   "orden_signos": [
+    "molt-de-gust",
+    "yo",
+    "nom"
+   ],
+   "glosa": "MOLT-DE-GUST YO NOM",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "molt-de-gust",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nom",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "fins-aviat",
+   "frase": "Fins aviat!",
+   "orden_signos": [
+    "fins",
+    "aviat"
+   ],
+   "glosa": "FINS AVIAT",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "fins",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aviat",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "adeu-fins-aviat",
+   "frase": "Adéu, fins aviat!",
+   "orden_signos": [
+    "adeu",
+    "fins",
+    "aviat"
+   ],
+   "glosa": "ADEU FINS AVIAT",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "adeu",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fins",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aviat",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "gracies-adeu-fins-aviat",
+   "frase": "Gràcies, adéu, fins aviat!",
+   "orden_signos": [
+    "gracies",
+    "adeu",
+    "fins",
+    "aviat"
+   ],
+   "glosa": "GRACIES ADEU FINS AVIAT",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "gracies",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "adeu",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fins",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aviat",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "fins-dema",
+   "frase": "Fins demà!",
+   "orden_signos": [
+    "fins",
+    "dema"
+   ],
+   "glosa": "FINS DEMA",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "fins",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bona-nit-fins-dema",
+   "frase": "Bona nit, fins demà!",
+   "orden_signos": [
+    "bona-nit",
+    "fins",
+    "dema"
+   ],
+   "glosa": "BONA-NIT FINS DEMA",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "bona-nit",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fins",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "adeu-fins-dema",
+   "frase": "Adéu, fins demà!",
+   "orden_signos": [
+    "adeu",
+    "fins",
+    "dema"
+   ],
+   "glosa": "ADEU FINS DEMA",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "adeu",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fins",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "gracies-de-res",
+   "frase": "Gràcies, de res.",
+   "orden_signos": [
+    "gracies",
+    "de-res"
+   ],
+   "glosa": "GRACIES DE-RES",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "gracies",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "de-res",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "gracies-de-res-adeu",
+   "frase": "Gràcies, de res, adéu.",
+   "orden_signos": [
+    "gracies",
+    "de-res",
+    "adeu"
+   ],
+   "glosa": "GRACIES DE-RES ADEU",
+   "gramatica": "Salutació i després la persona a qui es parla.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "gracies",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "de-res",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "adeu",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "quina-hora-es",
+   "frase": "Quina hora és?",
+   "orden_signos": [
+    "quina-hora-es"
+   ],
+   "glosa": "QUINA-HORA-ES",
+   "gramatica": "Interrogatiu al final, amb expressió facial de pregunta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 1,
+   "palabras": [
+    {
+     "palabra": "quina-hora-es",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 24,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "perdo-quina-hora-es",
+   "frase": "Perdó, quina hora és?",
+   "orden_signos": [
+    "perdo",
+    "quina-hora-es"
+   ],
+   "glosa": "PERDO QUINA-HORA-ES",
+   "gramatica": "Interrogatiu al final, amb expressió facial de pregunta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "perdo",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "quina-hora-es",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-nom",
+   "frase": "Com et dius?",
+   "orden_signos": [
+    "tu",
+    "nom"
+   ],
+   "glosa": "TU NOM",
+   "gramatica": "Interrogatiu al final, amb expressió facial de pregunta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nom",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-nom",
+   "frase": "El meu nom és...",
+   "orden_signos": [
+    "yo",
+    "nom"
+   ],
+   "glosa": "YO NOM",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nom",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "on-viure",
+   "frase": "On vius?",
+   "orden_signos": [
+    "on",
+    "viure"
+   ],
+   "glosa": "ON VIURE",
+   "gramatica": "Interrogatiu al final, amb expressió facial de pregunta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "on",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "viure",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "on-treballar",
+   "frase": "On treballes?",
+   "orden_signos": [
+    "on",
+    "treballar"
+   ],
+   "glosa": "ON TREBALLAR",
+   "gramatica": "Interrogatiu al final, amb expressió facial de pregunta.",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "on",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "treballar",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "que-estudiar",
+   "frase": "Què estudies?",
+   "orden_signos": [
+    "que",
+    "estudiar"
+   ],
+   "glosa": "QUE ESTUDIAR",
+   "gramatica": "Interrogatiu al final, amb expressió facial de pregunta.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "que",
+     "archivo": "q.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "estudiar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "repetir-si-us-plau",
+   "frase": "Repeteix, si us plau.",
+   "orden_signos": [
+    "repetir",
+    "si-us-plau"
+   ],
+   "glosa": "REPETIR SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "repetir",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "a-poc-a-poc-repetir-si-us-plau",
+   "frase": "A poc a poc, repeteix, si us plau.",
+   "orden_signos": [
+    "a-poc-a-poc",
+    "repetir",
+    "si-us-plau"
+   ],
+   "glosa": "A-POC-A-POC REPETIR SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "a-poc-a-poc",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "repetir",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "altra-vegada-si-us-plau",
+   "frase": "Una altra vegada, si us plau.",
+   "orden_signos": [
+    "altra-vegada",
+    "si-us-plau"
+   ],
+   "glosa": "ALTRA-VEGADA SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "altra-vegada",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "perdo-no-entendre-repetir-si-us-plau",
+   "frase": "Perdó, no ho entenc: repeteix, si us plau.",
+   "orden_signos": [
+    "perdo",
+    "no",
+    "entendre",
+    "repetir",
+    "si-us-plau"
+   ],
+   "glosa": "PERDO NO ENTENDRE REPETIR SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "perdo",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "no",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "entendre",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "repetir",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-sord",
+   "frase": "Jo sóc sord.",
+   "orden_signos": [
+    "yo",
+    "sord"
+   ],
+   "glosa": "YO SORD",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sord",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-sord",
+   "frase": "Tu ets sord?",
+   "orden_signos": [
+    "tu",
+    "sord"
+   ],
+   "glosa": "TU SORD",
+   "gramatica": "Interrogatiu al final, amb expressió facial de pregunta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sord",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "fer-falta-ajudar",
+   "frase": "Necessito ajuda.",
+   "orden_signos": [
+    "fer-falta",
+    "ajudar"
+   ],
+   "glosa": "FER-FALTA AJUDAR",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "fer-falta",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ajudar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "fer-falta-ajudar-si-us-plau",
+   "frase": "Necessito ajuda, si us plau.",
+   "orden_signos": [
+    "fer-falta",
+    "ajudar",
+    "si-us-plau"
+   ],
+   "glosa": "FER-FALTA AJUDAR SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "fer-falta",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ajudar",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-company",
+   "frase": "És el meu company.",
+   "orden_signos": [
+    "yo",
+    "company"
+   ],
+   "glosa": "YO COMPANY",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "company",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
    "video": null,
    "puntos": null
   }
