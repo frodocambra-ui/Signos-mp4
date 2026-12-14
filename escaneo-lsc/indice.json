@@ -2,13 +2,13 @@
  "version": "2026-12-13",
  "idioma": "lsc",
  "formato": "palabras con puntos (pose, mano_izq, mano_der, cara, blendshapes) por fotograma, centrados entre hombros (igual que escaneo/ de LSE)",
- "n_palabras": 543,
+ "n_palabras": 546,
  "partes": [
   {
    "archivo": "a.json",
-   "n": 70,
-   "bytes": 5547889,
-   "sha1": "aa0a309ade2c"
+   "n": 73,
+   "bytes": 5781588,
+   "sha1": "b03b3e0be9b9"
   },
   {
    "archivo": "b.json",
