@@ -12,7 +12,7 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 158,
+ "n_frases": 164,
  "vocabulario": [
   "a-baix",
   "a-dalt",
@@ -25,8 +25,10 @@
   "ajudar",
   "alegre",
   "amic",
+  "anar",
   "atletisme",
   "basquet",
+  "biblioteca",
   "bon-dia",
   "bona-nit",
   "bona-tarda",
@@ -56,6 +58,7 @@
   "escola",
   "esglesia",
   "esqui",
+  "estudiar",
   "explicar",
   "faldilla",
   "familia",
@@ -101,12 +104,14 @@
   "perdo",
   "plat",
   "primavera",
+  "restaurant",
   "saber",
   "saltar",
   "samarreta",
   "setembre",
   "seure",
   "si-us-plau",
+  "supermercat",
   "taula",
   "telefon",
   "tennis",
@@ -232,6 +237,7 @@
    "si-us-plau"
   ],
   "amic": [
+   "escola",
    "gracies",
    "malalt",
    "yo"
@@ -242,6 +248,9 @@
   ],
   "basquet": [
    "jugar"
+  ],
+  "biblioteca": [
+   "estudiar"
   ],
   "bon-dia": [
    "amic",
@@ -348,6 +357,7 @@
   "escola": [
    "a-dalt",
    "caminar",
+   "estudiar",
    "familia",
    "mare",
    "saltar"
@@ -373,7 +383,8 @@
    "casa",
    "menjar",
    "pastis",
-   "pensar"
+   "pensar",
+   "supermercat"
   ],
   "farmacia": [
    "a-baix",
@@ -512,6 +523,9 @@
    "agradar",
    "caminar"
   ],
+  "restaurant": [
+   "treballar"
+  ],
   "saltar": [
    "agradar"
   ],
@@ -528,6 +542,9 @@
   ],
   "si-us-plau": [
    "entendre"
+  ],
+  "supermercat": [
+   "anar"
   ],
   "taula": [
    "a-baix",
@@ -554,14 +571,18 @@
   "yo": [
    "alegre",
    "amic",
+   "biblioteca",
    "cansat",
    "casa",
    "content",
+   "escola",
+   "estudiar",
    "fill",
    "germa",
    "malalt",
    "malament",
    "oficina",
+   "restaurant",
    "treballar",
    "trist"
   ]
@@ -5654,6 +5675,204 @@
     }
    ],
    "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-estudiar",
+   "frase": "Jo estudio.",
+   "orden_signos": [
+    "yo",
+    "estudiar"
+   ],
+   "glosa": "YO ESTUDIAR",
+   "gramatica": "Subjecte (jo) per assenyalament; verb o estat al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "estudiar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-estudiar-escola",
+   "frase": "Jo estudio a l'escola.",
+   "orden_signos": [
+    "yo",
+    "escola",
+    "estudiar"
+   ],
+   "glosa": "YO ESCOLA ESTUDIAR",
+   "gramatica": "Lloc primer, verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escola",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "estudiar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-estudiar-biblioteca",
+   "frase": "Jo estudio a la biblioteca.",
+   "orden_signos": [
+    "yo",
+    "biblioteca",
+    "estudiar"
+   ],
+   "glosa": "YO BIBLIOTECA ESTUDIAR",
+   "gramatica": "Lloc primer, verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "biblioteca",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "estudiar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "amic-estudiar-escola",
+   "frase": "El meu amic estudia a l'escola.",
+   "orden_signos": [
+    "amic",
+    "escola",
+    "estudiar"
+   ],
+   "glosa": "AMIC ESCOLA ESTUDIAR",
+   "gramatica": "Lloc primer, verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "amic",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escola",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "estudiar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-treballar-restaurant",
+   "frase": "Jo treballo al restaurant.",
+   "orden_signos": [
+    "yo",
+    "restaurant",
+    "treballar"
+   ],
+   "glosa": "YO RESTAURANT TREBALLAR",
+   "gramatica": "Lloc primer, verb al final.",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "restaurant",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "treballar",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "familia-supermercat-anar",
+   "frase": "La família va al supermercat.",
+   "orden_signos": [
+    "familia",
+    "supermercat",
+    "anar"
+   ],
+   "glosa": "FAMILIA SUPERMERCAT ANAR",
+   "gramatica": "Lloc primer, verb al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "supermercat",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
    "video": null,
    "puntos": null
   }
