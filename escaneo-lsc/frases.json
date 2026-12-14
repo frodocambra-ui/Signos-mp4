@@ -12,11 +12,12 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 297,
+ "n_frases": 331,
  "vocabulario": [
   "a-baix",
   "a-dalt",
   "a-poc-a-poc",
+  "abans-d-ahir",
   "abric",
   "abril",
   "adeu",
@@ -28,6 +29,7 @@
   "ajudar",
   "alegre",
   "altra-vegada",
+  "amable",
   "amic",
   "anar",
   "aprendre",
@@ -37,13 +39,16 @@
   "autocar",
   "avi",
   "aviat",
+  "avorrit",
   "avui",
+  "bar",
   "basquet",
   "biblioteca",
   "boca",
   "bon-dia",
   "bona-nit",
   "bona-tarda",
+  "bonic",
   "bossa",
   "botes",
   "brac",
@@ -57,6 +62,7 @@
   "camisa",
   "cansat",
   "casa",
+  "catala",
   "ceba",
   "cervesa",
   "ciclisme",
@@ -69,16 +75,20 @@
   "comprar",
   "content",
   "cortina",
+  "cosi",
   "cotxe",
   "cuina",
   "cullera",
+  "d-acord",
   "de-res",
   "dema",
   "desembre",
+  "despres",
   "dijous",
   "dilluns",
   "dimarts",
   "dimecres",
+  "dinar",
   "dissabte",
   "dit",
   "diumenge",
@@ -87,6 +97,7 @@
   "dormir",
   "dormitori",
   "dutxa",
+  "ells",
   "ensenyar",
   "entendre",
   "entrepa",
@@ -94,6 +105,7 @@
   "escola",
   "escriure",
   "esglesia",
+  "esmorzar",
   "esquena",
   "esqui",
   "estimar",
@@ -108,6 +120,7 @@
   "feina",
   "fer",
   "fer-falta",
+  "festa",
   "fill",
   "finestra",
   "fins",
@@ -116,6 +129,7 @@
   "fred",
   "fruita",
   "futbol",
+  "futur",
   "ganivet",
   "gelat",
   "gener",
@@ -124,11 +138,13 @@
   "gran",
   "grip",
   "guants",
+  "haver-hi",
   "hivern",
   "hola",
   "home",
   "hospital",
   "hotel",
+  "institut",
   "jaqueta",
   "jugar",
   "juliol",
@@ -146,8 +162,10 @@
   "marc",
   "mare",
   "mati",
+  "matinada",
   "menjar",
   "mercat",
+  "mes-tard",
   "metge",
   "metro",
   "migdia",
@@ -162,10 +180,12 @@
   "negre",
   "nen",
   "nena",
+  "nervios",
   "neu",
   "nevera",
   "nit",
   "no",
+  "no-saber",
   "nom",
   "nosaltres",
   "novembre",
@@ -194,15 +214,19 @@
   "platja",
   "plorar",
   "pluja",
+  "poble",
   "pollastre",
   "poma",
+  "por",
   "porta",
   "portar",
+  "potser",
   "primavera",
   "professor",
   "pujar",
   "quan",
   "quant",
+  "quant-val",
   "que",
   "qui",
   "quina-hora-es",
@@ -213,41 +237,54 @@
   "saltar",
   "samarreta",
   "setembre",
+  "setmana",
   "seure",
   "si-us-plau",
   "signar",
+  "simpatic",
   "sopa",
   "sopar",
   "sord",
+  "sovint",
   "supermercat",
   "tarda",
   "taula",
   "taxi",
   "telefon",
   "televisor",
+  "tenir-rao",
   "tennis",
   "torrada",
   "tos",
+  "tranquil",
   "treballar",
   "tren",
   "trist",
+  "trucar-per-telefon",
   "tu",
   "ulleres",
   "ulls",
+  "universitat",
+  "vacances",
+  "vei",
   "vendre",
   "venir",
   "vent",
+  "veritat",
   "vermell",
   "vespre",
   "veure",
+  "viatge",
   "viure",
   "voler",
+  "vosaltres",
   "yo"
  ],
  "inicios": [
   "a-baix",
   "a-dalt",
   "a-poc-a-poc",
+  "abans-d-ahir",
   "abric",
   "abril",
   "adeu",
@@ -259,6 +296,7 @@
   "amic",
   "arbre",
   "avui",
+  "bar",
   "boca",
   "bon-dia",
   "bona-nit",
@@ -281,8 +319,10 @@
   "cotxe",
   "cuina",
   "cullera",
+  "d-acord",
   "dema",
   "desembre",
+  "despres",
   "dijous",
   "dilluns",
   "dimarts",
@@ -294,6 +334,7 @@
   "dona",
   "dormir",
   "dormitori",
+  "ells",
   "entrepa",
   "escola",
   "esglesia",
@@ -308,6 +349,7 @@
   "flor",
   "forquilla",
   "fred",
+  "futur",
   "ganivet",
   "gener",
   "gracies",
@@ -324,7 +366,9 @@
   "marc",
   "mare",
   "mati",
+  "matinada",
   "mercat",
+  "mes-tard",
   "metge",
   "migdia",
   "molt-de-gust",
@@ -346,6 +390,8 @@
   "pitjor",
   "pizza",
   "plat",
+  "poble",
+  "potser",
   "primavera",
   "professor",
   "quant",
@@ -356,6 +402,8 @@
   "saltar",
   "samarreta",
   "setembre",
+  "setmana",
+  "sovint",
   "supermercat",
   "taula",
   "taxi",
@@ -363,6 +411,9 @@
   "televisor",
   "tu",
   "ulleres",
+  "universitat",
+  "vacances",
+  "vei",
   "vespre",
   "yo"
  ],
@@ -381,6 +432,10 @@
    "explicar",
    "parlar",
    "repetir"
+  ],
+  "abans-d-ahir": [
+   "pluja",
+   "yo"
   ],
   "abric": [
    "a-baix",
@@ -418,6 +473,9 @@
   "altra-vegada": [
    "si-us-plau"
   ],
+  "amable": [
+   "simpatic"
+  ],
   "amic": [
    "casa",
    "cinema",
@@ -425,10 +483,14 @@
    "escola",
    "gracies",
    "malalt",
+   "simpatic",
    "sord",
    "yo"
   ],
   "anar": [
+   "voler"
+  ],
+  "aprendre": [
    "voler"
   ],
   "arbre": [
@@ -447,6 +509,9 @@
   "avi": [
    "casa"
   ],
+  "avorrit": [
+   "jugar"
+  ],
   "avui": [
    "millor",
    "pitjor",
@@ -455,6 +520,11 @@
    "vent",
    "vespre",
    "yo"
+  ],
+  "bar": [
+   "entrepa",
+   "esmorzar",
+   "restaurant"
   ],
   "basquet": [
    "jugar"
@@ -471,6 +541,7 @@
    "familia",
    "mare",
    "molt-de-gust",
+   "potser",
    "tu",
    "yo"
   ],
@@ -489,6 +560,9 @@
    "mare",
    "molt-de-gust",
    "yo"
+  ],
+  "bonic": [
+   "agradar"
   ],
   "bossa": [
    "perdre",
@@ -509,7 +583,9 @@
   ],
   "cafe": [
    "gelat",
-   "llet"
+   "llet",
+   "quant-val",
+   "voler"
   ],
   "calor": [
    "piscina"
@@ -527,15 +603,23 @@
    "negre",
    "vermell"
   ],
+  "cansat": [
+   "dormir"
+  ],
   "casa": [
    "dona",
    "dormir",
    "familia",
    "home",
    "menjar",
+   "por",
    "televisor",
    "venir",
-   "viure"
+   "viure",
+   "yo"
+  ],
+  "catala": [
+   "signar"
   ],
   "ceba": [
    "agradar"
@@ -578,6 +662,10 @@
   "cortina": [
    "vermell"
   ],
+  "cosi": [
+   "simpatic",
+   "veure"
+  ],
   "cotxe": [
    "vendre"
   ],
@@ -587,15 +675,25 @@
   "cullera": [
    "voler"
   ],
+  "d-acord": [
+   "adeu",
+   "gracies"
+  ],
   "de-res": [
    "adeu"
   ],
   "dema": [
    "familia",
-   "mati"
+   "mati",
+   "tranquil",
+   "yo"
   ],
   "desembre": [
    "fred"
+  ],
+  "despres": [
+   "dinar",
+   "feina"
   ],
   "dijous": [
    "basquet"
@@ -614,10 +712,15 @@
    "natacio",
    "tennis"
   ],
+  "dinar": [
+   "yo"
+  ],
   "dissabte": [
    "amic",
    "basquet",
-   "futbol"
+   "festa",
+   "futbol",
+   "nit"
   ],
   "dit": [
    "dolor"
@@ -651,6 +754,9 @@
   "dutxa": [
    "dormir"
   ],
+  "ells": [
+   "vosaltres"
+  ],
   "entendre": [
    "a-poc-a-poc",
    "repetir",
@@ -658,6 +764,7 @@
   ],
   "entrepa": [
    "menjar",
+   "quant-val",
    "voler"
   ],
   "escala": [
@@ -680,6 +787,10 @@
    "familia",
    "mare"
   ],
+  "esmorzar": [
+   "anar",
+   "pa"
+  ],
   "esquena": [
    "dolor"
   ],
@@ -689,7 +800,12 @@
   ],
   "estiu": [
    "calor",
-   "mar"
+   "mar",
+   "vacances"
+  ],
+  "estudiar": [
+   "institut",
+   "voler"
   ],
   "explicar": [
    "si-us-plau"
@@ -708,7 +824,8 @@
    "pensar",
    "platja",
    "restaurant",
-   "supermercat"
+   "supermercat",
+   "viatge"
   ],
   "farmacia": [
    "a-baix",
@@ -725,10 +842,15 @@
    "fred"
   ],
   "feina": [
-   "anar"
+   "anar",
+   "casa"
   ],
   "fer-falta": [
    "ajudar"
+  ],
+  "festa": [
+   "amic",
+   "haver-hi"
   ],
   "finestra": [
    "porta"
@@ -738,6 +860,7 @@
    "dema"
   ],
   "flor": [
+   "bonic",
    "vermell"
   ],
   "forquilla": [
@@ -754,6 +877,9 @@
   ],
   "futbol": [
    "jugar"
+  ],
+  "futur": [
+   "yo"
   ],
   "ganivet": [
    "cullera",
@@ -806,10 +932,16 @@
   "hotel": [
    "anar"
   ],
+  "institut": [
+   "estudiar"
+  ],
   "jaqueta": [
    "negre",
    "portar",
    "vermell",
+   "voler"
+  ],
+  "jugar": [
    "voler"
   ],
   "juliol": [
@@ -860,11 +992,18 @@
    "parc",
    "yo"
   ],
+  "matinada": [
+   "yo"
+  ],
   "menjar": [
    "voler"
   ],
   "mercat": [
    "fruita"
+  ],
+  "mes-tard": [
+   "vosaltres",
+   "yo"
   ],
   "metge": [
    "anar",
@@ -905,10 +1044,14 @@
    "voler"
   ],
   "nen": [
+   "avorrit",
    "escola"
   ],
   "nena": [
    "plorar"
+  ],
+  "nervios": [
+   "dema"
   ],
   "neu": [
    "fred"
@@ -917,10 +1060,16 @@
    "llet"
   ],
   "nit": [
-   "lluna"
+   "lluna",
+   "poble",
+   "yo"
   ],
   "no": [
    "entendre"
+  ],
+  "no-saber": [
+   "repetir",
+   "signar"
   ],
   "nom": [
    "yo"
@@ -991,7 +1140,8 @@
    "explicar",
    "hospital",
    "no",
-   "quina-hora-es"
+   "quina-hora-es",
+   "yo"
   ],
   "perdre": [
    "ajudar"
@@ -1011,13 +1161,21 @@
    "anar"
   ],
   "pluja": [
+   "avui",
    "casa"
+  ],
+  "poble": [
+   "bar",
+   "festa"
   ],
   "pollastre": [
    "menjar"
   ],
   "poma": [
    "pera"
+  ],
+  "potser": [
+   "dema"
   ],
   "primavera": [
    "agradar",
@@ -1030,6 +1188,9 @@
   "quant": [
    "pagar"
   ],
+  "quant-val": [
+   "si-us-plau"
+  ],
   "que": [
    "estudiar"
   ],
@@ -1037,6 +1198,7 @@
    "si-us-plau"
   ],
   "restaurant": [
+   "haver-hi",
    "sopar",
    "treballar"
   ],
@@ -1053,6 +1215,9 @@
   "setembre": [
    "escola"
   ],
+  "setmana": [
+   "institut"
+  ],
   "seure": [
    "si-us-plau",
    "voler"
@@ -1066,6 +1231,9 @@
    "aprendre",
    "saber"
   ],
+  "simpatic": [
+   "amable"
+  ],
   "sopa": [
    "sopar"
   ],
@@ -1073,6 +1241,9 @@
    "a-poc-a-poc",
    "escriure",
    "signar"
+  ],
+  "sovint": [
+   "yo"
   ],
   "supermercat": [
    "anar",
@@ -1090,10 +1261,14 @@
   ],
   "telefon": [
    "parlar",
-   "perdre"
+   "perdre",
+   "trucar-per-telefon"
   ],
   "televisor": [
    "veure"
+  ],
+  "tenir-rao": [
+   "veritat"
   ],
   "tennis": [
    "jugar"
@@ -1114,6 +1289,7 @@
    "ajudar",
    "com-estas",
    "content",
+   "cosi",
    "menjar",
    "nom",
    "on",
@@ -1125,6 +1301,15 @@
   ],
   "ulls": [
    "dolor"
+  ],
+  "universitat": [
+   "estudiar"
+  ],
+  "vacances": [
+   "familia"
+  ],
+  "vei": [
+   "amable"
   ],
   "vendre": [
    "voler"
@@ -1145,6 +1330,9 @@
   "veure": [
    "voler"
   ],
+  "viatge": [
+   "platja"
+  ],
   "viure": [
    "yo"
   ],
@@ -1152,21 +1340,30 @@
    "que",
    "si-us-plau"
   ],
+  "vosaltres": [
+   "amic",
+   "venir"
+  ],
   "yo": [
    "aeroport",
    "alegre",
    "amic",
+   "bar",
    "biblioteca",
+   "cafe",
    "cansat",
    "casa",
+   "catala",
    "ciutat",
    "classe",
    "coll",
    "company",
    "content",
+   "cosi",
    "dutxa",
    "escala",
    "escola",
+   "esmorzar",
    "esquena",
    "estudiar",
    "familia",
@@ -1178,18 +1375,23 @@
    "malament",
    "metge",
    "nas",
+   "nervios",
+   "no-saber",
    "nom",
    "oficina",
    "panxa",
    "restaurant",
    "sord",
    "telefon",
+   "tenir-rao",
    "tos",
+   "tranquil",
    "treballar",
    "tren",
    "trist",
    "tu",
-   "ulls"
+   "ulls",
+   "universitat"
   ]
  },
  "frases": [
@@ -11270,6 +11472,1372 @@
     }
    ],
    "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "potser-dema-yo-amic-quedar-se",
+   "frase": "Potser demà quedo amb l'amic.",
+   "orden_signos": [
+    "potser",
+    "dema",
+    "yo",
+    "amic"
+   ],
+   "glosa": "POTSER DEMA YO AMIC",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "potser",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "amic",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "d-acord-adeu-fins-aviat",
+   "frase": "D'acord, adéu, fins aviat!",
+   "orden_signos": [
+    "d-acord",
+    "adeu",
+    "fins",
+    "aviat"
+   ],
+   "glosa": "D-ACORD ADEU FINS AVIAT",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "d-acord",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "adeu",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fins",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aviat",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-tenir-rao-tu-veritat",
+   "frase": "Tinc raó: és veritat.",
+   "orden_signos": [
+    "yo",
+    "tenir-rao",
+    "veritat"
+   ],
+   "glosa": "YO TENIR-RAO VERITAT",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tenir-rao",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "veritat",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "perdo-yo-no-saber-repetir-si-us-plau",
+   "frase": "Perdó, no ho sé: repeteix, si us plau.",
+   "orden_signos": [
+    "perdo",
+    "yo",
+    "no-saber",
+    "repetir",
+    "si-us-plau"
+   ],
+   "glosa": "PERDO YO NO-SABER REPETIR SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "perdo",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "no-saber",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "repetir",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "quant-val-cafe-si-us-plau",
+   "frase": "Quant val el cafè, si us plau?",
+   "orden_signos": [
+    "cafe",
+    "quant-val",
+    "si-us-plau"
+   ],
+   "glosa": "CAFE QUANT-VAL SI-US-PLAU",
+   "gramatica": "Interrogatiu al final, amb expressió facial de pregunta.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "quant-val",
+     "archivo": "q.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "despres-dinar-yo-cafe-voler",
+   "frase": "Després de dinar vull un cafè.",
+   "orden_signos": [
+    "despres",
+    "dinar",
+    "yo",
+    "cafe",
+    "voler"
+   ],
+   "glosa": "DESPRES DINAR YO CAFE VOLER",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "despres",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dinar",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "abans-d-ahir-yo-cosi-veure",
+   "frase": "Abans-d'ahir vaig veure el cosí.",
+   "orden_signos": [
+    "abans-d-ahir",
+    "yo",
+    "cosi",
+    "veure"
+   ],
+   "glosa": "ABANS-D-AHIR YO COSI VEURE",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "abans-d-ahir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cosi",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "veure",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "futur-yo-universitat-estudiar-voler",
+   "frase": "En el futur vull estudiar a la universitat.",
+   "orden_signos": [
+    "futur",
+    "yo",
+    "universitat",
+    "estudiar",
+    "voler"
+   ],
+   "glosa": "FUTUR YO UNIVERSITAT ESTUDIAR VOLER",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "futur",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "universitat",
+     "archivo": "u.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "estudiar",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mes-tard-yo-telefon-trucar",
+   "frase": "Més tard et truco per telèfon.",
+   "orden_signos": [
+    "mes-tard",
+    "yo",
+    "telefon",
+    "trucar-per-telefon"
+   ],
+   "glosa": "MES-TARD YO TELEFON TRUCAR-PER-TELEFON",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "mes-tard",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "telefon",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "trucar-per-telefon",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "sovint-yo-bar-anar-esmorzar",
+   "frase": "Sovint vaig al bar a esmorzar.",
+   "orden_signos": [
+    "sovint",
+    "yo",
+    "bar",
+    "esmorzar",
+    "anar"
+   ],
+   "glosa": "SOVINT YO BAR ESMORZAR ANAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "sovint",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bar",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "esmorzar",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "setmana-institut-estudiar",
+   "frase": "Aquesta setmana estudio a l'institut.",
+   "orden_signos": [
+    "setmana",
+    "institut",
+    "estudiar"
+   ],
+   "glosa": "SETMANA INSTITUT ESTUDIAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "setmana",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "institut",
+     "archivo": "i.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "estudiar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "matinada-yo-dormir-cansat",
+   "frase": "De matinada dormo: estic cansat.",
+   "orden_signos": [
+    "matinada",
+    "yo",
+    "cansat",
+    "dormir"
+   ],
+   "glosa": "MATINADA YO CANSAT DORMIR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "matinada",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cansat",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "vei-amable-simpatic",
+   "frase": "El veí és amable i simpàtic.",
+   "orden_signos": [
+    "vei",
+    "amable",
+    "simpatic"
+   ],
+   "glosa": "VEI AMABLE SIMPATIC",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "vei",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "amable",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "simpatic",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ells-vosaltres-amic-simpatic",
+   "frase": "Ells i vosaltres sou amics simpàtics.",
+   "orden_signos": [
+    "ells",
+    "vosaltres",
+    "amic",
+    "simpatic"
+   ],
+   "glosa": "ELLS VOSALTRES AMIC SIMPATIC",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "ells",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vosaltres",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "amic",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "simpatic",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "avui-yo-nervios-dema-tranquil",
+   "frase": "Avui estic nerviós; demà estaré tranquil.",
+   "orden_signos": [
+    "avui",
+    "yo",
+    "nervios",
+    "dema",
+    "tranquil"
+   ],
+   "glosa": "AVUI YO NERVIOS DEMA TRANQUIL",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "avui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nervios",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tranquil",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "nen-avorrit-jugar-voler",
+   "frase": "El nen està avorrit: vol jugar.",
+   "orden_signos": [
+    "nen",
+    "avorrit",
+    "jugar",
+    "voler"
+   ],
+   "glosa": "NEN AVORRIT JUGAR VOLER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "nen",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "avorrit",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jugar",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-por-nit-casa",
+   "frase": "De nit tinc por a casa.",
+   "orden_signos": [
+    "nit",
+    "yo",
+    "casa",
+    "por"
+   ],
+   "glosa": "NIT YO CASA POR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "nit",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "por",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "flor-bonic-agradar",
+   "frase": "M'agraden les flors boniques.",
+   "orden_signos": [
+    "flor",
+    "bonic",
+    "agradar"
+   ],
+   "glosa": "FLOR BONIC AGRADAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "flor",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bonic",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agradar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "poble-haver-hi-bar-restaurant",
+   "frase": "Al poble hi ha un bar i un restaurant.",
+   "orden_signos": [
+    "poble",
+    "bar",
+    "restaurant",
+    "haver-hi"
+   ],
+   "glosa": "POBLE BAR RESTAURANT HAVER-HI",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "poble",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bar",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "restaurant",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "estiu-vacances-familia-viatge",
+   "frase": "A l'estiu, de vacances, la família fa un viatge.",
+   "orden_signos": [
+    "estiu",
+    "vacances",
+    "familia",
+    "viatge"
+   ],
+   "glosa": "ESTIU VACANCES FAMILIA VIATGE",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "estiu",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vacances",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "viatge",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dissabte-festa-amic-casa",
+   "frase": "Dissabte hi ha festa a casa de l'amic.",
+   "orden_signos": [
+    "dissabte",
+    "festa",
+    "amic",
+    "casa"
+   ],
+   "glosa": "DISSABTE FESTA AMIC CASA",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "dissabte",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "festa",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "amic",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-catala-signar-saber",
+   "frase": "Sé signar en català.",
+   "orden_signos": [
+    "yo",
+    "catala",
+    "signar",
+    "saber"
+   ],
+   "glosa": "YO CATALA SIGNAR SABER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "catala",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "signar",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "saber",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mati-yo-esmorzar-pa-llet",
+   "frase": "Al matí esmorzo pa amb llet.",
+   "orden_signos": [
+    "mati",
+    "yo",
+    "esmorzar",
+    "pa",
+    "llet"
+   ],
+   "glosa": "MATI YO ESMORZAR PA LLET",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "mati",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "esmorzar",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llet",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hola-bon-dia-potser-dema-quedar",
+   "frase": "Hola, bon dia! Potser demà quedem.",
+   "orden_signos": [
+    "hola",
+    "bon-dia",
+    "potser",
+    "dema"
+   ],
+   "glosa": "HOLA BON-DIA POTSER DEMA",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "hola",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bon-dia",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "potser",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "d-acord-gracies-adeu-fins-dema",
+   "frase": "D'acord, gràcies. Adéu, fins demà!",
+   "orden_signos": [
+    "d-acord",
+    "gracies",
+    "adeu",
+    "fins",
+    "dema"
+   ],
+   "glosa": "D-ACORD GRACIES ADEU FINS DEMA",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "d-acord",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gracies",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "adeu",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fins",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-cosi-simpatic-amable",
+   "frase": "El teu cosí és simpàtic i amable.",
+   "orden_signos": [
+    "tu",
+    "cosi",
+    "simpatic",
+    "amable"
+   ],
+   "glosa": "TU COSI SIMPATIC AMABLE",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cosi",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "simpatic",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "amable",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "universitat-estudiar-institut-despres",
+   "frase": "Estudio a la universitat; abans, a l'institut.",
+   "orden_signos": [
+    "universitat",
+    "estudiar",
+    "institut"
+   ],
+   "glosa": "UNIVERSITAT ESTUDIAR INSTITUT",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "universitat",
+     "archivo": "u.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "estudiar",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "institut",
+     "archivo": "i.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "vacances-viatge-platja-familia",
+   "frase": "De vacances la família fa un viatge a la platja.",
+   "orden_signos": [
+    "vacances",
+    "familia",
+    "viatge",
+    "platja"
+   ],
+   "glosa": "VACANCES FAMILIA VIATGE PLATJA",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "vacances",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "viatge",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "platja",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "quant-val-entrepà-bar",
+   "frase": "Quant val l'entrepà al bar?",
+   "orden_signos": [
+    "bar",
+    "entrepa",
+    "quant-val"
+   ],
+   "glosa": "BAR ENTREPA QUANT-VAL",
+   "gramatica": "Interrogatiu al final, amb expressió facial de pregunta.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "bar",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "entrepa",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "quant-val",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "poble-festa-dissabte-nit",
+   "frase": "Dissabte a la nit hi ha festa al poble.",
+   "orden_signos": [
+    "dissabte",
+    "nit",
+    "poble",
+    "festa",
+    "haver-hi"
+   ],
+   "glosa": "DISSABTE NIT POBLE FESTA HAVER-HI",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "dissabte",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nit",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "poble",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "festa",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-no-saber-signar-aprendre-voler",
+   "frase": "No sé signar: vull aprendre.",
+   "orden_signos": [
+    "yo",
+    "no-saber",
+    "signar",
+    "aprendre",
+    "voler"
+   ],
+   "glosa": "YO NO-SABER SIGNAR APRENDRE VOLER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "no-saber",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "signar",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aprendre",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "despres-feina-yo-casa-tranquil",
+   "frase": "Després de la feina, a casa, estic tranquil.",
+   "orden_signos": [
+    "despres",
+    "feina",
+    "casa",
+    "yo",
+    "tranquil"
+   ],
+   "glosa": "DESPRES FEINA CASA YO TRANQUIL",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "despres",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "feina",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tranquil",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mes-tard-vosaltres-venir",
+   "frase": "Més tard veniu vosaltres.",
+   "orden_signos": [
+    "mes-tard",
+    "vosaltres",
+    "venir"
+   ],
+   "glosa": "MES-TARD VOSALTRES VENIR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "mes-tard",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vosaltres",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "venir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "abans-d-ahir-pluja-avui-sol",
+   "frase": "Abans-d'ahir plovia; avui fa sol.",
+   "orden_signos": [
+    "abans-d-ahir",
+    "pluja",
+    "avui"
+   ],
+   "glosa": "ABANS-D-AHIR PLUJA AVUI",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "tiempo",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "abans-d-ahir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pluja",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "avui",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
    "video": null,
    "puntos": null
   }
