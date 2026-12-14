@@ -12,7 +12,7 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 470,
+ "n_frases": 504,
  "vocabulario": [
   "a-baix",
   "a-dalt",
@@ -35,6 +35,7 @@
   "aixecar-se",
   "aixecar-se-llevar-se",
   "ajudar",
+  "al-final-ultim",
   "al-voltant",
   "alegre",
   "alegria",
@@ -43,6 +44,7 @@
   "altra-vegada",
   "alumne-alumna",
   "amable",
+  "amarg-amarga",
   "ambulancia",
   "amic",
   "anar",
@@ -74,14 +76,17 @@
   "avorrit",
   "avui",
   "baix-baixa-persona",
+  "balco",
   "banyera",
   "bar",
   "barat-barata",
   "basquet",
+  "besso-bessona-persona",
   "beure",
   "biblioteca",
   "blanc",
   "blau",
+  "bo",
   "boca",
   "bomber-bombera",
   "bombeta",
@@ -102,10 +107,12 @@
   "cadira",
   "cafe",
   "cafeteria",
+  "calendari",
   "calent-calenta",
   "calor",
   "cama",
   "cambra-de-bany",
+  "cambrer-cambrera",
   "caminar",
   "camio",
   "camisa",
@@ -116,7 +123,9 @@
   "carrer",
   "carretera",
   "carta",
+  "carta-menu",
   "casa",
+  "casat-casada",
   "catala",
   "ceba",
   "centre-comercial",
@@ -125,6 +134,7 @@
   "cinema",
   "cinturo",
   "ciutat",
+  "clar-clara",
   "classe",
   "coll",
   "com-estas",
@@ -140,7 +150,9 @@
   "covard-covarda",
   "crema-solar",
   "cuina",
+  "cuiner-cuinera",
   "cullera",
+  "cunyat-cunyada",
   "curios-curiosa",
   "curt-curta",
   "d-acord",
@@ -167,13 +179,17 @@
   "dissabte",
   "dit",
   "diumenge",
+  "divorciat-divorciada",
+  "dolc-dolca",
   "dolor",
   "dona",
   "dormir",
   "dormitori",
   "dos",
+  "dur-dura",
   "dutxa",
   "dutxar-se",
+  "edat",
   "educat-educada",
   "ells",
   "encendre-llum",
@@ -258,7 +274,9 @@
   "interessar",
   "internet",
   "jaqueta",
+  "jardi-de-casa",
   "joc",
+  "jove",
   "jugar",
   "juliol",
   "juny",
@@ -269,6 +287,7 @@
   "llegir",
   "lleig-lletja",
   "llet",
+  "lleuger-lleugera",
   "llibre",
   "llibreta",
   "llit",
@@ -298,6 +317,7 @@
   "microones",
   "migdia",
   "millor",
+  "minut",
   "missatge",
   "mitjons",
   "mobles",
@@ -305,6 +325,7 @@
   "molt-de-gust",
   "mosso-mossa-d-esquadra",
   "motxilla",
+  "mullat-mullada",
   "muntanya",
   "museu",
   "musica",
@@ -317,6 +338,7 @@
   "nen",
   "nena",
   "nervios",
+  "net-neta",
   "net-neta-adjectiu",
   "neu",
   "nevera",
@@ -333,6 +355,7 @@
   "octubre",
   "oficina",
   "on",
+  "oncle",
   "ordinador",
   "ou",
   "pa",
@@ -365,7 +388,9 @@
   "perdre",
   "pernil",
   "persona",
+  "pesat-pesada",
   "petit-petita",
+  "pis",
   "piscina",
   "pitjor",
   "pizza",
@@ -386,8 +411,10 @@
   "primavera",
   "professor",
   "propina",
+  "prou",
   "pujar",
   "quan",
+  "quan-futur",
   "quan-passat",
   "quant",
   "quant-val",
@@ -406,10 +433,14 @@
   "sabates",
   "saber",
   "sabo",
+  "sala-d-estar",
+  "salat",
   "saltar",
   "samarreta",
+  "sec-seca",
   "segur-segura",
   "sentiment",
+  "senzill-senzilla",
   "serios-seriosa",
   "setembre",
   "setmana",
@@ -420,6 +451,7 @@
   "simpatic",
   "sobre-damunt",
   "sofa",
+  "solter-soltera",
   "somriure",
   "sopa",
   "sopar",
@@ -430,6 +462,7 @@
   "supermercat",
   "tancat-tancada",
   "tarda",
+  "tardor",
   "targeta-de-credit",
   "taula",
   "taxi",
@@ -439,8 +472,11 @@
   "televisor",
   "tenir-rao",
   "tennis",
+  "terrassa",
   "texans",
+  "tia",
   "timid-timida",
+  "tiquet",
   "torrada",
   "tos",
   "tovallola-bany",
@@ -457,12 +493,17 @@
   "ulleres",
   "ulleres-de-sol",
   "ulls",
+  "ultim",
+  "un",
+  "una-mica",
   "una-vegada",
   "universitat",
   "urgencia",
   "vacances",
   "valent-valenta",
   "vei",
+  "vell-home",
+  "vella-dona",
   "vendre",
   "venir",
   "vent",
@@ -494,6 +535,7 @@
   "ahir",
   "aigua",
   "ajudar",
+  "al-final-ultim",
   "altra-persona",
   "altra-vegada",
   "alumne-alumna",
@@ -504,6 +546,7 @@
   "autobus",
   "avi",
   "avui",
+  "balco",
   "bar",
   "boca",
   "bomber-bombera",
@@ -518,6 +561,7 @@
   "cafe",
   "cama",
   "cambra-de-bany",
+  "cambrer-cambrera",
   "camio",
   "camisa",
   "carnaval",
@@ -531,6 +575,7 @@
   "cortina",
   "cotxe",
   "cuina",
+  "cuiner-cuinera",
   "cullera",
   "d-acord",
   "dema",
@@ -580,6 +625,8 @@
   "important",
   "internet",
   "jaqueta",
+  "jardi-de-casa",
+  "joc",
   "juliol",
   "juny",
   "lavabo",
@@ -589,6 +636,7 @@
   "llibre",
   "llit",
   "maig",
+  "maleta",
   "marc",
   "mare",
   "mati",
@@ -628,6 +676,7 @@
   "per-exemple",
   "perdo",
   "persona",
+  "pis",
   "pitjor",
   "pizza",
   "plat",
@@ -645,27 +694,36 @@
   "repetir",
   "restaurant",
   "sabates",
+  "sala-d-estar",
   "saltar",
   "samarreta",
   "setembre",
   "setmana",
   "si-condicional",
+  "sopa",
   "sovint",
   "supermercat",
+  "tardor",
   "taula",
   "taxi",
   "telefon",
   "telefon-mobil",
   "televisor",
+  "terrassa",
+  "tiquet",
+  "tovallola-bany",
   "treballador",
   "tren",
   "tu",
   "ulleres",
+  "ultim",
   "una-vegada",
   "universitat",
   "urgencia",
   "vacances",
   "vei",
+  "vell-home",
+  "vella-dona",
   "vent",
   "vespre",
   "viatge",
@@ -733,6 +791,9 @@
    "gracies",
    "si-us-plau"
   ],
+  "al-final-ultim": [
+   "yo"
+  ],
   "alegria": [
    "sentiment"
   ],
@@ -792,7 +853,8 @@
    "desar"
   ],
   "arribar": [
-   "quan-passat"
+   "quan-passat",
+   "retard"
   ],
   "arros": [
    "pollastre"
@@ -835,6 +897,9 @@
    "vespre",
    "yo"
   ],
+  "balco": [
+   "flor"
+  ],
   "banyera": [
    "dutxa"
   ],
@@ -845,6 +910,9 @@
   ],
   "basquet": [
    "jugar"
+  ],
+  "besso-bessona-persona": [
+   "jove"
   ],
   "beure": [
    "voler"
@@ -921,6 +989,7 @@
    "seure"
   ],
   "cafe": [
+   "amarg-amarga",
    "calent-calenta",
    "gelat",
    "llet",
@@ -929,6 +998,9 @@
   ],
   "cafeteria": [
    "cafe"
+  ],
+  "calendari": [
+   "veure"
   ],
   "calent-calenta": [
    "beure"
@@ -943,6 +1015,9 @@
   "cambra-de-bany": [
    "banyera",
    "tovallola-bany"
+  ],
+  "cambrer-cambrera": [
+   "carta-menu"
   ],
   "caminar": [
    "agradar"
@@ -969,6 +1044,9 @@
   ],
   "carta": [
    "escriure"
+  ],
+  "carta-menu": [
+   "portar"
   ],
   "casa": [
    "a-prop",
@@ -1074,8 +1152,14 @@
    "microones",
    "nevera"
   ],
+  "cuiner-cuinera": [
+   "menjar"
+  ],
   "cullera": [
    "voler"
+  ],
+  "cunyat-cunyada": [
+   "casat-casada"
   ],
   "d-acord": [
    "adeu",
@@ -1188,6 +1272,9 @@
    "dormir",
    "haver-hi"
   ],
+  "edat": [
+   "quant"
+  ],
   "ells": [
    "vosaltres"
   ],
@@ -1245,6 +1332,9 @@
   "esmorzar": [
    "anar",
    "pa"
+  ],
+  "esperar": [
+   "si-us-plau"
   ],
   "esport": [
    "agradar"
@@ -1336,6 +1426,7 @@
   ],
   "flor": [
    "bonic",
+   "haver-hi",
    "vermell"
   ],
   "forn": [
@@ -1383,6 +1474,7 @@
    "fred"
   ],
   "germa": [
+   "besso-bessona-persona",
    "casa",
    "enuig",
    "gandul-gandula"
@@ -1464,14 +1556,19 @@
    "interessar"
   ],
   "jaqueta": [
+   "lleuger-lleugera",
    "negre",
    "portar",
    "treure",
    "vermell",
    "voler"
   ],
+  "jardi-de-casa": [
+   "flor"
+  ],
   "joc": [
-   "jugar"
+   "jugar",
+   "senzill-senzilla"
   ],
   "jugar": [
    "voler"
@@ -1531,6 +1628,7 @@
   ],
   "maleta": [
    "equipatge",
+   "pesat-pesada",
    "targeta-de-credit"
   ],
   "mar": [
@@ -1564,6 +1662,7 @@
    "mobles"
   ],
   "menjar": [
+   "bo",
    "voler"
   ],
   "mercat": [
@@ -1586,7 +1685,12 @@
   ],
   "meu-meva": [
    "amic",
-   "casa"
+   "casa",
+   "cunyat-cunyada",
+   "germa",
+   "net-neta",
+   "oncle",
+   "tia"
   ],
   "microones": [
    "forn"
@@ -1594,6 +1698,9 @@
   "migdia": [
    "arros",
    "entrepa"
+  ],
+  "minut": [
+   "esperar"
   ],
   "missatge": [
    "telefon"
@@ -1666,6 +1773,9 @@
   "nervios": [
    "dema"
   ],
+  "net-neta": [
+   "petit-petita"
+  ],
   "neu": [
    "fred",
    "per-tot-arreu"
@@ -1719,6 +1829,9 @@
    "treballar",
    "viure"
   ],
+  "oncle": [
+   "solter-soltera"
+  ],
   "ordinador": [
    "a-dalt",
    "entendre",
@@ -1731,8 +1844,11 @@
   "pa": [
    "botiga",
    "dos",
+   "dur-dura",
    "llet",
    "pernil",
+   "prou",
+   "una-mica",
    "voler"
   ],
   "pagar": [
@@ -1794,6 +1910,7 @@
   ],
   "pastis": [
    "agradar",
+   "dolc-dolca",
    "menjar",
    "voler"
   ],
@@ -1827,6 +1944,9 @@
   ],
   "petit-petita": [
    "maco-maca"
+  ],
+  "pis": [
+   "gran"
   ],
   "piscina": [
    "nedar"
@@ -1884,6 +2004,9 @@
   "propina": [
    "pagar"
   ],
+  "prou": [
+   "voler"
+  ],
   "quant": [
    "pagar"
   ],
@@ -1920,11 +2043,16 @@
   "sabo": [
    "haver-hi"
   ],
+  "sala-d-estar": [
+   "clar-clara",
+   "sofa"
+  ],
   "saltar": [
    "agradar"
   ],
   "samarreta": [
    "negre",
+   "sec-seca",
    "vermell"
   ],
   "setembre": [
@@ -1953,9 +2081,11 @@
    "amable"
   ],
   "sofa": [
+   "haver-hi",
    "llegir"
   ],
   "sopa": [
+   "salat",
    "sopar"
   ],
   "sord": [
@@ -1975,6 +2105,9 @@
   ],
   "tarda": [
    "amic"
+  ],
+  "tardor": [
+   "fred"
   ],
   "targeta-de-credit": [
    "pagar"
@@ -2011,8 +2144,17 @@
   "tennis": [
    "jugar"
   ],
+  "terrassa": [
+   "yo"
+  ],
   "texans": [
    "mitjons"
+  ],
+  "tia": [
+   "divorciat-divorciada"
+  ],
+  "tiquet": [
+   "si-us-plau"
   ],
   "torrada": [
    "menjar"
@@ -2022,6 +2164,7 @@
    "metge"
   ],
   "tovallola-bany": [
+   "mullat-mullada",
    "xampu"
   ],
   "treballador": [
@@ -2031,6 +2174,7 @@
    "yo"
   ],
   "tren": [
+   "arribar",
    "metro",
    "rapid-rapida",
    "retard"
@@ -2047,10 +2191,12 @@
    "com-estas",
    "content",
    "cosi",
+   "edat",
    "menjar",
    "nom",
    "on",
    "sord",
+   "un",
    "venir"
   ],
   "ulleres": [
@@ -2061,6 +2207,15 @@
   ],
   "ulls": [
    "dolor"
+  ],
+  "ultim": [
+   "tren"
+  ],
+  "un": [
+   "minut"
+  ],
+  "una-mica": [
+   "voler"
   ],
   "una-vegada": [
    "yo"
@@ -2078,11 +2233,18 @@
   "vei": [
    "amable"
   ],
+  "vell-home": [
+   "amable"
+  ],
+  "vella-dona": [
+   "simpatic"
+  ],
   "vendre": [
    "voler"
   ],
   "venir": [
-   "quan"
+   "quan",
+   "quan-futur"
   ],
   "vent": [
    "fort-forta",
@@ -2145,6 +2307,7 @@
    "biblioteca",
    "cafe",
    "cafeteria",
+   "calendari",
    "cansament",
    "cansat",
    "casa",
@@ -18695,6 +18858,1108 @@
     {
      "palabra": "anar-al-metge",
      "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pastis-dolc-dolca",
+   "frase": "El pastís és dolç.",
+   "orden_signos": [
+    "pastis",
+    "dolc-dolca"
+   ],
+   "glosa": "PASTIS DOLC-DOLCA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "pastis",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolc-dolca",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cafe-amarg-amarga",
+   "frase": "El cafè és amarg.",
+   "orden_signos": [
+    "cafe",
+    "amarg-amarga"
+   ],
+   "glosa": "CAFE AMARG-AMARGA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "amarg-amarga",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "sopa-salat",
+   "frase": "La sopa és salada.",
+   "orden_signos": [
+    "sopa",
+    "salat"
+   ],
+   "glosa": "SOPA SALAT",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "sopa",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "salat",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tovallola-mullat-mullada",
+   "frase": "La tovallola està mullada.",
+   "orden_signos": [
+    "tovallola-bany",
+    "mullat-mullada"
+   ],
+   "glosa": "TOVALLOLA-BANY MULLAT-MULLADA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "tovallola-bany",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mullat-mullada",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "samarreta-sec-seca",
+   "frase": "La samarreta està seca.",
+   "orden_signos": [
+    "samarreta",
+    "sec-seca"
+   ],
+   "glosa": "SAMARRETA SEC-SECA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "samarreta",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sec-seca",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pa-dur-dura",
+   "frase": "El pa és dur.",
+   "orden_signos": [
+    "pa",
+    "dur-dura"
+   ],
+   "glosa": "PA DUR-DURA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "pa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dur-dura",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "jaqueta-lleuger-lleugera",
+   "frase": "La jaqueta és lleugera.",
+   "orden_signos": [
+    "jaqueta",
+    "lleuger-lleugera"
+   ],
+   "glosa": "JAQUETA LLEUGER-LLEUGERA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "jaqueta",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "lleuger-lleugera",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maleta-pesat-pesada",
+   "frase": "La maleta és pesada.",
+   "orden_signos": [
+    "maleta",
+    "pesat-pesada"
+   ],
+   "glosa": "MALETA PESAT-PESADA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "maleta",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pesat-pesada",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "sala-d-estar-clar-clara",
+   "frase": "La sala d'estar és clara.",
+   "orden_signos": [
+    "sala-d-estar",
+    "clar-clara"
+   ],
+   "glosa": "SALA-D-ESTAR CLAR-CLARA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "sala-d-estar",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "clar-clara",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "joc-senzill-senzilla",
+   "frase": "El joc és senzill.",
+   "orden_signos": [
+    "joc",
+    "senzill-senzilla"
+   ],
+   "glosa": "JOC SENZILL-SENZILLA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "joc",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "senzill-senzilla",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-una-mica-de-pa-voler",
+   "frase": "Vull una mica de pa.",
+   "orden_signos": [
+    "yo",
+    "pa",
+    "una-mica",
+    "voler"
+   ],
+   "glosa": "YO PA UNA-MICA VOLER",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "una-mica",
+     "archivo": "u.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-prou-de-pa-voler",
+   "frase": "En vull prou, de pa.",
+   "orden_signos": [
+    "yo",
+    "pa",
+    "prou",
+    "voler"
+   ],
+   "glosa": "YO PA PROU VOLER",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "prou",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tardor-fred",
+   "frase": "A la tardor fa fred.",
+   "orden_signos": [
+    "tardor",
+    "fred"
+   ],
+   "glosa": "TARDOR FRED",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "tiempo",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "tardor",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fred",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-calendari-veure",
+   "frase": "Miro el calendari.",
+   "orden_signos": [
+    "yo",
+    "calendari",
+    "veure"
+   ],
+   "glosa": "YO CALENDARI VEURE",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "tiempo",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "calendari",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "veure",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-un-minut-esperar",
+   "frase": "Espera un minut, si us plau.",
+   "orden_signos": [
+    "tu",
+    "un",
+    "minut",
+    "esperar",
+    "si-us-plau"
+   ],
+   "glosa": "TU UN MINUT ESPERAR SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "saludos",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "un",
+     "archivo": "u.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "minut",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "esperar",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "quan-futur-tu-venir",
+   "frase": "Quan vindràs?",
+   "orden_signos": [
+    "tu",
+    "venir",
+    "quan-futur"
+   ],
+   "glosa": "TU VENIR QUAN-FUTUR",
+   "gramatica": "Interrogatiu al final, amb expressió facial de pregunta.",
+   "tema": "tiempo",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "venir",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "quan-futur",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ultim-tren",
+   "frase": "L'últim tren arriba amb retard.",
+   "orden_signos": [
+    "ultim",
+    "tren",
+    "arribar",
+    "retard"
+   ],
+   "glosa": "ULTIM TREN ARRIBAR RETARD",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "ultim",
+     "archivo": "u.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tren",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "arribar",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "retard",
+     "archivo": "r.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "al-final-ultim-yo-content",
+   "frase": "Al final estic content.",
+   "orden_signos": [
+    "al-final-ultim",
+    "yo",
+    "content"
+   ],
+   "glosa": "AL-FINAL-ULTIM YO CONTENT",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "al-final-ultim",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "content",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tiquet-si-us-plau",
+   "frase": "El tiquet, si us plau.",
+   "orden_signos": [
+    "tiquet",
+    "si-us-plau"
+   ],
+   "glosa": "TIQUET SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "tiquet",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cunyat-casat-casada",
+   "frase": "El meu cunyat està casat.",
+   "orden_signos": [
+    "meu-meva",
+    "cunyat-cunyada",
+    "casat-casada"
+   ],
+   "glosa": "MEU-MEVA CUNYAT-CUNYADA CASAT-CASADA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "meu-meva",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cunyat-cunyada",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casat-casada",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "oncle-solter-soltera",
+   "frase": "El meu oncle és solter.",
+   "orden_signos": [
+    "meu-meva",
+    "oncle",
+    "solter-soltera"
+   ],
+   "glosa": "MEU-MEVA ONCLE SOLTER-SOLTERA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "meu-meva",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "oncle",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "solter-soltera",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tia-divorciat-divorciada",
+   "frase": "La meva tia està divorciada.",
+   "orden_signos": [
+    "meu-meva",
+    "tia",
+    "divorciat-divorciada"
+   ],
+   "glosa": "MEU-MEVA TIA DIVORCIAT-DIVORCIADA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "meu-meva",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tia",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "divorciat-divorciada",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "besso-bessona-persona-jove",
+   "frase": "El meu germà bessó és jove.",
+   "orden_signos": [
+    "meu-meva",
+    "germa",
+    "besso-bessona-persona",
+    "jove"
+   ],
+   "glosa": "MEU-MEVA GERMA BESSO-BESSONA-PERSONA JOVE",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "meu-meva",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "germa",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "besso-bessona-persona",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jove",
+     "archivo": "j.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "net-neta-petit-petita",
+   "frase": "El meu net és petit.",
+   "orden_signos": [
+    "meu-meva",
+    "net-neta",
+    "petit-petita"
+   ],
+   "glosa": "MEU-MEVA NET-NETA PETIT-PETITA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "meu-meva",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "net-neta",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "petit-petita",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "edat-quant-anys",
+   "frase": "Quina edat tens?",
+   "orden_signos": [
+    "tu",
+    "edat",
+    "quant"
+   ],
+   "glosa": "TU EDAT QUANT",
+   "gramatica": "Interrogatiu al final, amb expressió facial de pregunta.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "edat",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "quant",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "vell-home-amable",
+   "frase": "L'home vell és amable.",
+   "orden_signos": [
+    "vell-home",
+    "amable"
+   ],
+   "glosa": "VELL-HOME AMABLE",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "vell-home",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "amable",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "vella-dona-simpatic",
+   "frase": "La dona vella és simpàtica.",
+   "orden_signos": [
+    "vella-dona",
+    "simpatic"
+   ],
+   "glosa": "VELLA-DONA SIMPATIC",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "vella-dona",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "simpatic",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "jardi-de-casa-flors",
+   "frase": "Al jardí de casa hi ha flors.",
+   "orden_signos": [
+    "jardi-de-casa",
+    "flor",
+    "haver-hi"
+   ],
+   "glosa": "JARDI-DE-CASA FLOR HAVER-HI",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "jardi-de-casa",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "flor",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "balco-plantes",
+   "frase": "Al balcó hi ha plantes.",
+   "orden_signos": [
+    "balco",
+    "flor",
+    "haver-hi"
+   ],
+   "glosa": "BALCO FLOR HAVER-HI",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "balco",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "flor",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-terrassa-esmorzar",
+   "frase": "Esmorzo a la terrassa.",
+   "orden_signos": [
+    "terrassa",
+    "yo",
+    "esmorzar"
+   ],
+   "glosa": "TERRASSA YO ESMORZAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "terrassa",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "esmorzar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pis-gran",
+   "frase": "El pis és gran.",
+   "orden_signos": [
+    "pis",
+    "gran"
+   ],
+   "glosa": "PIS GRAN",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "pis",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gran",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "sala-d-estar-sofa",
+   "frase": "A la sala d'estar hi ha un sofà.",
+   "orden_signos": [
+    "sala-d-estar",
+    "sofa",
+    "haver-hi"
+   ],
+   "glosa": "SALA-D-ESTAR SOFA HAVER-HI",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "sala-d-estar",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sofa",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cuiner-cuinera-menjar-bo",
+   "frase": "El cuiner fa bon menjar.",
+   "orden_signos": [
+    "cuiner-cuinera",
+    "menjar",
+    "bo"
+   ],
+   "glosa": "CUINER-CUINERA MENJAR BO",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "cuiner-cuinera",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bo",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cambrer-cambrera-carta-menu",
+   "frase": "El cambrer porta la carta.",
+   "orden_signos": [
+    "cambrer-cambrera",
+    "carta-menu",
+    "portar"
+   ],
+   "glosa": "CAMBRER-CAMBRERA CARTA-MENU PORTAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "cambrer-cambrera",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "carta-menu",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "portar",
+     "archivo": "p.json",
      "n_frames": 24
     }
    ],
