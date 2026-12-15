@@ -12,7 +12,7 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 540,
+ "n_frases": 576,
  "vocabulario": [
   "a-baix",
   "a-dalt",
@@ -35,6 +35,7 @@
   "aixecar-se",
   "aixecar-se-llevar-se",
   "ajudar",
+  "ajuntament",
   "al-final-ultim",
   "al-voltant",
   "albercoc",
@@ -72,6 +73,7 @@
   "aturar-se",
   "autobus",
   "autocar",
+  "autopista",
   "avi",
   "aviat",
   "avisar",
@@ -80,9 +82,12 @@
   "avui",
   "baix-baixa-persona",
   "balco",
+  "banc-edifici",
   "banyera",
   "bar",
   "barat-barata",
+  "barret",
+  "barri",
   "basquet",
   "besso-bessona-persona",
   "beure",
@@ -124,7 +129,9 @@
   "cansament",
   "cansat",
   "car-cara",
+  "carn",
   "carnaval",
+  "carnisseria",
   "carpeta",
   "carrer",
   "carretera",
@@ -132,7 +139,9 @@
   "carta-menu",
   "casa",
   "casat-casada",
+  "castanyada",
   "catala",
+  "catifa",
   "ceba",
   "centre-comercial",
   "cervesa",
@@ -143,14 +152,18 @@
   "ciutat",
   "clar-clara",
   "classe",
+  "coca",
   "cogombre",
+  "coixi",
   "coll",
   "com-estas",
+  "comissaria",
   "company",
   "comparar",
   "comprar",
   "content",
   "correu-electronic",
+  "correus",
   "cortina",
   "cosi",
   "cosir",
@@ -187,6 +200,7 @@
   "dinar",
   "diners",
   "dins-dintre",
+  "discoteca",
   "dissabte",
   "dit",
   "diumenge",
@@ -241,11 +255,15 @@
   "fer",
   "fer-falta",
   "fer-un-peto",
+  "ferreteria",
   "festa",
+  "festa-major",
+  "figa",
   "fill",
   "finestra",
   "fins",
   "flam",
+  "fleca",
   "flor",
   "fora",
   "forn",
@@ -254,6 +272,7 @@
   "fosc-fosca",
   "fred",
   "fruita",
+  "fruiteria",
   "futbol",
   "futur",
   "gandul-gandula",
@@ -265,6 +284,7 @@
   "gener",
   "generos-generosa",
   "germa",
+  "gimnas",
   "gorra",
   "gos",
   "got",
@@ -304,6 +324,7 @@
   "llarg-llarga",
   "llegir",
   "lleig-lletja",
+  "llencol",
   "llentia",
   "llet",
   "lleuger-lleugera",
@@ -323,6 +344,7 @@
   "malament",
   "maleta",
   "mandarina",
+  "manta",
   "mantega",
   "mapa",
   "mar",
@@ -409,8 +431,10 @@
   "pasta-de-dents",
   "pastanaga",
   "pastis",
+  "pastisseria",
   "pebrot",
   "peix",
+  "peixateria",
   "pensar",
   "per-exemple",
   "per-tot-arreu",
@@ -420,15 +444,19 @@
   "perdre",
   "pernil",
   "pernil-dolc",
+  "perruqueria",
   "persona",
   "pesat-pesada",
   "petit-petita",
+  "pijama",
   "pinya",
   "pis",
   "piscina",
   "pissarra",
   "pitjor",
   "pizza",
+  "placa",
+  "planxa",
   "plat",
   "platja",
   "plorar",
@@ -437,6 +465,7 @@
   "policia",
   "pollastre",
   "poma",
+  "pont",
   "por",
   "porta",
   "portar",
@@ -447,6 +476,7 @@
   "professor",
   "propina",
   "prou",
+  "pruna",
   "pujar",
   "quan",
   "quan-futur",
@@ -457,15 +487,20 @@
   "quedar-se",
   "qui",
   "quina-hora-es",
+  "quiosc",
+  "raim",
   "rapid-rapida",
   "raspall-de-dents",
   "rebedor",
   "recepta-medica",
   "rellotge",
   "rentadora",
+  "rentaplats",
   "repetir",
   "restaurant",
   "retard",
+  "riu",
+  "sabateria",
   "sabates",
   "saber",
   "sabo",
@@ -473,8 +508,11 @@
   "salat",
   "saltar",
   "samarreta",
+  "sant-joan",
+  "sant-jordi",
   "sec-seca",
   "segur-segura",
+  "semafor",
   "sentiment",
   "senzill-senzilla",
   "serios-seriosa",
@@ -576,6 +614,7 @@
   "ahir",
   "aigua",
   "ajudar",
+  "ajuntament",
   "al-final-ultim",
   "albercoc",
   "altra-persona",
@@ -588,6 +627,7 @@
   "arbre",
   "assignatura",
   "autobus",
+  "autopista",
   "avi",
   "avui",
   "balco",
@@ -612,12 +652,15 @@
   "carpeta",
   "carrer",
   "casa",
+  "castanyada",
+  "catifa",
   "ceba",
   "cervesa",
   "ciclisme",
   "cirera",
   "classe",
   "cogombre",
+  "coixi",
   "com-estas",
   "cortina",
   "cotxe",
@@ -654,6 +697,7 @@
   "farmacia",
   "febrer",
   "fer-falta",
+  "festa-major",
   "fins",
   "flor",
   "forquilla",
@@ -731,6 +775,7 @@
   "pastanaga",
   "pastis",
   "pebrot",
+  "peixateria",
   "per-exemple",
   "perdo",
   "persona",
@@ -738,16 +783,21 @@
   "pis",
   "pitjor",
   "pizza",
+  "placa",
   "plat",
   "platja",
   "poble",
+  "policia",
+  "pont",
   "potser",
   "present",
   "primavera",
   "professor",
+  "pruna",
   "quant",
   "que",
   "quina-hora-es",
+  "raim",
   "rebedor",
   "rellotge",
   "repetir",
@@ -756,6 +806,9 @@
   "sala-d-estar",
   "saltar",
   "samarreta",
+  "sant-joan",
+  "sant-jordi",
+  "semafor",
   "setembre",
   "setmana",
   "si-condicional",
@@ -853,6 +906,9 @@
    "gracies",
    "si-us-plau"
   ],
+  "ajuntament": [
+   "placa"
+  ],
   "al-final-ultim": [
    "yo"
   ],
@@ -947,6 +1003,9 @@
   "autocar": [
    "anar"
   ],
+  "autopista": [
+   "cotxe"
+  ],
   "avi": [
    "afectuos-afectuosa",
    "casa",
@@ -971,6 +1030,9 @@
   "balco": [
    "flor"
   ],
+  "banc-edifici": [
+   "diners"
+  ],
   "banyera": [
    "dutxa"
   ],
@@ -978,6 +1040,12 @@
    "entrepa",
    "esmorzar",
    "restaurant"
+  ],
+  "barret": [
+   "portar"
+  ],
+  "barri": [
+   "tranquil"
   ],
   "basquet": [
    "jugar"
@@ -1106,13 +1174,20 @@
   "camisa": [
    "brut-bruta",
    "negre",
+   "planxa",
    "vermell"
   ],
   "cansat": [
    "dormir"
   ],
+  "carn": [
+   "comprar"
+  ],
   "carnaval": [
    "yo"
+  ],
+  "carnisseria": [
+   "carn"
   ],
   "carpeta": [
    "vermell"
@@ -1153,9 +1228,15 @@
    "viure",
    "yo"
   ],
+  "castanyada": [
+   "tardor"
+  ],
   "catala": [
    "estudiar",
    "signar"
+  ],
+  "catifa": [
+   "sala-d-estar"
   ],
   "ceba": [
    "agradar"
@@ -1191,8 +1272,14 @@
    "professor",
    "signar"
   ],
+  "coca": [
+   "menjar"
+  ],
   "cogombre": [
    "verd"
+  ],
+  "coixi": [
+   "llit"
   ],
   "coll": [
    "dolor"
@@ -1211,6 +1298,9 @@
   "correu-electronic": [
    "escriure"
   ],
+  "correus": [
+   "carta"
+  ],
   "cortina": [
    "vermell"
   ],
@@ -1227,6 +1317,7 @@
    "casa",
    "cinturo",
    "garatge",
+   "haver-hi",
    "parquing",
    "vendre"
   ],
@@ -1292,6 +1383,7 @@
    "rentadora"
   ],
   "diari": [
+   "comprar",
    "sofa"
   ],
   "diarrea": [
@@ -1321,7 +1413,11 @@
    "yo"
   ],
   "diners": [
-   "pagar"
+   "pagar",
+   "treure"
+  ],
+  "discoteca": [
+   "anar"
   ],
   "dissabte": [
    "amic",
@@ -1329,6 +1425,7 @@
    "festa",
    "futbol",
    "nit",
+   "nosaltres",
    "yo"
   ],
   "dit": [
@@ -1442,7 +1539,8 @@
    "si-us-plau"
   ],
   "esport": [
-   "agradar"
+   "agradar",
+   "fer"
   ],
   "esquena": [
    "dolor"
@@ -1520,10 +1618,19 @@
   "fer-un-peto": [
    "somriure"
   ],
+  "ferreteria": [
+   "comprar"
+  ],
   "festa": [
    "amic",
    "anar",
    "haver-hi"
+  ],
+  "festa-major": [
+   "musica"
+  ],
+  "figa": [
+   "menjar"
   ],
   "finestra": [
    "porta"
@@ -1534,6 +1641,9 @@
   ],
   "flam": [
    "voler"
+  ],
+  "fleca": [
+   "pa"
   ],
   "flor": [
    "bonic",
@@ -1556,7 +1666,11 @@
    "jaqueta"
   ],
   "fruita": [
+   "comprar",
    "poma"
+  ],
+  "fruiteria": [
+   "fruita"
   ],
   "futbol": [
    "guanyar",
@@ -1589,6 +1703,9 @@
    "casa",
    "enuig",
    "gandul-gandula"
+  ],
+  "gimnas": [
+   "esport"
   ],
   "gorra": [
    "ulleres-de-sol"
@@ -1624,7 +1741,8 @@
   "hivern": [
    "esqui",
    "fred",
-   "neu"
+   "neu",
+   "yo"
   ],
   "hola": [
    "amic",
@@ -1710,6 +1828,9 @@
    "escola",
    "escriure"
   ],
+  "llencol": [
+   "blanc"
+  ],
   "llentia": [
    "bo"
   ],
@@ -1729,7 +1850,8 @@
   ],
   "llit": [
    "a-dalt",
-   "dormir"
+   "dormir",
+   "llencol"
   ],
   "lluna": [
    "veure"
@@ -1834,6 +1956,7 @@
   ],
   "meu-meva": [
    "amic",
+   "barri",
    "casa",
    "cunyat-cunyada",
    "germa",
@@ -1886,7 +2009,8 @@
   ],
   "musica": [
    "agradar",
-   "escuchar"
+   "escuchar",
+   "haver-hi"
   ],
   "nadal": [
    "familia",
@@ -1914,6 +2038,7 @@
    "casa",
    "escola",
    "joc",
+   "jugar",
    "macarrons",
    "pas-de-vianants",
    "petit-petita"
@@ -1940,6 +2065,7 @@
   ],
   "nit": [
    "farmacia",
+   "festa",
    "fosc-fosca",
    "lluna",
    "poble",
@@ -1963,7 +2089,9 @@
    "yo"
   ],
   "nosaltres": [
+   "coca",
    "content",
+   "discoteca",
    "igual"
   ],
   "novembre": [
@@ -1998,6 +2126,7 @@
   ],
   "pa": [
    "botiga",
+   "comprar",
    "dos",
    "dur-dura",
    "llet",
@@ -2069,15 +2198,22 @@
   ],
   "pastis": [
    "agradar",
+   "comprar",
    "dolc-dolca",
    "menjar",
    "voler"
+  ],
+  "pastisseria": [
+   "pastis"
   ],
   "pebrot": [
    "vermell"
   ],
   "peix": [
    "agradar"
+  ],
+  "peixateria": [
+   "peix"
   ],
   "per-exemple": [
    "a-veure"
@@ -2106,12 +2242,18 @@
   "pernil-dolc": [
    "voler"
   ],
+  "perruqueria": [
+   "anar"
+  ],
   "persona": [
    "comparar",
    "generos-generosa"
   ],
   "petit-petita": [
    "maco-maca"
+  ],
+  "pijama": [
+   "dormir"
   ],
   "pinya": [
    "dolc-dolca"
@@ -2129,10 +2271,14 @@
    "pernil",
    "voler"
   ],
+  "placa": [
+   "nen"
+  ],
   "plat": [
    "forquilla",
    "llentia",
    "net-neta-adjectiu",
+   "rentaplats",
    "voler"
   ],
   "platja": [
@@ -2148,13 +2294,17 @@
    "festa"
   ],
   "policia": [
-   "ambulancia"
+   "ambulancia",
+   "comissaria"
   ],
   "pollastre": [
    "menjar"
   ],
   "poma": [
    "pera"
+  ],
+  "pont": [
+   "riu"
   ],
   "potser": [
    "dema"
@@ -2183,6 +2333,9 @@
   "prou": [
    "voler"
   ],
+  "pruna": [
+   "vermell"
+  ],
   "quant": [
    "pagar"
   ],
@@ -2191,6 +2344,12 @@
   ],
   "que": [
    "estudiar"
+  ],
+  "quiosc": [
+   "diari"
+  ],
+  "raim": [
+   "dolc-dolca"
   ],
   "raspall-de-dents": [
    "pasta-de-dents"
@@ -2216,7 +2375,11 @@
    "treballar",
    "yo"
   ],
+  "sabateria": [
+   "sabates"
+  ],
   "sabates": [
+   "comprar",
    "perdre"
   ],
   "sabo": [
@@ -2232,6 +2395,16 @@
   "samarreta": [
    "negre",
    "sec-seca",
+   "vermell"
+  ],
+  "sant-joan": [
+   "nit",
+   "nosaltres"
+  ],
+  "sant-jordi": [
+   "yo"
+  ],
+  "semafor": [
    "vermell"
   ],
   "setembre": [
@@ -2489,14 +2662,18 @@
    "aspiradora",
    "avi",
    "avorriment",
+   "banc-edifici",
    "bar",
+   "barret",
    "biblioteca",
    "boligraf",
    "cafe",
    "cafeteria",
    "calendari",
+   "camisa",
    "cansament",
    "cansat",
+   "carnisseria",
    "casa",
    "catala",
    "cinema",
@@ -2505,6 +2682,7 @@
    "coll",
    "company",
    "content",
+   "correus",
    "cosi",
    "cosir",
    "croissant",
@@ -2528,19 +2706,26 @@
    "familia",
    "febre",
    "fer-un-peto",
+   "ferreteria",
+   "figa",
    "fill",
+   "fleca",
+   "fruiteria",
    "futbol",
    "germa",
+   "gimnas",
    "gorra",
    "grip",
    "guitarra",
    "hamburguesa",
+   "llibre",
    "llibreta",
    "mal-de-panxa",
    "mal-de-queixal",
    "malalt",
    "malament",
    "maleta",
+   "manta",
    "mar",
    "mareig",
    "mercat",
@@ -2557,9 +2742,15 @@
    "pa",
    "panxa",
    "parada-d-autobus",
+   "pastisseria",
    "peix",
+   "perruqueria",
+   "pijama",
+   "plat",
    "propina",
+   "quiosc",
    "restaurant",
+   "sabateria",
    "sord",
    "telefon",
    "tenir-rao",
@@ -21342,6 +21533,1230 @@
     }
    ],
    "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "raim-dolc-dolca",
+   "frase": "El raïm és dolç.",
+   "orden_signos": [
+    "raim",
+    "dolc-dolca"
+   ],
+   "glosa": "RAIM DOLC-DOLCA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "raim",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolc-dolca",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-figa-menjar",
+   "frase": "Menjo una figa.",
+   "orden_signos": [
+    "yo",
+    "figa",
+    "menjar"
+   ],
+   "glosa": "YO FIGA MENJAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "figa",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pruna-vermell",
+   "frase": "La pruna és vermella.",
+   "orden_signos": [
+    "pruna",
+    "vermell"
+   ],
+   "glosa": "PRUNA VERMELL",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "pruna",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vermell",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "sant-joan-coca",
+   "frase": "Per Sant Joan mengem coca.",
+   "orden_signos": [
+    "sant-joan",
+    "nosaltres",
+    "coca",
+    "menjar"
+   ],
+   "glosa": "SANT-JOAN NOSALTRES COCA MENJAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "sant-joan",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nosaltres",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "coca",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pastisseria-pastis-comprar",
+   "frase": "Compro un pastís a la pastisseria.",
+   "orden_signos": [
+    "yo",
+    "pastisseria",
+    "pastis",
+    "comprar"
+   ],
+   "glosa": "YO PASTISSERIA PASTIS COMPRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pastisseria",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pastis",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "fleca-pa-comprar",
+   "frase": "Compro pa a la fleca.",
+   "orden_signos": [
+    "yo",
+    "fleca",
+    "pa",
+    "comprar"
+   ],
+   "glosa": "YO FLECA PA COMPRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fleca",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "carnisseria-carn-comprar",
+   "frase": "Compro carn a la carnisseria.",
+   "orden_signos": [
+    "yo",
+    "carnisseria",
+    "carn",
+    "comprar"
+   ],
+   "glosa": "YO CARNISSERIA CARN COMPRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "carnisseria",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "carn",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "peixateria-peix-fresc",
+   "frase": "A la peixateria el peix és fresc.",
+   "orden_signos": [
+    "peixateria",
+    "peix"
+   ],
+   "glosa": "PEIXATERIA PEIX",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "peixateria",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "peix",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "fruiteria-fruita-comprar",
+   "frase": "Compro fruita a la fruiteria.",
+   "orden_signos": [
+    "yo",
+    "fruiteria",
+    "fruita",
+    "comprar"
+   ],
+   "glosa": "YO FRUITERIA FRUITA COMPRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fruiteria",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fruita",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "quiosc-diari-comprar",
+   "frase": "Compro el diari al quiosc.",
+   "orden_signos": [
+    "yo",
+    "quiosc",
+    "diari",
+    "comprar"
+   ],
+   "glosa": "YO QUIOSC DIARI COMPRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "quiosc",
+     "archivo": "q.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "diari",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ajuntament-placa",
+   "frase": "L'ajuntament és a la plaça.",
+   "orden_signos": [
+    "ajuntament",
+    "placa"
+   ],
+   "glosa": "AJUNTAMENT PLACA",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "ajuntament",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "placa",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "barri-tranquil",
+   "frase": "El meu barri és tranquil.",
+   "orden_signos": [
+    "meu-meva",
+    "barri",
+    "tranquil"
+   ],
+   "glosa": "MEU-MEVA BARRI TRANQUIL",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "meu-meva",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "barri",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tranquil",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "placa-nens-jugar",
+   "frase": "Els nens juguen a la plaça.",
+   "orden_signos": [
+    "placa",
+    "nen",
+    "jugar"
+   ],
+   "glosa": "PLACA NEN JUGAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "placa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nen",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jugar",
+     "archivo": "j.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pont-riu",
+   "frase": "El pont passa per sobre del riu.",
+   "orden_signos": [
+    "pont",
+    "riu"
+   ],
+   "glosa": "PONT RIU",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "pont",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "riu",
+     "archivo": "r.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "semafor-vermell",
+   "frase": "El semàfor està vermell.",
+   "orden_signos": [
+    "semafor",
+    "vermell"
+   ],
+   "glosa": "SEMAFOR VERMELL",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "semafor",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vermell",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "autopista-cotxe",
+   "frase": "A l'autopista hi ha molts cotxes.",
+   "orden_signos": [
+    "autopista",
+    "cotxe",
+    "haver-hi"
+   ],
+   "glosa": "AUTOPISTA COTXE HAVER-HI",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "autopista",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cotxe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "banc-edifici-diners",
+   "frase": "Trec diners del banc.",
+   "orden_signos": [
+    "yo",
+    "banc-edifici",
+    "diners",
+    "treure"
+   ],
+   "glosa": "YO BANC-EDIFICI DINERS TREURE",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "banc-edifici",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "diners",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "treure",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "correus-carta-enviar",
+   "frase": "Envio una carta a correus.",
+   "orden_signos": [
+    "yo",
+    "correus",
+    "carta"
+   ],
+   "glosa": "YO CORREUS CARTA",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "correus",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "carta",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "comissaria-policia",
+   "frase": "La policia és a la comissaria.",
+   "orden_signos": [
+    "policia",
+    "comissaria"
+   ],
+   "glosa": "POLICIA COMISSARIA",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "policia",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comissaria",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "perruqueria-cabell",
+   "frase": "Vaig a la perruqueria.",
+   "orden_signos": [
+    "yo",
+    "perruqueria",
+    "anar"
+   ],
+   "glosa": "YO PERRUQUERIA ANAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "perruqueria",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "sabateria-sabates-comprar",
+   "frase": "Compro sabates a la sabateria.",
+   "orden_signos": [
+    "yo",
+    "sabateria",
+    "sabates",
+    "comprar"
+   ],
+   "glosa": "YO SABATERIA SABATES COMPRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sabateria",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sabates",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ferreteria-martell",
+   "frase": "Compro eines a la ferreteria.",
+   "orden_signos": [
+    "yo",
+    "ferreteria",
+    "comprar"
+   ],
+   "glosa": "YO FERRETERIA COMPRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ferreteria",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "gimnas-esport",
+   "frase": "Faig esport al gimnàs.",
+   "orden_signos": [
+    "yo",
+    "gimnas",
+    "esport",
+    "fer"
+   ],
+   "glosa": "YO GIMNAS ESPORT FER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gimnas",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "esport",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "discoteca-dissabte-ballar",
+   "frase": "Dissabte anem a la discoteca.",
+   "orden_signos": [
+    "dissabte",
+    "nosaltres",
+    "discoteca",
+    "anar"
+   ],
+   "glosa": "DISSABTE NOSALTRES DISCOTECA ANAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "dissabte",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nosaltres",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "discoteca",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "festa-major-musica",
+   "frase": "A la festa major hi ha música.",
+   "orden_signos": [
+    "festa-major",
+    "musica",
+    "haver-hi"
+   ],
+   "glosa": "FESTA-MAJOR MUSICA HAVER-HI",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "festa-major",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "musica",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "sant-jordi-llibre-rosa",
+   "frase": "Per Sant Jordi regalo un llibre.",
+   "orden_signos": [
+    "sant-jordi",
+    "yo",
+    "llibre"
+   ],
+   "glosa": "SANT-JORDI YO LLIBRE",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "sant-jordi",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llibre",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "sant-joan-festa",
+   "frase": "La nit de Sant Joan és una festa.",
+   "orden_signos": [
+    "sant-joan",
+    "nit",
+    "festa"
+   ],
+   "glosa": "SANT-JOAN NIT FESTA",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "sant-joan",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nit",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "festa",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "castanyada-tardor",
+   "frase": "La Castanyada és a la tardor.",
+   "orden_signos": [
+    "castanyada",
+    "tardor"
+   ],
+   "glosa": "CASTANYADA TARDOR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "castanyada",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tardor",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pijama-dormir",
+   "frase": "Em poso el pijama per dormir.",
+   "orden_signos": [
+    "yo",
+    "pijama",
+    "dormir"
+   ],
+   "glosa": "YO PIJAMA DORMIR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pijama",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "llit-llencol-blanc",
+   "frase": "El llençol del llit és blanc.",
+   "orden_signos": [
+    "llit",
+    "llencol",
+    "blanc"
+   ],
+   "glosa": "LLIT LLENCOL BLANC",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "llit",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llencol",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "blanc",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "coixi-llit",
+   "frase": "El coixí és al llit.",
+   "orden_signos": [
+    "coixi",
+    "llit"
+   ],
+   "glosa": "COIXI LLIT",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "coixi",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llit",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "catifa-sala-d-estar",
+   "frase": "La catifa és a la sala d'estar.",
+   "orden_signos": [
+    "catifa",
+    "sala-d-estar"
+   ],
+   "glosa": "CATIFA SALA-D-ESTAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "catifa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sala-d-estar",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "manta-fred",
+   "frase": "A l'hivern faig servir una manta.",
+   "orden_signos": [
+    "hivern",
+    "yo",
+    "manta"
+   ],
+   "glosa": "HIVERN YO MANTA",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "hivern",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "manta",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "barret-sol",
+   "frase": "Porto un barret quan fa sol.",
+   "orden_signos": [
+    "yo",
+    "barret",
+    "portar"
+   ],
+   "glosa": "YO BARRET PORTAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "barret",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "portar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "planxa-camisa",
+   "frase": "Planxo la camisa.",
+   "orden_signos": [
+    "yo",
+    "camisa",
+    "planxa"
+   ],
+   "glosa": "YO CAMISA PLANXA",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "camisa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "planxa",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "rentaplats-plats",
+   "frase": "Poso els plats al rentaplats.",
+   "orden_signos": [
+    "yo",
+    "plat",
+    "rentaplats"
+   ],
+   "glosa": "YO PLAT RENTAPLATS",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "plat",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "rentaplats",
+     "archivo": "r.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
    "video": null,
    "puntos": null
   }
