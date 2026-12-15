@@ -26433,7 +26433,7 @@
   },
   {
    "id": "aixeta-aigua",
-   "frase": "Obro l'aixeta i surt aigua.",
+   "frase": "De l'aixeta surt aigua.",
    "orden_signos": [
     "aixeta",
     "aigua"
