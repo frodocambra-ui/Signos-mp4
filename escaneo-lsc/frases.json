@@ -23033,7 +23033,7 @@
   },
   {
    "id": "alberginia-cuinar",
-   "frase": "Cuino una albergínia.",
+   "frase": "Faig una albergínia.",
    "orden_signos": [
     "yo",
     "alberginia",
@@ -23175,7 +23175,7 @@
   },
   {
    "id": "coliflor-bullir",
-   "frase": "Bullim la coliflor.",
+   "frase": "Fem coliflor.",
    "orden_signos": [
     "nosaltres",
     "coliflor",
@@ -23447,7 +23447,7 @@
   },
   {
    "id": "sucre-cafe",
-   "frase": "Prenc el cafè amb sucre.",
+   "frase": "Faig el cafè amb sucre.",
    "orden_signos": [
     "yo",
     "cafe",
@@ -24089,7 +24089,7 @@
   },
   {
    "id": "allioli-pa",
-   "frase": "Menjo pa amb allioli.",
+   "frase": "Faig pa amb allioli.",
    "orden_signos": [
     "yo",
     "pa",
