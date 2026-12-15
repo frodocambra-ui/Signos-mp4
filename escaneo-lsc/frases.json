@@ -12,7 +12,7 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 504,
+ "n_frases": 540,
  "vocabulario": [
   "a-baix",
   "a-dalt",
@@ -37,6 +37,7 @@
   "ajudar",
   "al-final-ultim",
   "al-voltant",
+  "albercoc",
   "alegre",
   "alegria",
   "alt-alta-persones-i-animals",
@@ -44,6 +45,7 @@
   "altra-vegada",
   "alumne-alumna",
   "amable",
+  "amanida",
   "amarg-amarga",
   "ambulancia",
   "amic",
@@ -65,6 +67,7 @@
   "ascensor",
   "aspiradora",
   "assenyalar",
+  "assignatura",
   "atletisme",
   "aturar-se",
   "autobus",
@@ -88,6 +91,8 @@
   "blau",
   "bo",
   "boca",
+  "bolet",
+  "boligraf",
   "bomber-bombera",
   "bombeta",
   "bon-any",
@@ -120,6 +125,7 @@
   "cansat",
   "car-cara",
   "carnaval",
+  "carpeta",
   "carrer",
   "carretera",
   "carta",
@@ -133,9 +139,11 @@
   "ciclisme",
   "cinema",
   "cinturo",
+  "cirera",
   "ciutat",
   "clar-clara",
   "classe",
+  "cogombre",
   "coll",
   "com-estas",
   "company",
@@ -149,6 +157,8 @@
   "cotxe",
   "covard-covarda",
   "crema-solar",
+  "croissant",
+  "croqueta",
   "cuina",
   "cuiner-cuinera",
   "cullera",
@@ -169,6 +179,7 @@
   "detergent",
   "diari",
   "diarrea",
+  "diccionari",
   "dijous",
   "dilluns",
   "dimarts",
@@ -193,6 +204,7 @@
   "educat-educada",
   "ells",
   "encendre-llum",
+  "enciam",
   "ensenyar",
   "entendre",
   "entrepa",
@@ -208,6 +220,7 @@
   "escuchar",
   "esglesia",
   "esmorzar",
+  "espagueti",
   "esperar",
   "esport",
   "esquena",
@@ -217,6 +230,7 @@
   "estiu",
   "estudiar",
   "euro",
+  "examen",
   "explicar",
   "faldilla",
   "familia",
@@ -231,6 +245,7 @@
   "fill",
   "finestra",
   "fins",
+  "flam",
   "flor",
   "fora",
   "forn",
@@ -260,6 +275,7 @@
   "guants",
   "guanyar",
   "guitarra",
+  "hamburguesa",
   "haver-hi",
   "hivern",
   "hola",
@@ -280,12 +296,15 @@
   "jugar",
   "juliol",
   "juny",
+  "kiwi",
+  "lasanya",
   "lavabo",
   "lent-lenta",
   "llapis",
   "llarg-llarga",
   "llegir",
   "lleig-lletja",
+  "llentia",
   "llet",
   "lleuger-lleugera",
   "llibre",
@@ -293,19 +312,28 @@
   "llit",
   "lluna",
   "lluny",
+  "macarrons",
   "maco-maca",
+  "maduixot",
+  "magdalena",
   "maig",
   "mal-de-panxa",
   "mal-de-queixal",
   "malalt",
   "malament",
   "maleta",
+  "mandarina",
+  "mantega",
+  "mapa",
   "mar",
   "marc",
   "mare",
   "mareig",
   "mati",
   "matinada",
+  "mel",
+  "melmelada",
+  "melo",
   "menjador",
   "menjar",
   "mercat",
@@ -323,6 +351,7 @@
   "mobles",
   "moc",
   "molt-de-gust",
+  "mongeta",
   "mosso-mossa-d-esquadra",
   "motxilla",
   "mullat-mullada",
@@ -378,7 +407,10 @@
   "passeig",
   "passejar",
   "pasta-de-dents",
+  "pastanaga",
   "pastis",
+  "pebrot",
+  "peix",
   "pensar",
   "per-exemple",
   "per-tot-arreu",
@@ -387,11 +419,14 @@
   "perdonar",
   "perdre",
   "pernil",
+  "pernil-dolc",
   "persona",
   "pesat-pesada",
   "petit-petita",
+  "pinya",
   "pis",
   "piscina",
+  "pissarra",
   "pitjor",
   "pizza",
   "plat",
@@ -425,6 +460,7 @@
   "rapid-rapida",
   "raspall-de-dents",
   "rebedor",
+  "recepta-medica",
   "rellotge",
   "rentadora",
   "repetir",
@@ -449,6 +485,7 @@
   "si-us-plau",
   "signar",
   "simpatic",
+  "sindria",
   "sobre-damunt",
   "sofa",
   "solter-soltera",
@@ -464,6 +501,7 @@
   "tarda",
   "tardor",
   "targeta-de-credit",
+  "taronja",
   "taula",
   "taxi",
   "teatre",
@@ -477,6 +515,7 @@
   "tia",
   "timid-timida",
   "tiquet",
+  "tomaquet",
   "torrada",
   "tos",
   "tovallola-bany",
@@ -488,6 +527,7 @@
   "treure",
   "trist",
   "tristesa",
+  "trobar",
   "trucar-per-telefon",
   "tu",
   "ulleres",
@@ -507,6 +547,7 @@
   "vendre",
   "venir",
   "vent",
+  "verd",
   "vergonya",
   "veritat",
   "vermell",
@@ -536,13 +577,16 @@
   "aigua",
   "ajudar",
   "al-final-ultim",
+  "albercoc",
   "altra-persona",
   "altra-vegada",
   "alumne-alumna",
+  "amanida",
   "ambulancia",
   "amic",
   "aniversari-festa",
   "arbre",
+  "assignatura",
   "autobus",
   "avi",
   "avui",
@@ -565,12 +609,15 @@
   "camio",
   "camisa",
   "carnaval",
+  "carpeta",
   "carrer",
   "casa",
   "ceba",
   "cervesa",
   "ciclisme",
+  "cirera",
   "classe",
+  "cogombre",
   "com-estas",
   "cortina",
   "cotxe",
@@ -599,6 +646,7 @@
   "es-l-hora",
   "escola",
   "esglesia",
+  "esmorzar",
   "estiu",
   "explicar",
   "faldilla",
@@ -629,18 +677,25 @@
   "joc",
   "juliol",
   "juny",
+  "kiwi",
+  "lasanya",
   "lavabo",
   "lent-lenta",
   "llapis",
   "llet",
   "llibre",
   "llit",
+  "maduixot",
+  "magdalena",
   "maig",
   "maleta",
+  "mandarina",
   "marc",
   "mare",
   "mati",
   "matinada",
+  "mel",
+  "melo",
   "menjador",
   "mercat",
   "mes-d-una-vegada",
@@ -651,6 +706,7 @@
   "missatge",
   "molt-de-gust",
   "mosso-mossa-d-esquadra",
+  "muntanya",
   "nadal",
   "nado",
   "nen",
@@ -672,10 +728,13 @@
   "pasqua",
   "passat",
   "passeig",
+  "pastanaga",
   "pastis",
+  "pebrot",
   "per-exemple",
   "perdo",
   "persona",
+  "pinya",
   "pis",
   "pitjor",
   "pizza",
@@ -700,7 +759,9 @@
   "setembre",
   "setmana",
   "si-condicional",
+  "sindria",
   "sopa",
+  "sopar",
   "sovint",
   "supermercat",
   "tardor",
@@ -711,6 +772,7 @@
   "televisor",
   "terrassa",
   "tiquet",
+  "torrada",
   "tovallola-bany",
   "treballador",
   "tren",
@@ -794,6 +856,9 @@
   "al-final-ultim": [
    "yo"
   ],
+  "albercoc": [
+   "dolc-dolca"
+  ],
   "alegria": [
    "sentiment"
   ],
@@ -809,6 +874,9 @@
   ],
   "amable": [
    "simpatic"
+  ],
+  "amanida": [
+   "enciam"
   ],
   "ambulancia": [
    "avisar",
@@ -864,6 +932,9 @@
   ],
   "aspiradora": [
    "escombra"
+  ],
+  "assignatura": [
+   "important"
   ],
   "atletisme": [
    "agradar",
@@ -921,10 +992,17 @@
    "estudiar"
   ],
   "blau": [
-   "agradar"
+   "agradar",
+   "voler"
   ],
   "boca": [
    "dolor"
+  ],
+  "bolet": [
+   "haver-hi"
+  ],
+  "boligraf": [
+   "blau"
   ],
   "bomber-bombera": [
    "policia"
@@ -1036,6 +1114,9 @@
   "carnaval": [
    "yo"
   ],
+  "carpeta": [
+   "vermell"
+  ],
   "carrer": [
    "llarg-llarga"
   ],
@@ -1096,6 +1177,9 @@
   "cinturo": [
    "portar"
   ],
+  "cirera": [
+   "vermell"
+  ],
   "ciutat": [
    "viure"
   ],
@@ -1103,8 +1187,12 @@
    "ensenyar",
    "estudiar",
    "llapis",
+   "mapa",
    "professor",
    "signar"
+  ],
+  "cogombre": [
+   "verd"
   ],
   "coll": [
    "dolor"
@@ -1147,6 +1235,12 @@
   ],
   "crema-solar": [
    "portar"
+  ],
+  "croissant": [
+   "cafe"
+  ],
+  "croqueta": [
+   "comprar"
   ],
   "cuina": [
    "microones",
@@ -1202,6 +1296,9 @@
   ],
   "diarrea": [
    "metge"
+  ],
+  "diccionari": [
+   "trobar"
   ],
   "dijous": [
    "basquet"
@@ -1281,6 +1378,9 @@
   "encendre-llum": [
    "llibre"
   ],
+  "enciam": [
+   "tomaquet"
+  ],
   "entendre": [
    "a-poc-a-poc",
    "repetir",
@@ -1288,6 +1388,7 @@
   ],
   "entrepa": [
    "menjar",
+   "pernil-dolc",
    "quant-val",
    "voler"
   ],
@@ -1331,7 +1432,11 @@
   ],
   "esmorzar": [
    "anar",
-   "pa"
+   "pa",
+   "yo"
+  ],
+  "espagueti": [
+   "dinar"
   ],
   "esperar": [
    "si-us-plau"
@@ -1361,6 +1466,9 @@
   ],
   "euro": [
    "pagar"
+  ],
+  "examen": [
+   "fer"
   ],
   "explicar": [
    "si-us-plau"
@@ -1423,6 +1531,9 @@
   "fins": [
    "aviat",
    "dema"
+  ],
+  "flam": [
+   "voler"
   ],
   "flor": [
    "bonic",
@@ -1507,6 +1618,9 @@
   "guitarra": [
    "musica"
   ],
+  "hamburguesa": [
+   "voler"
+  ],
   "hivern": [
    "esqui",
    "fred",
@@ -1579,6 +1693,12 @@
   "juny": [
    "natacio"
   ],
+  "kiwi": [
+   "verd"
+  ],
+  "lasanya": [
+   "calent-calenta"
+  ],
   "lavabo": [
    "on"
   ],
@@ -1589,6 +1709,9 @@
    "curt-curta",
    "escola",
    "escriure"
+  ],
+  "llentia": [
+   "bo"
   ],
   "llet": [
    "agradar",
@@ -1611,8 +1734,17 @@
   "lluna": [
    "veure"
   ],
+  "macarrons": [
+   "menjar"
+  ],
   "maco-maca": [
    "barat-barata"
+  ],
+  "maduixot": [
+   "gros-grossa"
+  ],
+  "magdalena": [
+   "dolc-dolca"
   ],
   "maig": [
    "tennis"
@@ -1630,6 +1762,12 @@
    "equipatge",
    "pesat-pesada",
    "targeta-de-credit"
+  ],
+  "mandarina": [
+   "petit-petita"
+  ],
+  "mapa": [
+   "haver-hi"
   ],
   "mar": [
    "anar"
@@ -1658,6 +1796,15 @@
   "matinada": [
    "yo"
   ],
+  "mel": [
+   "dolc-dolca"
+  ],
+  "melmelada": [
+   "menjar"
+  ],
+  "melo": [
+   "dolc-dolca"
+  ],
   "menjador": [
    "mobles"
   ],
@@ -1666,6 +1813,7 @@
    "voler"
   ],
   "mercat": [
+   "croqueta",
    "fruita"
   ],
   "mes-d-una-vegada": [
@@ -1678,7 +1826,8 @@
   "metge": [
    "anar",
    "haver-hi",
-   "hospital"
+   "hospital",
+   "recepta-medica"
   ],
   "metro": [
    "feina"
@@ -1719,6 +1868,9 @@
    "amic",
    "yo"
   ],
+  "mongeta": [
+   "fer"
+  ],
   "mosso-mossa-d-esquadra": [
    "carretera"
   ],
@@ -1726,7 +1878,8 @@
    "llibre"
   ],
   "muntanya": [
-   "anar"
+   "anar",
+   "bolet"
   ],
   "museu": [
    "teatre"
@@ -1761,11 +1914,13 @@
    "casa",
    "escola",
    "joc",
+   "macarrons",
    "pas-de-vianants",
    "petit-petita"
   ],
   "nena": [
    "curios-curiosa",
+   "flam",
    "plorar",
    "tristesa",
    "valent-valenta"
@@ -1846,6 +2001,7 @@
    "dos",
    "dur-dura",
    "llet",
+   "melmelada",
    "pernil",
    "prou",
    "una-mica",
@@ -1908,11 +2064,20 @@
   "pasta-de-dents": [
    "agafar"
   ],
+  "pastanaga": [
+   "taronja"
+  ],
   "pastis": [
    "agradar",
    "dolc-dolca",
    "menjar",
    "voler"
+  ],
+  "pebrot": [
+   "vermell"
+  ],
+  "peix": [
+   "agradar"
   ],
   "per-exemple": [
    "a-veure"
@@ -1938,6 +2103,9 @@
   "perdre": [
    "ajudar"
   ],
+  "pernil-dolc": [
+   "voler"
+  ],
   "persona": [
    "comparar",
    "generos-generosa"
@@ -1945,11 +2113,17 @@
   "petit-petita": [
    "maco-maca"
   ],
+  "pinya": [
+   "dolc-dolca"
+  ],
   "pis": [
    "gran"
   ],
   "piscina": [
    "nedar"
+  ],
+  "pissarra": [
+   "escriure"
   ],
   "pizza": [
    "pernil",
@@ -1957,6 +2131,7 @@
   ],
   "plat": [
    "forquilla",
+   "llentia",
    "net-neta-adjectiu",
    "voler"
   ],
@@ -1999,6 +2174,7 @@
    "assenyalar",
    "classe",
    "llibre",
+   "pissarra",
    "serios-seriosa"
   ],
   "propina": [
@@ -2021,6 +2197,9 @@
   ],
   "rebedor": [
    "passadis"
+  ],
+  "recepta-medica": [
+   "portar"
   ],
   "rellotge": [
    "nou"
@@ -2080,6 +2259,9 @@
   "simpatic": [
    "amable"
   ],
+  "sindria": [
+   "gran"
+  ],
   "sofa": [
    "haver-hi",
    "llegir"
@@ -2087,6 +2269,9 @@
   "sopa": [
    "salat",
    "sopar"
+  ],
+  "sopar": [
+   "yo"
   ],
   "sord": [
    "a-poc-a-poc",
@@ -2157,6 +2342,7 @@
    "si-us-plau"
   ],
   "torrada": [
+   "mantega",
    "menjar"
   ],
   "tos": [
@@ -2305,6 +2491,7 @@
    "avorriment",
    "bar",
    "biblioteca",
+   "boligraf",
    "cafe",
    "cafeteria",
    "calendari",
@@ -2320,19 +2507,24 @@
    "content",
    "cosi",
    "cosir",
+   "croissant",
    "despatx",
    "detergent",
    "diari",
+   "diccionari",
    "dutxa",
    "encendre-llum",
+   "entrepa",
    "escala",
    "escola",
    "escola-d-adults",
    "esmorzar",
+   "espagueti",
    "esport",
    "esquena",
    "estacio-de-tren",
    "estudiar",
+   "examen",
    "familia",
    "febre",
    "fer-un-peto",
@@ -2342,6 +2534,7 @@
    "gorra",
    "grip",
    "guitarra",
+   "hamburguesa",
    "llibreta",
    "mal-de-panxa",
    "mal-de-queixal",
@@ -2350,8 +2543,10 @@
    "maleta",
    "mar",
    "mareig",
+   "mercat",
    "metge",
    "moc",
+   "mongeta",
    "motxilla",
    "musica",
    "nas",
@@ -2362,6 +2557,7 @@
    "pa",
    "panxa",
    "parada-d-autobus",
+   "peix",
    "propina",
    "restaurant",
    "sord",
@@ -19964,6 +20160,1188 @@
     }
    ],
    "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dema-yo-examen-fer",
+   "frase": "Demà faig un examen.",
+   "orden_signos": [
+    "dema",
+    "yo",
+    "examen",
+    "fer"
+   ],
+   "glosa": "DEMA YO EXAMEN FER",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "examen",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-boligraf-blau-voler",
+   "frase": "Vull un bolígraf blau, si us plau.",
+   "orden_signos": [
+    "yo",
+    "boligraf",
+    "blau",
+    "voler",
+    "si-us-plau"
+   ],
+   "glosa": "YO BOLIGRAF BLAU VOLER SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "boligraf",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "blau",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "carpeta-vermell",
+   "frase": "La carpeta és vermella.",
+   "orden_signos": [
+    "carpeta",
+    "vermell"
+   ],
+   "glosa": "CARPETA VERMELL",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "carpeta",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vermell",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "professor-pissarra-escriure",
+   "frase": "El professor escriu a la pissarra.",
+   "orden_signos": [
+    "professor",
+    "pissarra",
+    "escriure"
+   ],
+   "glosa": "PROFESSOR PISSARRA ESCRIURE",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "professor",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pissarra",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escriure",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-diccionari-paraula-trobar",
+   "frase": "Busco una paraula al diccionari.",
+   "orden_signos": [
+    "yo",
+    "diccionari",
+    "trobar"
+   ],
+   "glosa": "YO DICCIONARI TROBAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "diccionari",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "trobar",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "classe-mapa-haver-hi",
+   "frase": "A la classe hi ha un mapa.",
+   "orden_signos": [
+    "classe",
+    "mapa",
+    "haver-hi"
+   ],
+   "glosa": "CLASSE MAPA HAVER-HI",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "classe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mapa",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "assignatura-important",
+   "frase": "Aquesta assignatura és important.",
+   "orden_signos": [
+    "assignatura",
+    "important"
+   ],
+   "glosa": "ASSIGNATURA IMPORTANT",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "assignatura",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "important",
+     "archivo": "i.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "metge-recepta-medica-donar",
+   "frase": "El metge em dona la recepta.",
+   "orden_signos": [
+    "yo",
+    "metge",
+    "recepta-medica",
+    "portar"
+   ],
+   "glosa": "YO METGE RECEPTA-MEDICA PORTAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "metge",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "recepta-medica",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "portar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-peix-agradar",
+   "frase": "M'agrada el peix.",
+   "orden_signos": [
+    "yo",
+    "peix",
+    "agradar"
+   ],
+   "glosa": "YO PEIX AGRADAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "peix",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agradar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-hamburguesa-voler",
+   "frase": "Vull una hamburguesa, si us plau.",
+   "orden_signos": [
+    "yo",
+    "hamburguesa",
+    "voler",
+    "si-us-plau"
+   ],
+   "glosa": "YO HAMBURGUESA VOLER SI-US-PLAU",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "hamburguesa",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "si-us-plau",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "nen-macarrons-menjar",
+   "frase": "El nen menja macarrons.",
+   "orden_signos": [
+    "nen",
+    "macarrons",
+    "menjar"
+   ],
+   "glosa": "NEN MACARRONS MENJAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "nen",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "macarrons",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-espagueti-dinar",
+   "frase": "Dino espaguetis.",
+   "orden_signos": [
+    "yo",
+    "espagueti",
+    "dinar"
+   ],
+   "glosa": "YO ESPAGUETI DINAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "espagueti",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dinar",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "lasanya-calent-calenta",
+   "frase": "La lasanya està calenta.",
+   "orden_signos": [
+    "lasanya",
+    "calent-calenta"
+   ],
+   "glosa": "LASANYA CALENT-CALENTA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "lasanya",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "calent-calenta",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-croqueta-comprar",
+   "frase": "Compro croquetes al mercat.",
+   "orden_signos": [
+    "yo",
+    "mercat",
+    "croqueta",
+    "comprar"
+   ],
+   "glosa": "YO MERCAT CROQUETA COMPRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mercat",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "croqueta",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "esmorzar-croissant-cafe",
+   "frase": "Per esmorzar prenc un croissant i un cafè.",
+   "orden_signos": [
+    "esmorzar",
+    "yo",
+    "croissant",
+    "cafe"
+   ],
+   "glosa": "ESMORZAR YO CROISSANT CAFE",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "esmorzar",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "croissant",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "magdalena-dolc-dolca",
+   "frase": "La magdalena és dolça.",
+   "orden_signos": [
+    "magdalena",
+    "dolc-dolca"
+   ],
+   "glosa": "MAGDALENA DOLC-DOLCA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "magdalena",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolc-dolca",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "nena-flam-voler",
+   "frase": "La nena vol flam.",
+   "orden_signos": [
+    "nena",
+    "flam",
+    "voler"
+   ],
+   "glosa": "NENA FLAM VOLER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "nena",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "flam",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mel-dolc-dolca",
+   "frase": "La mel és dolça.",
+   "orden_signos": [
+    "mel",
+    "dolc-dolca"
+   ],
+   "glosa": "MEL DOLC-DOLCA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "mel",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolc-dolca",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-pa-melmelada-menjar",
+   "frase": "Menjo pa amb melmelada.",
+   "orden_signos": [
+    "yo",
+    "pa",
+    "melmelada",
+    "menjar"
+   ],
+   "glosa": "YO PA MELMELADA MENJAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "melmelada",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "torrada-mantega",
+   "frase": "La torrada porta mantega.",
+   "orden_signos": [
+    "torrada",
+    "mantega"
+   ],
+   "glosa": "TORRADA MANTEGA",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "torrada",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mantega",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "entrepa-pernil-dolc",
+   "frase": "Vull un entrepà de pernil dolç.",
+   "orden_signos": [
+    "yo",
+    "entrepa",
+    "pernil-dolc",
+    "voler"
+   ],
+   "glosa": "YO ENTREPA PERNIL-DOLC VOLER",
+   "gramatica": "Petició: objecte + VOLER, «si us plau» al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "entrepa",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pernil-dolc",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pastanaga-taronja",
+   "frase": "La pastanaga és taronja.",
+   "orden_signos": [
+    "pastanaga",
+    "taronja"
+   ],
+   "glosa": "PASTANAGA TARONJA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "pastanaga",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "taronja",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pebrot-vermell",
+   "frase": "El pebrot és vermell.",
+   "orden_signos": [
+    "pebrot",
+    "vermell"
+   ],
+   "glosa": "PEBROT VERMELL",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "pebrot",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vermell",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cogombre-verd",
+   "frase": "El cogombre és verd.",
+   "orden_signos": [
+    "cogombre",
+    "verd"
+   ],
+   "glosa": "COGOMBRE VERD",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "cogombre",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "verd",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "amanida-enciam-tomaquet",
+   "frase": "L'amanida porta enciam i tomàquet.",
+   "orden_signos": [
+    "amanida",
+    "enciam",
+    "tomaquet"
+   ],
+   "glosa": "AMANIDA ENCIAM TOMAQUET",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "amanida",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "enciam",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tomaquet",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-mongeta-fer",
+   "frase": "Faig mongetes per sopar.",
+   "orden_signos": [
+    "sopar",
+    "yo",
+    "mongeta",
+    "fer"
+   ],
+   "glosa": "SOPAR YO MONGETA FER",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "sopar",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mongeta",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "llentia-plat",
+   "frase": "El plat de llenties és bo.",
+   "orden_signos": [
+    "plat",
+    "llentia",
+    "bo"
+   ],
+   "glosa": "PLAT LLENTIA BO",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "plat",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llentia",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bo",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bolet-muntanya",
+   "frase": "A la muntanya hi ha bolets.",
+   "orden_signos": [
+    "muntanya",
+    "bolet",
+    "haver-hi"
+   ],
+   "glosa": "MUNTANYA BOLET HAVER-HI",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "muntanya",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bolet",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "sindria-gran",
+   "frase": "La síndria és gran.",
+   "orden_signos": [
+    "sindria",
+    "gran"
+   ],
+   "glosa": "SINDRIA GRAN",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "sindria",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gran",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "melo-dolc-dolca",
+   "frase": "El meló és dolç.",
+   "orden_signos": [
+    "melo",
+    "dolc-dolca"
+   ],
+   "glosa": "MELO DOLC-DOLCA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "melo",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolc-dolca",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cirera-vermell",
+   "frase": "Les cireres són vermelles.",
+   "orden_signos": [
+    "cirera",
+    "vermell"
+   ],
+   "glosa": "CIRERA VERMELL",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "cirera",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vermell",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "kiwi-verd",
+   "frase": "El kiwi és verd.",
+   "orden_signos": [
+    "kiwi",
+    "verd"
+   ],
+   "glosa": "KIWI VERD",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "kiwi",
+     "archivo": "k.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "verd",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pinya-dolc-dolca",
+   "frase": "La pinya és dolça.",
+   "orden_signos": [
+    "pinya",
+    "dolc-dolca"
+   ],
+   "glosa": "PINYA DOLC-DOLCA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "pinya",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolc-dolca",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mandarina-petit-petita",
+   "frase": "La mandarina és petita.",
+   "orden_signos": [
+    "mandarina",
+    "petit-petita"
+   ],
+   "glosa": "MANDARINA PETIT-PETITA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "mandarina",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "petit-petita",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "albercoc-madur",
+   "frase": "L'albercoc és dolç.",
+   "orden_signos": [
+    "albercoc",
+    "dolc-dolca"
+   ],
+   "glosa": "ALBERCOC DOLC-DOLCA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "albercoc",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dolc-dolca",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maduixot-gros",
+   "frase": "El maduixot és gros.",
+   "orden_signos": [
+    "maduixot",
+    "gros-grossa"
+   ],
+   "glosa": "MADUIXOT GROS-GROSSA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "maduixot",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gros-grossa",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
    "video": null,
    "puntos": null
   }
