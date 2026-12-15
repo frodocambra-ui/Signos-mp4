@@ -12,7 +12,7 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 612,
+ "n_frases": 648,
  "vocabulario": [
   "a-baix",
   "a-dalt",
@@ -53,6 +53,7 @@
   "amarg-amarga",
   "ambulancia",
   "amic",
+  "ampolla",
   "anar",
   "anar-a-buscar",
   "anar-a-visitar",
@@ -96,6 +97,7 @@
   "besso-bessona-persona",
   "beure",
   "biblioteca",
+  "bitllet",
   "blanc",
   "blau",
   "bo",
@@ -111,6 +113,7 @@
   "bona-tarda",
   "bones-festes",
   "bonic",
+  "bosc",
   "bossa",
   "botes",
   "botifarra",
@@ -150,12 +153,16 @@
   "castanyada",
   "catala",
   "catifa",
+  "catorze",
+  "cavall",
   "ceba",
+  "cent",
   "centre-comercial",
   "cervesa",
   "ciclisme",
   "cigro",
   "cinema",
+  "cinquanta",
   "cinturo",
   "cirera",
   "ciutat",
@@ -174,6 +181,7 @@
   "comprar",
   "conill",
   "content",
+  "correr",
   "correu-electronic",
   "correus",
   "cortina",
@@ -211,18 +219,23 @@
   "dimecres",
   "dinar",
   "diners",
+  "dinou",
   "dins-dintre",
   "discoteca",
   "dissabte",
+  "disset",
   "dit",
   "diumenge",
   "divorciat-divorciada",
+  "divuit",
   "dolc-dolca",
   "dolor",
   "dona",
+  "donar",
   "dormir",
   "dormitori",
   "dos",
+  "dotze",
   "dur-dura",
   "dutxa",
   "dutxar-se",
@@ -233,6 +246,7 @@
   "enciam",
   "ensenyar",
   "entendre",
+  "entrada",
   "entrepa",
   "enuig",
   "equipatge",
@@ -269,6 +283,7 @@
   "fer",
   "fer-falta",
   "fer-un-peto",
+  "ferida",
   "ferreteria",
   "festa",
   "festa-major",
@@ -305,6 +320,7 @@
   "gracies",
   "gran",
   "grip",
+  "groc",
   "gros-grossa",
   "guants",
   "guanyar",
@@ -368,6 +384,7 @@
   "mareig",
   "mati",
   "matinada",
+  "medecina",
   "mel",
   "melmelada",
   "melo",
@@ -381,6 +398,7 @@
   "meu-meva",
   "microones",
   "migdia",
+  "mil",
   "millor",
   "minut",
   "missatge",
@@ -388,6 +406,8 @@
   "mobles",
   "moc",
   "molt-de-gust",
+  "moneda",
+  "moneder",
   "mongeta",
   "moniato",
   "mosso-mossa-d-esquadra",
@@ -408,6 +428,7 @@
   "nervios",
   "net-neta",
   "net-neta-adjectiu",
+  "neteja",
   "neu",
   "nevera",
   "nit",
@@ -418,6 +439,7 @@
   "nom",
   "nosaltres",
   "nou",
+  "nou-nova",
   "novembre",
   "obert-oberta",
   "octubre",
@@ -426,6 +448,7 @@
   "oliva",
   "on",
   "oncle",
+  "onze",
   "ordinador",
   "ou",
   "pa",
@@ -495,6 +518,7 @@
   "portar",
   "postres",
   "potser",
+  "pregunta",
   "present",
   "pressec",
   "prim-prima",
@@ -510,16 +534,19 @@
   "quan-passat",
   "quant",
   "quant-val",
+  "quaranta",
   "que",
   "quedar-se",
   "qui",
   "quina-hora-es",
+  "quinze",
   "quiosc",
   "raim",
   "rapid-rapida",
   "raspall-de-dents",
   "rebedor",
   "recepta-medica",
+  "refredat",
   "rellotge",
   "rentadora",
   "rentaplats",
@@ -527,6 +554,7 @@
   "restaurant",
   "retard",
   "riu",
+  "roba",
   "sabateria",
   "sabates",
   "saber",
@@ -547,6 +575,7 @@
   "serios-seriosa",
   "setembre",
   "setmana",
+  "setze",
   "seure",
   "si-condicional",
   "si-us-plau",
@@ -562,16 +591,19 @@
   "sopar",
   "sord",
   "sorra",
+  "sortida",
   "sota-a-sota",
   "sovint",
   "suc-de-fruita",
   "sucre",
   "supermercat",
+  "tallar",
   "tancat-tancada",
   "tarda",
   "tardor",
   "targeta-de-credit",
   "taronja",
+  "tassa",
   "taula",
   "taxi",
   "teatre",
@@ -595,6 +627,8 @@
   "treballar",
   "tren",
   "trencar",
+  "trenta",
+  "tretze",
   "treure",
   "trist",
   "tristesa",
@@ -616,6 +650,7 @@
   "vedella",
   "vei",
   "vell-home",
+  "vell-vella-cosa",
   "vella-dona",
   "vendre",
   "venir",
@@ -628,6 +663,7 @@
   "veure",
   "viatge",
   "vinagre",
+  "vint",
   "visita",
   "viure",
   "voler",
@@ -637,7 +673,8 @@
   "whatsapp",
   "xampinyo",
   "xampu",
-  "yo"
+  "yo",
+  "zero"
  ],
  "inicios": [
   "a-baix",
@@ -693,7 +730,9 @@
   "casa",
   "castanyada",
   "catifa",
+  "cavall",
   "ceba",
+  "cent",
   "cervesa",
   "ciclisme",
   "cirera",
@@ -863,6 +902,7 @@
   "sindria",
   "sopa",
   "sopar",
+  "sortida",
   "sovint",
   "supermercat",
   "tardor",
@@ -945,6 +985,7 @@
    "yo"
   ],
   "aigua": [
+   "ampolla",
    "voler"
   ],
   "aixecar-se-llevar-se": [
@@ -983,6 +1024,7 @@
   ],
   "alumne-alumna": [
    "aconsellar",
+   "haver-hi",
    "professor"
   ],
   "amable": [
@@ -1012,6 +1054,9 @@
    "sord",
    "telefon-mobil",
    "yo"
+  ],
+  "ampolla": [
+   "beure"
   ],
   "anar": [
    "voler"
@@ -1085,7 +1130,8 @@
    "tren",
    "vent",
    "vespre",
-   "yo"
+   "yo",
+   "zero"
   ],
   "bacalla": [
    "menjar"
@@ -1121,6 +1167,9 @@
   ],
   "biblioteca": [
    "estudiar"
+  ],
+  "bitllet": [
+   "comprar"
   ],
   "blau": [
    "agradar",
@@ -1176,6 +1225,9 @@
   "bonic": [
    "agradar"
   ],
+  "bosc": [
+   "passejar"
+  ],
   "bossa": [
    "perdre",
    "vermell"
@@ -1207,6 +1259,7 @@
    "llet",
    "quant-val",
    "sucre",
+   "tassa",
    "voler"
   ],
   "cafeteria": [
@@ -1296,6 +1349,7 @@
    "lluny",
    "maco-maca",
    "menjar",
+   "neteja",
    "petit-petita",
    "por",
    "quedar-se",
@@ -1315,8 +1369,17 @@
   "catifa": [
    "sala-d-estar"
   ],
+  "catorze": [
+   "alumne-alumna"
+  ],
+  "cavall": [
+   "correr"
+  ],
   "ceba": [
    "agradar"
+  ],
+  "cent": [
+   "persona"
   ],
   "centre-comercial": [
    "anar"
@@ -1333,7 +1396,11 @@
    "menjar"
   ],
   "cinema": [
-   "anar"
+   "anar",
+   "entrada"
+  ],
+  "cinquanta": [
+   "euro"
   ],
   "cinturo": [
    "portar"
@@ -1345,6 +1412,7 @@
    "viure"
   ],
   "classe": [
+   "catorze",
    "ensenyar",
    "estudiar",
    "llapis",
@@ -1407,6 +1475,8 @@
    "cinturo",
    "garatge",
    "haver-hi",
+   "mil",
+   "nou-nova",
    "parquing",
    "vendre"
   ],
@@ -1506,6 +1576,9 @@
    "pagar",
    "treure"
   ],
+  "dinou": [
+   "euro"
+  ],
   "discoteca": [
    "anar"
   ],
@@ -1518,8 +1591,12 @@
    "nosaltres",
    "yo"
   ],
+  "disset": [
+   "euro"
+  ],
   "dit": [
-   "dolor"
+   "dolor",
+   "ferida"
   ],
   "diumenge": [
    "atletisme",
@@ -1530,6 +1607,9 @@
    "futbol",
    "mati",
    "tennis"
+  ],
+  "divuit": [
+   "any"
   ],
   "dolor": [
    "farmacia",
@@ -1552,6 +1632,9 @@
    "euro",
    "persona"
   ],
+  "dotze": [
+   "ou"
+  ],
   "dutxa": [
    "dormir",
    "haver-hi"
@@ -1572,6 +1655,9 @@
    "a-poc-a-poc",
    "repetir",
    "voler"
+  ],
+  "entrada": [
+   "comprar"
   ],
   "entrepa": [
    "menjar",
@@ -1659,6 +1745,7 @@
    "voler"
   ],
   "euro": [
+   "moneda",
    "pagar"
   ],
   "examen": [
@@ -1694,6 +1781,7 @@
    "anar",
    "dona",
    "mare",
+   "medecina",
    "on",
    "tancat-tancada",
    "voler"
@@ -1800,7 +1888,8 @@
    "besso-bessona-persona",
    "casa",
    "enuig",
-   "gandul-gandula"
+   "gandul-gandula",
+   "setze"
   ],
   "gimnas": [
    "esport"
@@ -1823,6 +1912,9 @@
   "grip": [
    "casa",
    "metge"
+  ],
+  "groc": [
+   "portar"
   ],
   "guants": [
    "voler"
@@ -1939,9 +2031,12 @@
    "voler"
   ],
   "llibre": [
+   "disset",
+   "donar",
    "llegir",
    "portar",
-   "taula"
+   "taula",
+   "vell-vella-cosa"
   ],
   "llibreta": [
    "paper"
@@ -2000,6 +2095,7 @@
   ],
   "mare": [
    "llet",
+   "llibre",
    "malament",
    "ordinador",
    "pare",
@@ -2018,6 +2114,9 @@
   ],
   "matinada": [
    "yo"
+  ],
+  "medecina": [
+   "comprar"
   ],
   "mel": [
    "dolc-dolca"
@@ -2064,6 +2163,7 @@
    "germa",
    "net-neta",
    "oncle",
+   "pare",
    "tia"
   ],
   "microones": [
@@ -2073,7 +2173,11 @@
    "arros",
    "entrepa"
   ],
+  "mil": [
+   "euro"
+  ],
   "minut": [
+   "arribar",
    "esperar"
   ],
   "missatge": [
@@ -2092,6 +2196,9 @@
    "adeu",
    "amic",
    "yo"
+  ],
+  "moneder": [
+   "diners"
   ],
   "mongeta": [
    "fer"
@@ -2165,6 +2272,9 @@
   "net-neta": [
    "petit-petita"
   ],
+  "neteja": [
+   "fer"
+  ],
   "neu": [
    "fred",
    "per-tot-arreu"
@@ -2236,6 +2346,9 @@
   "oncle": [
    "solter-soltera"
   ],
+  "onze": [
+   "any"
+  ],
   "ordinador": [
    "a-dalt",
    "entendre",
@@ -2257,6 +2370,7 @@
    "melmelada",
    "pernil",
    "prou",
+   "tallar",
    "una-mica",
    "voler"
   ],
@@ -2287,7 +2401,8 @@
    "passejar"
   ],
   "pare": [
-   "germa"
+   "germa",
+   "quaranta"
   ],
   "paret": [
    "blanc"
@@ -2381,7 +2496,8 @@
   ],
   "persona": [
    "comparar",
-   "generos-generosa"
+   "generos-generosa",
+   "haver-hi"
   ],
   "petit-petita": [
    "maco-maca"
@@ -2418,7 +2534,8 @@
   ],
   "platja": [
    "anar",
-   "sorra"
+   "sorra",
+   "yo"
   ],
   "pluja": [
    "avui",
@@ -2453,6 +2570,9 @@
   "potser": [
    "dema"
   ],
+  "pregunta": [
+   "fer"
+  ],
   "present": [
    "yo"
   ],
@@ -2472,6 +2592,7 @@
    "classe",
    "llibre",
    "pissarra",
+   "pregunta",
    "serios-seriosa"
   ],
   "propina": [
@@ -2492,8 +2613,14 @@
   "quant-val": [
    "si-us-plau"
   ],
+  "quaranta": [
+   "any"
+  ],
   "que": [
    "estudiar"
+  ],
+  "quinze": [
+   "minut"
   ],
   "quiosc": [
    "diari"
@@ -2525,11 +2652,15 @@
    "treballar",
    "yo"
   ],
+  "roba": [
+   "rentadora"
+  ],
   "sabateria": [
    "sabates"
   ],
   "sabates": [
    "comprar",
+   "dinou",
    "perdre"
   ],
   "sabo": [
@@ -2546,6 +2677,7 @@
    "agradar"
   ],
   "samarreta": [
+   "groc",
    "negre",
    "sec-seca",
    "vermell"
@@ -2568,6 +2700,9 @@
   ],
   "setmana": [
    "institut"
+  ],
+  "setze": [
+   "any"
   ],
   "seure": [
    "si-us-plau",
@@ -2615,6 +2750,9 @@
   "sorra": [
    "crema-solar"
   ],
+  "sortida": [
+   "porta"
+  ],
   "sovint": [
    "yo"
   ],
@@ -2639,6 +2777,9 @@
   ],
   "taronja": [
    "suc-de-fruita"
+  ],
+  "tassa": [
+   "beure"
   ],
   "taula": [
    "a-baix",
@@ -2707,9 +2848,17 @@
   ],
   "tren": [
    "arribar",
+   "bitllet",
    "metro",
    "rapid-rapida",
-   "retard"
+   "retard",
+   "trenta"
+  ],
+  "trenta": [
+   "minut"
+  ],
+  "tretze": [
+   "casa"
   ],
   "treure": [
    "voler"
@@ -2747,6 +2896,7 @@
    "tren"
   ],
   "un": [
+   "euro",
    "minut"
   ],
   "una-mica": [
@@ -2806,6 +2956,9 @@
   "vinagre": [
    "fer"
   ],
+  "vint": [
+   "euro"
+  ],
   "visita": [
    "anar"
   ],
@@ -2834,6 +2987,7 @@
   ],
   "yo": [
    "aeroport",
+   "aigua",
    "aixecar-se-llevar-se",
    "ajudar",
    "alberginia",
@@ -2854,6 +3008,7 @@
    "barret",
    "biblioteca",
    "boligraf",
+   "bosc",
    "cafe",
    "cafeteria",
    "calendari",
@@ -2865,6 +3020,7 @@
    "catala",
    "cigro",
    "cinema",
+   "cinquanta",
    "ciutat",
    "classe",
    "col",
@@ -2874,11 +3030,15 @@
    "correus",
    "cosi",
    "cosir",
+   "cotxe",
    "croissant",
    "despatx",
    "detergent",
    "diari",
    "diccionari",
+   "dit",
+   "divuit",
+   "dotze",
    "dutxa",
    "encendre-llum",
    "entrepa",
@@ -2894,6 +3054,7 @@
    "estudiar",
    "examen",
    "familia",
+   "farmacia",
    "febre",
    "fer-un-peto",
    "ferreteria",
@@ -2922,6 +3083,7 @@
    "mercat",
    "metge",
    "moc",
+   "moneder",
    "mongeta",
    "motxilla",
    "musica",
@@ -2930,6 +3092,7 @@
    "no-saber",
    "nom",
    "oficina",
+   "onze",
    "ou",
    "pa",
    "panxa",
@@ -2941,10 +3104,15 @@
    "pijama",
    "plat",
    "pop",
+   "professor",
    "propina",
+   "quinze",
    "quiosc",
+   "refredat",
    "restaurant",
+   "roba",
    "sabateria",
+   "samarreta",
    "sipia",
    "sord",
    "taronja",
@@ -2956,12 +3124,15 @@
    "tranquil",
    "treballar",
    "tren",
+   "tretze",
    "trist",
    "tu",
    "ulls",
+   "un",
    "universitat",
    "vergonya",
-   "viatge"
+   "viatge",
+   "vint"
   ]
  },
  "frases": [
@@ -24234,6 +24405,1314 @@
     {
      "palabra": "bo",
      "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mare-llibre-donar",
+   "frase": "La mare em dona un llibre.",
+   "orden_signos": [
+    "mare",
+    "llibre",
+    "donar"
+   ],
+   "glosa": "MARE LLIBRE DONAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "mare",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llibre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "donar",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tallar-pa",
+   "frase": "Tallo el pa.",
+   "orden_signos": [
+    "yo",
+    "pa",
+    "tallar"
+   ],
+   "glosa": "YO PA TALLAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tallar",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pregunta-professor",
+   "frase": "Faig una pregunta al professor.",
+   "orden_signos": [
+    "yo",
+    "professor",
+    "pregunta",
+    "fer"
+   ],
+   "glosa": "YO PROFESSOR PREGUNTA FER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "professor",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pregunta",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "roba-rentadora",
+   "frase": "Poso la roba a la rentadora.",
+   "orden_signos": [
+    "yo",
+    "roba",
+    "rentadora"
+   ],
+   "glosa": "YO ROBA RENTADORA",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "roba",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "rentadora",
+     "archivo": "r.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cavall-correr",
+   "frase": "El cavall corre.",
+   "orden_signos": [
+    "cavall",
+    "correr"
+   ],
+   "glosa": "CAVALL CORRER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "cavall",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "correr",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "onze-anys",
+   "frase": "Tinc onze anys.",
+   "orden_signos": [
+    "yo",
+    "onze",
+    "any"
+   ],
+   "glosa": "YO ONZE ANY",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "onze",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "any",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dotze-ous",
+   "frase": "Compro una dotzena d'ous.",
+   "orden_signos": [
+    "yo",
+    "dotze",
+    "ou",
+    "comprar"
+   ],
+   "glosa": "YO DOTZE OU COMPRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dotze",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ou",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tretze-casa",
+   "frase": "Visc al número tretze.",
+   "orden_signos": [
+    "yo",
+    "tretze",
+    "casa",
+    "viure"
+   ],
+   "glosa": "YO TRETZE CASA VIURE",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tretze",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "viure",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "catorze-alumnes",
+   "frase": "A classe hi ha catorze alumnes.",
+   "orden_signos": [
+    "classe",
+    "catorze",
+    "alumne-alumna",
+    "haver-hi"
+   ],
+   "glosa": "CLASSE CATORZE ALUMNE-ALUMNA HAVER-HI",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "classe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "catorze",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "alumne-alumna",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "quinze-minuts",
+   "frase": "Espero quinze minuts.",
+   "orden_signos": [
+    "yo",
+    "quinze",
+    "minut",
+    "esperar"
+   ],
+   "glosa": "YO QUINZE MINUT ESPERAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "tiempo",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "quinze",
+     "archivo": "q.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "minut",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "esperar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "setze-anys",
+   "frase": "El meu germà té setze anys.",
+   "orden_signos": [
+    "meu-meva",
+    "germa",
+    "setze",
+    "any"
+   ],
+   "glosa": "MEU-MEVA GERMA SETZE ANY",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "meu-meva",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "germa",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "setze",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "any",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "disset-euros",
+   "frase": "El llibre val disset euros.",
+   "orden_signos": [
+    "llibre",
+    "disset",
+    "euro"
+   ],
+   "glosa": "LLIBRE DISSET EURO",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "llibre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "disset",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "euro",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "divuit-anys",
+   "frase": "Tinc divuit anys.",
+   "orden_signos": [
+    "yo",
+    "divuit",
+    "any"
+   ],
+   "glosa": "YO DIVUIT ANY",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "divuit",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "any",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dinou-euros",
+   "frase": "Les sabates valen dinou euros.",
+   "orden_signos": [
+    "sabates",
+    "dinou",
+    "euro"
+   ],
+   "glosa": "SABATES DINOU EURO",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "sabates",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dinou",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "euro",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "vint-euros",
+   "frase": "Pago vint euros.",
+   "orden_signos": [
+    "yo",
+    "vint",
+    "euro",
+    "pagar"
+   ],
+   "glosa": "YO VINT EURO PAGAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vint",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "euro",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pagar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "trenta-minuts",
+   "frase": "El tren arriba en trenta minuts.",
+   "orden_signos": [
+    "tren",
+    "trenta",
+    "minut",
+    "arribar"
+   ],
+   "glosa": "TREN TRENTA MINUT ARRIBAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "tiempo",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "tren",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "trenta",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "minut",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "arribar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "quaranta-anys",
+   "frase": "El meu pare té quaranta anys.",
+   "orden_signos": [
+    "meu-meva",
+    "pare",
+    "quaranta",
+    "any"
+   ],
+   "glosa": "MEU-MEVA PARE QUARANTA ANY",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "familia",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "meu-meva",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pare",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "quaranta",
+     "archivo": "q.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "any",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cinquanta-euros",
+   "frase": "Tinc cinquanta euros.",
+   "orden_signos": [
+    "yo",
+    "cinquanta",
+    "euro"
+   ],
+   "glosa": "YO CINQUANTA EURO",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cinquanta",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "euro",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cent-persones",
+   "frase": "Hi ha cent persones.",
+   "orden_signos": [
+    "cent",
+    "persona",
+    "haver-hi"
+   ],
+   "glosa": "CENT PERSONA HAVER-HI",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "cent",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "persona",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "haver-hi",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mil-euros",
+   "frase": "El cotxe val mil euros.",
+   "orden_signos": [
+    "cotxe",
+    "mil",
+    "euro"
+   ],
+   "glosa": "COTXE MIL EURO",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "cotxe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mil",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "euro",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "zero-graus",
+   "frase": "Avui fa zero graus.",
+   "orden_signos": [
+    "avui",
+    "zero"
+   ],
+   "glosa": "AVUI ZERO",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "tiempo",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "avui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "zero",
+     "archivo": "z.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ampolla-aigua",
+   "frase": "Bec una ampolla d'aigua.",
+   "orden_signos": [
+    "yo",
+    "aigua",
+    "ampolla",
+    "beure"
+   ],
+   "glosa": "YO AIGUA AMPOLLA BEURE",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aigua",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ampolla",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "beure",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tassa-cafe",
+   "frase": "Bec una tassa de cafè.",
+   "orden_signos": [
+    "yo",
+    "cafe",
+    "tassa",
+    "beure"
+   ],
+   "glosa": "YO CAFE TASSA BEURE",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tassa",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "beure",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "groc-platja",
+   "frase": "A la platja porto una samarreta groga.",
+   "orden_signos": [
+    "platja",
+    "yo",
+    "samarreta",
+    "groc",
+    "portar"
+   ],
+   "glosa": "PLATJA YO SAMARRETA GROC PORTAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "platja",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "samarreta",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "groc",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "portar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cotxe-nou",
+   "frase": "Tinc un cotxe nou.",
+   "orden_signos": [
+    "yo",
+    "cotxe",
+    "nou-nova"
+   ],
+   "glosa": "YO COTXE NOU-NOVA",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cotxe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nou-nova",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "llibre-vell",
+   "frase": "Aquest llibre és vell.",
+   "orden_signos": [
+    "llibre",
+    "vell-vella-cosa"
+   ],
+   "glosa": "LLIBRE VELL-VELLA-COSA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "llibre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vell-vella-cosa",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "neteja-casa",
+   "frase": "Faig la neteja de casa.",
+   "orden_signos": [
+    "yo",
+    "casa",
+    "neteja",
+    "fer"
+   ],
+   "glosa": "YO CASA NETEJA FER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "neteja",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ferida-dit",
+   "frase": "Tinc una ferida al dit.",
+   "orden_signos": [
+    "yo",
+    "dit",
+    "ferida"
+   ],
+   "glosa": "YO DIT FERIDA",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dit",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ferida",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "refredat-hivern",
+   "frase": "A l'hivern tinc un refredat.",
+   "orden_signos": [
+    "hivern",
+    "yo",
+    "refredat"
+   ],
+   "glosa": "HIVERN YO REFREDAT",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "hivern",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "refredat",
+     "archivo": "r.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "medecina-farmacia",
+   "frase": "Compro la medecina a la farmàcia.",
+   "orden_signos": [
+    "yo",
+    "farmacia",
+    "medecina",
+    "comprar"
+   ],
+   "glosa": "YO FARMACIA MEDECINA COMPRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "farmacia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "medecina",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "moneder-diners",
+   "frase": "Tinc diners al moneder.",
+   "orden_signos": [
+    "yo",
+    "moneder",
+    "diners"
+   ],
+   "glosa": "YO MONEDER DINERS",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "moneder",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "diners",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bitllet-tren",
+   "frase": "Compro un bitllet de tren.",
+   "orden_signos": [
+    "yo",
+    "tren",
+    "bitllet",
+    "comprar"
+   ],
+   "glosa": "YO TREN BITLLET COMPRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tren",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bitllet",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "moneda-euro",
+   "frase": "Tinc una moneda d'un euro.",
+   "orden_signos": [
+    "yo",
+    "un",
+    "euro",
+    "moneda"
+   ],
+   "glosa": "YO UN EURO MONEDA",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "un",
+     "archivo": "u.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "euro",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "moneda",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "entrada-cinema",
+   "frase": "Compro l'entrada del cinema.",
+   "orden_signos": [
+    "yo",
+    "cinema",
+    "entrada",
+    "comprar"
+   ],
+   "glosa": "YO CINEMA ENTRADA COMPRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cinema",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "entrada",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "sortida-porta",
+   "frase": "La sortida és per la porta.",
+   "orden_signos": [
+    "sortida",
+    "porta"
+   ],
+   "glosa": "SORTIDA PORTA",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "sortida",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "porta",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bosc-passejar",
+   "frase": "Passejo pel bosc.",
+   "orden_signos": [
+    "yo",
+    "bosc",
+    "passejar"
+   ],
+   "glosa": "YO BOSC PASSEJAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bosc",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "passejar",
+     "archivo": "p.json",
      "n_frames": 24
     }
    ],
