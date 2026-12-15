@@ -12,7 +12,7 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 648,
+ "n_frases": 684,
  "vocabulario": [
   "a-baix",
   "a-dalt",
@@ -34,6 +34,7 @@
   "aigua",
   "aixecar-se",
   "aixecar-se-llevar-se",
+  "aixeta",
   "ajudar",
   "ajuntament",
   "al-final-ultim",
@@ -58,6 +59,7 @@
   "anar-a-buscar",
   "anar-a-visitar",
   "anar-al-metge",
+  "anec",
   "aniversari-festa",
   "ansios-ansiosa",
   "antipatic-antipatica",
@@ -67,6 +69,8 @@
   "aprendre",
   "arbre",
   "armari",
+  "armilla",
+  "arracades",
   "arribar",
   "arros",
   "ascensor",
@@ -88,12 +92,14 @@
   "baix-baixa-persona",
   "balco",
   "banc-edifici",
+  "banyador",
   "banyera",
   "bar",
   "barat-barata",
   "barret",
   "barri",
   "basquet",
+  "bata",
   "besso-bessona-persona",
   "beure",
   "biblioteca",
@@ -122,9 +128,13 @@
   "brut-bruta",
   "bufanda",
   "buit-buida",
+  "cabell",
   "cadira",
   "cafe",
+  "cafetera",
   "cafeteria",
+  "calaix",
+  "calcotets",
   "calendari",
   "calent-calenta",
   "calor",
@@ -134,8 +144,10 @@
   "caminar",
   "camio",
   "camisa",
+  "camp",
   "cansament",
   "cansat",
+  "cantar",
   "car-cara",
   "caramel",
   "carbasso",
@@ -150,12 +162,14 @@
   "carxofa",
   "casa",
   "casat-casada",
+  "cassola",
   "castanyada",
   "catala",
   "catifa",
   "catorze",
   "cavall",
   "ceba",
+  "cel",
   "cent",
   "centre-comercial",
   "cervesa",
@@ -168,19 +182,23 @@
   "ciutat",
   "clar-clara",
   "classe",
+  "coberts",
   "coca",
   "cogombre",
   "coixi",
   "col",
   "coliflor",
   "coll",
+  "color",
   "com-estas",
   "comissaria",
   "company",
   "comparar",
   "comprar",
+  "congelador",
   "conill",
   "content",
+  "corbata",
   "correr",
   "correu-electronic",
   "correus",
@@ -203,6 +221,7 @@
   "davant",
   "de-res",
   "dema",
+  "dents",
   "deprimit-deprimida",
   "desar",
   "desembre",
@@ -254,6 +273,7 @@
   "escala",
   "escola",
   "escola-d-adults",
+  "escoltar",
   "escombra",
   "escombrar",
   "escriure",
@@ -264,18 +284,21 @@
   "esparrecs",
   "esperar",
   "espinacs",
+  "esponja",
   "esport",
   "esquena",
   "esqui",
   "estacio-de-tren",
   "estimar",
   "estiu",
+  "estovalles",
   "estudiar",
   "euro",
   "examen",
   "explicar",
   "faldilla",
   "familia",
+  "farina",
   "farmacia",
   "febre",
   "febrer",
@@ -294,8 +317,10 @@
   "flam",
   "fleca",
   "flor",
+  "foc",
   "fora",
   "forn",
+  "forner",
   "forquilla",
   "fort-forta",
   "fosc-fosca",
@@ -304,6 +329,9 @@
   "fruiteria",
   "futbol",
   "futur",
+  "gall",
+  "galleda",
+  "gallina",
   "gandul-gandula",
   "ganivet",
   "garatge",
@@ -354,6 +382,7 @@
   "llarg-llarga",
   "llegir",
   "lleig-lletja",
+  "llencar",
   "llencol",
   "llentia",
   "llet",
@@ -442,6 +471,7 @@
   "nou-nova",
   "novembre",
   "obert-oberta",
+  "ocell",
   "octubre",
   "oficina",
   "oli",
@@ -450,7 +480,9 @@
   "oncle",
   "onze",
   "ordinador",
+  "orella",
   "ou",
+  "ovella",
   "pa",
   "pa-de-pages",
   "pagar",
@@ -494,6 +526,8 @@
   "pesat-pesada",
   "petit-petita",
   "pijama",
+  "pintar",
+  "pintura",
   "pinya",
   "pis",
   "piscina",
@@ -592,6 +626,7 @@
   "sord",
   "sorra",
   "sortida",
+  "sostre",
   "sota-a-sota",
   "sovint",
   "suc-de-fruita",
@@ -612,6 +647,7 @@
   "televisor",
   "tenir-rao",
   "tennis",
+  "terra",
   "terrassa",
   "texans",
   "tia",
@@ -645,6 +681,7 @@
   "una-vegada",
   "universitat",
   "urgencia",
+  "vaca",
   "vacances",
   "valent-valenta",
   "vedella",
@@ -653,6 +690,7 @@
   "vell-vella-cosa",
   "vella-dona",
   "vendre",
+  "venedor",
   "venir",
   "vent",
   "verd",
@@ -687,6 +725,7 @@
   "agost",
   "ahir",
   "aigua",
+  "aixeta",
   "ajudar",
   "ajuntament",
   "al-final-ultim",
@@ -697,6 +736,7 @@
   "amanida",
   "ambulancia",
   "amic",
+  "anec",
   "aniversari-festa",
   "arbre",
   "assignatura",
@@ -717,13 +757,17 @@
   "bufanda",
   "cadira",
   "cafe",
+  "calaix",
+  "calcotets",
   "cama",
   "cambra-de-bany",
   "cambrer-cambrera",
   "camio",
   "camisa",
+  "camp",
   "caramel",
   "carbasso",
+  "carn",
   "carnaval",
   "carpeta",
   "carrer",
@@ -732,11 +776,13 @@
   "catifa",
   "cavall",
   "ceba",
+  "cel",
   "cent",
   "cervesa",
   "ciclisme",
   "cirera",
   "classe",
+  "coberts",
   "cogombre",
   "coixi",
   "com-estas",
@@ -772,6 +818,7 @@
   "esmorzar",
   "esparrecs",
   "estiu",
+  "estovalles",
   "explicar",
   "faldilla",
   "familia",
@@ -781,9 +828,13 @@
   "festa-major",
   "fins",
   "flor",
+  "foc",
+  "forner",
   "forquilla",
   "fred",
   "futur",
+  "galleda",
+  "gallina",
   "ganivet",
   "gat",
   "gener",
@@ -845,14 +896,17 @@
   "noia",
   "nosaltres",
   "novembre",
+  "ocell",
   "octubre",
   "oficina",
   "oliva",
   "on",
   "ordinador",
+  "ovella",
   "pa",
   "pantalo-o-pantalons",
   "parc",
+  "paret",
   "pasqua",
   "passat",
   "passeig",
@@ -903,6 +957,7 @@
   "sopa",
   "sopar",
   "sortida",
+  "sostre",
   "sovint",
   "supermercat",
   "tardor",
@@ -911,6 +966,7 @@
   "telefon",
   "telefon-mobil",
   "televisor",
+  "terra",
   "terrassa",
   "tiquet",
   "torrada",
@@ -923,10 +979,12 @@
   "una-vegada",
   "universitat",
   "urgencia",
+  "vaca",
   "vacances",
   "vei",
   "vell-home",
   "vella-dona",
+  "venedor",
   "vent",
   "vespre",
   "viatge",
@@ -986,10 +1044,14 @@
   ],
   "aigua": [
    "ampolla",
+   "nedar",
    "voler"
   ],
   "aixecar-se-llevar-se": [
    "dutxar-se"
+  ],
+  "aixeta": [
+   "aigua"
   ],
   "ajudar": [
    "gracies",
@@ -1061,6 +1123,9 @@
   "anar": [
    "voler"
   ],
+  "anec": [
+   "aigua"
+  ],
   "aniversari-festa": [
    "yo"
   ],
@@ -1079,6 +1144,12 @@
   ],
   "armari": [
    "desar"
+  ],
+  "armilla": [
+   "portar"
+  ],
+  "arracades": [
+   "portar"
   ],
   "arribar": [
    "quan-passat",
@@ -1142,6 +1213,9 @@
   "banc-edifici": [
    "diners"
   ],
+  "banyador": [
+   "portar"
+  ],
   "banyera": [
    "dutxa"
   ],
@@ -1158,6 +1232,9 @@
   ],
   "basquet": [
    "jugar"
+  ],
+  "bata": [
+   "portar"
   ],
   "besso-bessona-persona": [
    "jove"
@@ -1249,12 +1326,16 @@
    "vermell",
    "voler"
   ],
+  "cabell": [
+   "llarg-llarga"
+  ],
   "cadira": [
    "seure"
   ],
   "cafe": [
    "amarg-amarga",
    "calent-calenta",
+   "fer",
    "gelat",
    "llet",
    "quant-val",
@@ -1262,8 +1343,17 @@
    "tassa",
    "voler"
   ],
+  "cafetera": [
+   "cafe"
+  ],
   "cafeteria": [
    "cafe"
+  ],
+  "calaix": [
+   "armari"
+  ],
+  "calcotets": [
+   "blanc"
   ],
   "calendari": [
    "veure"
@@ -1297,6 +1387,9 @@
    "planxa",
    "vermell"
   ],
+  "camp": [
+   "verd"
+  ],
   "cansat": [
    "dormir"
   ],
@@ -1307,7 +1400,8 @@
    "verd"
   ],
   "carn": [
-   "comprar"
+   "comprar",
+   "congelador"
   ],
   "carnaval": [
    "yo"
@@ -1351,6 +1445,7 @@
    "menjar",
    "neteja",
    "petit-petita",
+   "pintar",
    "por",
    "quedar-se",
    "segur-segura",
@@ -1358,6 +1453,9 @@
    "venir",
    "viure",
    "yo"
+  ],
+  "cassola": [
+   "sopa"
   ],
   "castanyada": [
    "tardor"
@@ -1377,6 +1475,9 @@
   ],
   "ceba": [
    "agradar"
+  ],
+  "cel": [
+   "blau"
   ],
   "cent": [
    "persona"
@@ -1420,6 +1521,9 @@
    "professor",
    "signar"
   ],
+  "coberts": [
+   "taula"
+  ],
   "coca": [
    "menjar"
   ],
@@ -1438,6 +1542,9 @@
   "coll": [
    "dolor"
   ],
+  "color": [
+   "llapis"
+  ],
   "com-estas": [
    "amic",
    "familia",
@@ -1451,6 +1558,9 @@
   "content": [
    "gracies",
    "tu"
+  ],
+  "corbata": [
+   "portar"
   ],
   "correu-electronic": [
    "escriure"
@@ -1521,6 +1631,9 @@
    "mati",
    "tranquil",
    "yo"
+  ],
+  "dents": [
+   "raspall-de-dents"
   ],
   "deprimit-deprimida": [
    "yo"
@@ -1720,6 +1833,9 @@
   "espinacs": [
    "agradar"
   ],
+  "esponja": [
+   "dutxar-se"
+  ],
   "esport": [
    "agradar",
    "fer"
@@ -1739,6 +1855,9 @@
    "mar",
    "vacances",
    "yo"
+  ],
+  "estovalles": [
+   "taula"
   ],
   "estudiar": [
    "institut",
@@ -1775,6 +1894,9 @@
    "restaurant",
    "supermercat",
    "viatge"
+  ],
+  "farina": [
+   "fer"
   ],
   "farmacia": [
    "a-baix",
@@ -1828,15 +1950,22 @@
   ],
   "fleca": [
    "pa",
-   "pa-de-pages"
+   "pa-de-pages",
+   "treballar"
   ],
   "flor": [
    "bonic",
    "haver-hi",
    "vermell"
   ],
+  "foc": [
+   "calent-calenta"
+  ],
   "forn": [
    "haver-hi"
+  ],
+  "forner": [
+   "fleca"
   ],
   "forquilla": [
    "ganivet",
@@ -1863,6 +1992,15 @@
   ],
   "futur": [
    "yo"
+  ],
+  "gall": [
+   "cantar"
+  ],
+  "galleda": [
+   "aigua"
+  ],
+  "gallina": [
+   "ou"
   ],
   "ganivet": [
    "cullera",
@@ -1946,6 +2084,7 @@
   "home": [
    "alt-alta-persones-i-animals",
    "antipatic-antipatica",
+   "corbata",
    "telefon"
   ],
   "horari": [
@@ -2016,7 +2155,8 @@
   "llapis": [
    "curt-curta",
    "escola",
-   "escriure"
+   "escriure",
+   "pintar"
   ],
   "llencol": [
    "blanc"
@@ -2026,6 +2166,7 @@
   ],
   "llet": [
    "agradar",
+   "donar",
    "ou",
    "torrada",
    "voler"
@@ -2108,6 +2249,7 @@
    "botiga",
    "cafe",
    "despertador-vibrador",
+   "gall",
    "parc",
    "raspall-de-dents",
    "yo"
@@ -2148,6 +2290,7 @@
   ],
   "metge": [
    "anar",
+   "bata",
    "haver-hi",
    "hospital",
    "recepta-medica"
@@ -2221,6 +2364,7 @@
   ],
   "musica": [
    "agradar",
+   "escoltar",
    "escuchar",
    "haver-hi"
   ],
@@ -2320,6 +2464,9 @@
   "novembre": [
    "fred"
   ],
+  "ocell": [
+   "arbre"
+  ],
   "octubre": [
    "escola"
   ],
@@ -2355,9 +2502,15 @@
    "saber",
    "treballar"
   ],
+  "orella": [
+   "arracades"
+  ],
   "ou": [
    "comprar",
    "truita"
+  ],
+  "ovella": [
+   "camp"
   ],
   "pa": [
    "all",
@@ -2366,6 +2519,7 @@
    "comprar",
    "dos",
    "dur-dura",
+   "farina",
    "llet",
    "melmelada",
    "pernil",
@@ -2388,7 +2542,8 @@
    "dolor"
   ],
   "paper": [
-   "llapis"
+   "llapis",
+   "llencar"
   ],
   "parada-d-autobus": [
    "autobus"
@@ -2405,7 +2560,8 @@
    "quaranta"
   ],
   "paret": [
-   "blanc"
+   "blanc",
+   "pintura"
   ],
   "parlar": [
    "qui",
@@ -2504,6 +2660,9 @@
   ],
   "pijama": [
    "dormir"
+  ],
+  "pintura": [
+   "blanc"
   ],
   "pinya": [
    "dolc-dolca"
@@ -2753,6 +2912,9 @@
   "sortida": [
    "porta"
   ],
+  "sostre": [
+   "alt-alta-persones-i-animals"
+  ],
   "sovint": [
    "yo"
   ],
@@ -2812,6 +2974,9 @@
   ],
   "tennis": [
    "jugar"
+  ],
+  "terra": [
+   "mullat-mullada"
   ],
   "terrassa": [
    "yo"
@@ -2912,6 +3077,9 @@
    "hospital",
    "infermer-infermera"
   ],
+  "vaca": [
+   "llet"
+  ],
   "vacances": [
    "familia"
   ],
@@ -2929,6 +3097,9 @@
   ],
   "vendre": [
    "voler"
+  ],
+  "venedor": [
+   "botiga"
   ],
   "venir": [
    "quan",
@@ -2999,17 +3170,21 @@
    "ansios-ansiosa",
    "apagar-llum",
    "armari",
+   "armilla",
    "ascensor",
    "aspiradora",
    "avi",
    "avorriment",
    "banc-edifici",
+   "banyador",
    "bar",
    "barret",
    "biblioteca",
    "boligraf",
    "bosc",
+   "cabell",
    "cafe",
+   "cafetera",
    "cafeteria",
    "calendari",
    "camisa",
@@ -3017,6 +3192,7 @@
    "cansat",
    "carnisseria",
    "casa",
+   "cassola",
    "catala",
    "cigro",
    "cinema",
@@ -3025,6 +3201,7 @@
    "classe",
    "col",
    "coll",
+   "color",
    "company",
    "content",
    "correus",
@@ -3032,6 +3209,7 @@
    "cosir",
    "cotxe",
    "croissant",
+   "dents",
    "despatx",
    "detergent",
    "diari",
@@ -3048,6 +3226,7 @@
    "esmorzar",
    "espagueti",
    "espinacs",
+   "esponja",
    "esport",
    "esquena",
    "estacio-de-tren",
@@ -3093,9 +3272,11 @@
    "nom",
    "oficina",
    "onze",
+   "orella",
    "ou",
    "pa",
    "panxa",
+   "paper",
    "parada-d-autobus",
    "pastisseria",
    "patata",
@@ -25717,6 +25898,1164 @@
     }
    ],
    "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ocell-arbre",
+   "frase": "L'ocell és a l'arbre.",
+   "orden_signos": [
+    "ocell",
+    "arbre"
+   ],
+   "glosa": "OCELL ARBRE",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "ocell",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "arbre",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "vaca-llet",
+   "frase": "La vaca dona llet.",
+   "orden_signos": [
+    "vaca",
+    "llet",
+    "donar"
+   ],
+   "glosa": "VACA LLET DONAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "vaca",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llet",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "donar",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ovella-camp",
+   "frase": "Les ovelles són al camp.",
+   "orden_signos": [
+    "ovella",
+    "camp"
+   ],
+   "glosa": "OVELLA CAMP",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "ovella",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "camp",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "gallina-ous",
+   "frase": "La gallina pon ous.",
+   "orden_signos": [
+    "gallina",
+    "ou"
+   ],
+   "glosa": "GALLINA OU",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "gallina",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ou",
+     "archivo": "o.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "anec-aigua",
+   "frase": "L'ànec neda a l'aigua.",
+   "orden_signos": [
+    "anec",
+    "aigua",
+    "nedar"
+   ],
+   "glosa": "ANEC AIGUA NEDAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "anec",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aigua",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nedar",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "gall-mati",
+   "frase": "El gall canta al matí.",
+   "orden_signos": [
+    "mati",
+    "gall",
+    "cantar"
+   ],
+   "glosa": "MATI GALL CANTAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "tiempo",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "mati",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gall",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cantar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "camp-verd",
+   "frase": "El camp és verd.",
+   "orden_signos": [
+    "camp",
+    "verd"
+   ],
+   "glosa": "CAMP VERD",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "camp",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "verd",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cel-blau",
+   "frase": "El cel és blau.",
+   "orden_signos": [
+    "cel",
+    "blau"
+   ],
+   "glosa": "CEL BLAU",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "tiempo",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "cel",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "blau",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "foc-calent",
+   "frase": "El foc és calent.",
+   "orden_signos": [
+    "foc",
+    "calent-calenta"
+   ],
+   "glosa": "FOC CALENT-CALENTA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "foc",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "calent-calenta",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "color-llapis",
+   "frase": "Pinto amb llapis de colors.",
+   "orden_signos": [
+    "yo",
+    "color",
+    "llapis",
+    "pintar"
+   ],
+   "glosa": "YO COLOR LLAPIS PINTAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "escuela",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "color",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llapis",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pintar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "escoltar-musica",
+   "frase": "Escolto música.",
+   "orden_signos": [
+    "yo",
+    "musica",
+    "escoltar"
+   ],
+   "glosa": "YO MUSICA ESCOLTAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ocio",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "musica",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escoltar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pintar-casa",
+   "frase": "Pinto la casa.",
+   "orden_signos": [
+    "yo",
+    "casa",
+    "pintar"
+   ],
+   "glosa": "YO CASA PINTAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pintar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pintura-paret",
+   "frase": "La pintura de la paret és blanca.",
+   "orden_signos": [
+    "paret",
+    "pintura",
+    "blanc"
+   ],
+   "glosa": "PARET PINTURA BLANC",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "paret",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pintura",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "blanc",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "llencar-paper",
+   "frase": "Llenço el paper.",
+   "orden_signos": [
+    "yo",
+    "paper",
+    "llencar"
+   ],
+   "glosa": "YO PAPER LLENCAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "paper",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llencar",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "sostre-alt",
+   "frase": "El sostre és alt.",
+   "orden_signos": [
+    "sostre",
+    "alt-alta-persones-i-animals"
+   ],
+   "glosa": "SOSTRE ALT-ALTA-PERSONES-I-ANIMALS",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "sostre",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "alt-alta-persones-i-animals",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "terra-mullat",
+   "frase": "El terra està mullat.",
+   "orden_signos": [
+    "terra",
+    "mullat-mullada"
+   ],
+   "glosa": "TERRA MULLAT-MULLADA",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "terra",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mullat-mullada",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "venedor-botiga",
+   "frase": "El venedor és a la botiga.",
+   "orden_signos": [
+    "venedor",
+    "botiga"
+   ],
+   "glosa": "VENEDOR BOTIGA",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "venedor",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "botiga",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "aixeta-aigua",
+   "frase": "Obro l'aixeta i surt aigua.",
+   "orden_signos": [
+    "aixeta",
+    "aigua"
+   ],
+   "glosa": "AIXETA AIGUA",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "aixeta",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aigua",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "armilla-portar",
+   "frase": "Porto una armilla.",
+   "orden_signos": [
+    "yo",
+    "armilla",
+    "portar"
+   ],
+   "glosa": "YO ARMILLA PORTAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "armilla",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "portar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "arracades-orella",
+   "frase": "Porto arracades a les orelles.",
+   "orden_signos": [
+    "yo",
+    "orella",
+    "arracades",
+    "portar"
+   ],
+   "glosa": "YO ORELLA ARRACADES PORTAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "orella",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "arracades",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "portar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "banyador-platja",
+   "frase": "A la platja porto banyador.",
+   "orden_signos": [
+    "platja",
+    "yo",
+    "banyador",
+    "portar"
+   ],
+   "glosa": "PLATJA YO BANYADOR PORTAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "platja",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "banyador",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "portar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bata-metge",
+   "frase": "El metge porta una bata.",
+   "orden_signos": [
+    "metge",
+    "bata",
+    "portar"
+   ],
+   "glosa": "METGE BATA PORTAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "metge",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bata",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "portar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cabell-llarg",
+   "frase": "Tinc els cabells llargs.",
+   "orden_signos": [
+    "yo",
+    "cabell",
+    "llarg-llarga"
+   ],
+   "glosa": "YO CABELL LLARG-LLARGA",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cabell",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llarg-llarga",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "calcotets-blancs",
+   "frase": "Els calçotets són blancs.",
+   "orden_signos": [
+    "calcotets",
+    "blanc"
+   ],
+   "glosa": "CALCOTETS BLANC",
+   "gramatica": "Adjectiu (color, estat) després del nom.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "calcotets",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "blanc",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cafetera-cafe",
+   "frase": "Faig cafè amb la cafetera.",
+   "orden_signos": [
+    "yo",
+    "cafetera",
+    "cafe",
+    "fer"
+   ],
+   "glosa": "YO CAFETERA CAFE FER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cafetera",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "calaix-armari",
+   "frase": "El calaix és a l'armari.",
+   "orden_signos": [
+    "calaix",
+    "armari"
+   ],
+   "glosa": "CALAIX ARMARI",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "calaix",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "armari",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cassola-sopa",
+   "frase": "Faig sopa a la cassola.",
+   "orden_signos": [
+    "yo",
+    "cassola",
+    "sopa",
+    "fer"
+   ],
+   "glosa": "YO CASSOLA SOPA FER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cassola",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sopa",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "coberts-taula",
+   "frase": "Els coberts són a la taula.",
+   "orden_signos": [
+    "coberts",
+    "taula"
+   ],
+   "glosa": "COBERTS TAULA",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "coberts",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "taula",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "congelador-carn",
+   "frase": "La carn és al congelador.",
+   "orden_signos": [
+    "carn",
+    "congelador"
+   ],
+   "glosa": "CARN CONGELADOR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "carn",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "congelador",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "corbata-home",
+   "frase": "L'home porta una corbata.",
+   "orden_signos": [
+    "home",
+    "corbata",
+    "portar"
+   ],
+   "glosa": "HOME CORBATA PORTAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "ropa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "home",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "corbata",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "portar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dents-rentar",
+   "frase": "Em rento les dents.",
+   "orden_signos": [
+    "yo",
+    "dents",
+    "raspall-de-dents"
+   ],
+   "glosa": "YO DENTS RASPALL-DE-DENTS",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "salud",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dents",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "raspall-de-dents",
+     "archivo": "r.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "esponja-dutxa",
+   "frase": "Faig servir l'esponja per dutxar-me.",
+   "orden_signos": [
+    "yo",
+    "esponja",
+    "dutxar-se"
+   ],
+   "glosa": "YO ESPONJA DUTXAR-SE",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "esponja",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dutxar-se",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "estovalles-taula",
+   "frase": "Les estovalles són a la taula.",
+   "orden_signos": [
+    "estovalles",
+    "taula"
+   ],
+   "glosa": "ESTOVALLES TAULA",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "estovalles",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "taula",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "farina-pa",
+   "frase": "El pa es fa amb farina.",
+   "orden_signos": [
+    "pa",
+    "farina",
+    "fer"
+   ],
+   "glosa": "PA FARINA FER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "comida",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "pa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "farina",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "forner-fleca",
+   "frase": "El forner treballa a la fleca.",
+   "orden_signos": [
+    "forner",
+    "fleca",
+    "treballar"
+   ],
+   "glosa": "FORNER FLECA TREBALLAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "trabajo",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "forner",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fleca",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "treballar",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "galleda-aigua",
+   "frase": "La galleda és plena d'aigua.",
+   "orden_signos": [
+    "galleda",
+    "aigua"
+   ],
+   "glosa": "GALLEDA AIGUA",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "casa",
+   "origen": "curada",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "galleda",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aigua",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
    "video": null,
    "puntos": null
   }
