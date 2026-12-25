@@ -1,0 +1,141 @@
+{
+ "version": "2026-12-12",
+ "idioma": "lsf",
+ "formato": "palabras con puntos (pose, mano_izq, mano_der, cara, blendshapes) por fotograma, centrados entre hombros (igual que escaneo/ de LSE)",
+ "n_palabras": 105,
+ "partes": [
+  {
+   "archivo": "a.json",
+   "n": 11,
+   "bytes": 847550,
+   "sha1": "e3cfc529ef13"
+  },
+  {
+   "archivo": "b.json",
+   "n": 7,
+   "bytes": 514796,
+   "sha1": "eb967d7fcefd"
+  },
+  {
+   "archivo": "c.json",
+   "n": 9,
+   "bytes": 675051,
+   "sha1": "417f2f19332c"
+  },
+  {
+   "archivo": "d.json",
+   "n": 5,
+   "bytes": 364877,
+   "sha1": "33fe47a43ad2"
+  },
+  {
+   "archivo": "e.json",
+   "n": 3,
+   "bytes": 223140,
+   "sha1": "c70def3fca87"
+  },
+  {
+   "archivo": "f.json",
+   "n": 8,
+   "bytes": 614352,
+   "sha1": "7fe9c2fd190e"
+  },
+  {
+   "archivo": "g.json",
+   "n": 1,
+   "bytes": 72059,
+   "sha1": "d253df37ffc4"
+  },
+  {
+   "archivo": "h.json",
+   "n": 4,
+   "bytes": 299575,
+   "sha1": "7a5229f33f89"
+  },
+  {
+   "archivo": "j.json",
+   "n": 2,
+   "bytes": 143058,
+   "sha1": "d1cb44f90014"
+  },
+  {
+   "archivo": "l.json",
+   "n": 3,
+   "bytes": 230353,
+   "sha1": "f6837aed1819"
+  },
+  {
+   "archivo": "m.json",
+   "n": 10,
+   "bytes": 756529,
+   "sha1": "d2212947e390"
+  },
+  {
+   "archivo": "n.json",
+   "n": 3,
+   "bytes": 233247,
+   "sha1": "b1508407b218"
+  },
+  {
+   "archivo": "o.json",
+   "n": 2,
+   "bytes": 150277,
+   "sha1": "55b0628607b9"
+  },
+  {
+   "archivo": "p.json",
+   "n": 11,
+   "bytes": 810360,
+   "sha1": "50ad01da15c1"
+  },
+  {
+   "archivo": "q.json",
+   "n": 1,
+   "bytes": 71272,
+   "sha1": "bf1a9cb18ac2"
+  },
+  {
+   "archivo": "r.json",
+   "n": 2,
+   "bytes": 150441,
+   "sha1": "d278e0058f1b"
+  },
+  {
+   "archivo": "s.json",
+   "n": 6,
+   "bytes": 444158,
+   "sha1": "1529329ffef6"
+  },
+  {
+   "archivo": "t.json",
+   "n": 8,
+   "bytes": 587988,
+   "sha1": "12e2c2f5380c"
+  },
+  {
+   "archivo": "u.json",
+   "n": 1,
+   "bytes": 71296,
+   "sha1": "c7d111345ef4"
+  },
+  {
+   "archivo": "v.json",
+   "n": 7,
+   "bytes": 522805,
+   "sha1": "bc210963dd13"
+  },
+  {
+   "archivo": "y.json",
+   "n": 1,
+   "bytes": 70480,
+   "sha1": "ced46b024348"
+  }
+ ],
+ "fallos": [],
+ "frases": {
+  "archivo": "frases.json",
+  "n": 190,
+  "bytes": 127717,
+  "sha1": "2287fcae74ea"
+ }
+}

@@ -1,0 +1,6773 @@
+{
+ "version": "2026-12-25",
+ "idioma": "lsf",
+ "formato": "frases de uso diario en orden de la lengua de signos francesa (LSF). orden_signos = nombres de palabra que existen en esta carpeta y en videos/lsf/palabras/. Para reconocer rápido: tras reconocer un signo, mirar primero transiciones[signo]; inicios = signos que abren frase. palabras[].archivo = parte de esta carpeta con la plantilla. video/puntos = null (aún sin vídeo de frase escaneado).",
+ "gramatica_general": [
+  "Temps d'abord (quand), puis le lieu, puis le reste.",
+  "Lieu (fond) avant la personne ou l'objet (figure) ; pas de verbe « être ».",
+  "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+  "Pas d'articles ni de prépositions.",
+  "Adjectif (couleur, état) après le nom.",
+  "Négation (NON) à la fin de la phrase.",
+  "Question : mot interrogatif ou marque de question à la fin, avec expression du visage.",
+  "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+  "Salutation puis la personne à qui l'on parle."
+ ],
+ "n_frases": 190,
+ "vocabulario": [
+  "acheter",
+  "aide",
+  "aimer",
+  "aller",
+  "ami",
+  "apprendre",
+  "argent",
+  "attendre",
+  "au-revoir",
+  "aujourd-hui",
+  "avion",
+  "bien",
+  "blanc",
+  "bleu",
+  "boire",
+  "bonjour",
+  "bonsoir",
+  "bus",
+  "cafe",
+  "chaud",
+  "chercher",
+  "chien",
+  "coche",
+  "comprendre",
+  "content",
+  "correr",
+  "demain",
+  "dimanche",
+  "donner",
+  "dormir",
+  "ecole",
+  "enfant",
+  "escuchar",
+  "famille",
+  "fatigue",
+  "femme",
+  "fermer",
+  "francais",
+  "frere",
+  "froid",
+  "fruit",
+  "grand",
+  "hier",
+  "homme",
+  "hopital",
+  "jaune",
+  "jeudi",
+  "lait",
+  "livre",
+  "lundi",
+  "maison",
+  "mal",
+  "malade",
+  "maman",
+  "manger",
+  "mardi",
+  "matin",
+  "medecin",
+  "merci",
+  "mercredi",
+  "noir",
+  "non",
+  "nuit",
+  "oui",
+  "ouvrir",
+  "papa",
+  "pardon",
+  "parler",
+  "payer",
+  "petit",
+  "pharmacie",
+  "poisson",
+  "pomme",
+  "pouvoir",
+  "prendre",
+  "professeur",
+  "rouge",
+  "rue",
+  "s-il-vous-plait",
+  "samedi",
+  "savoir",
+  "sed",
+  "soeur",
+  "soir",
+  "telephone",
+  "temps",
+  "train",
+  "travail",
+  "triste",
+  "trouver",
+  "tu",
+  "vendredi",
+  "venir",
+  "vert",
+  "viande",
+  "ville",
+  "voir",
+  "vouloir",
+  "yo"
+ ],
+ "inicios": [
+  "aide",
+  "ami",
+  "attendre",
+  "au-revoir",
+  "aujourd-hui",
+  "bien",
+  "bonjour",
+  "bonsoir",
+  "bus",
+  "cafe",
+  "chien",
+  "coche",
+  "demain",
+  "dimanche",
+  "ecole",
+  "enfant",
+  "escuchar",
+  "famille",
+  "femme",
+  "fermer",
+  "fruit",
+  "hier",
+  "homme",
+  "jeudi",
+  "lait",
+  "livre",
+  "lundi",
+  "maison",
+  "maman",
+  "mardi",
+  "matin",
+  "medecin",
+  "merci",
+  "mercredi",
+  "nuit",
+  "oui",
+  "ouvrir",
+  "papa",
+  "pardon",
+  "poisson",
+  "pomme",
+  "professeur",
+  "rue",
+  "samedi",
+  "soir",
+  "tu",
+  "vendredi",
+  "viande",
+  "ville",
+  "yo"
+ ],
+ "transiciones": {
+  "aide": [
+   "s-il-vous-plait"
+  ],
+  "aimer": [
+   "non"
+  ],
+  "ami": [
+   "content",
+   "triste"
+  ],
+  "apprendre": [
+   "vouloir"
+  ],
+  "argent": [
+   "non"
+  ],
+  "attendre": [
+   "s-il-vous-plait"
+  ],
+  "au-revoir": [
+   "ami",
+   "demain",
+   "enfant",
+   "famille",
+   "femme",
+   "homme",
+   "maman",
+   "papa",
+   "professeur"
+  ],
+  "aujourd-hui": [
+   "chaud",
+   "froid",
+   "maman",
+   "matin",
+   "soir",
+   "ville",
+   "yo"
+  ],
+  "avion": [
+   "prendre"
+  ],
+  "bien": [
+   "merci"
+  ],
+  "boire": [
+   "vouloir"
+  ],
+  "bonjour": [
+   "ami",
+   "enfant",
+   "famille",
+   "femme",
+   "homme",
+   "maman",
+   "papa",
+   "professeur",
+   "yo"
+  ],
+  "bonsoir": [
+   "ami",
+   "enfant",
+   "famille",
+   "femme",
+   "homme",
+   "maman",
+   "nuit",
+   "papa",
+   "professeur"
+  ],
+  "bus": [
+   "prendre",
+   "venir"
+  ],
+  "cafe": [
+   "boire",
+   "chaud",
+   "vouloir"
+  ],
+  "chien": [
+   "aimer",
+   "petit"
+  ],
+  "coche": [
+   "blanc",
+   "bleu",
+   "chercher",
+   "grand",
+   "jaune",
+   "noir",
+   "petit",
+   "rouge",
+   "vert"
+  ],
+  "comprendre": [
+   "non"
+  ],
+  "demain": [
+   "maison",
+   "maman",
+   "matin",
+   "soir",
+   "train",
+   "ville",
+   "yo"
+  ],
+  "dimanche": [
+   "papa",
+   "yo"
+  ],
+  "donner": [
+   "s-il-vous-plait"
+  ],
+  "dormir": [
+   "vouloir"
+  ],
+  "ecole": [
+   "aller",
+   "grand"
+  ],
+  "enfant": [
+   "dormir",
+   "ecole",
+   "petit"
+  ],
+  "escuchar": [
+   "s-il-vous-plait"
+  ],
+  "famille": [
+   "grand",
+   "manger",
+   "poisson"
+  ],
+  "fatigue": [
+   "dormir"
+  ],
+  "femme": [
+   "travail"
+  ],
+  "fermer": [
+   "s-il-vous-plait"
+  ],
+  "francais": [
+   "apprendre"
+  ],
+  "frere": [
+   "aimer",
+   "venir"
+  ],
+  "fruit": [
+   "acheter",
+   "aimer",
+   "manger",
+   "vouloir"
+  ],
+  "hier": [
+   "maman",
+   "matin",
+   "soir",
+   "ville",
+   "yo"
+  ],
+  "homme": [
+   "coche"
+  ],
+  "hopital": [
+   "aller"
+  ],
+  "jeudi": [
+   "papa",
+   "yo"
+  ],
+  "lait": [
+   "acheter",
+   "boire",
+   "froid",
+   "vouloir"
+  ],
+  "livre": [
+   "acheter",
+   "donner",
+   "trouver",
+   "voir"
+  ],
+  "lundi": [
+   "papa",
+   "yo"
+  ],
+  "maison": [
+   "famille",
+   "frere",
+   "grand",
+   "maman",
+   "papa",
+   "petit",
+   "soeur",
+   "yo"
+  ],
+  "malade": [
+   "hopital",
+   "non"
+  ],
+  "maman": [
+   "aimer",
+   "fruit",
+   "hopital",
+   "lait",
+   "malade",
+   "poisson",
+   "pomme",
+   "viande"
+  ],
+  "mardi": [
+   "papa",
+   "yo"
+  ],
+  "matin": [
+   "yo"
+  ],
+  "medecin": [
+   "aller",
+   "venir"
+  ],
+  "merci": [
+   "ami",
+   "enfant",
+   "famille",
+   "femme",
+   "homme",
+   "maman",
+   "non",
+   "papa",
+   "professeur"
+  ],
+  "mercredi": [
+   "papa",
+   "yo"
+  ],
+  "nuit": [
+   "yo"
+  ],
+  "oui": [
+   "merci"
+  ],
+  "ouvrir": [
+   "s-il-vous-plait"
+  ],
+  "papa": [
+   "aimer",
+   "fatigue",
+   "travail"
+  ],
+  "pardon": [
+   "femme"
+  ],
+  "parler": [
+   "pouvoir"
+  ],
+  "payer": [
+   "vouloir"
+  ],
+  "pharmacie": [
+   "aller"
+  ],
+  "poisson": [
+   "acheter",
+   "aimer",
+   "manger",
+   "vouloir"
+  ],
+  "pomme": [
+   "acheter",
+   "aimer",
+   "manger",
+   "rouge",
+   "vert",
+   "vouloir"
+  ],
+  "professeur": [
+   "livre",
+   "parler"
+  ],
+  "rue": [
+   "chercher",
+   "grand"
+  ],
+  "samedi": [
+   "papa",
+   "yo"
+  ],
+  "savoir": [
+   "non"
+  ],
+  "sed": [
+   "lait"
+  ],
+  "soeur": [
+   "aimer"
+  ],
+  "soir": [
+   "maison"
+  ],
+  "telephone": [
+   "chercher",
+   "trouver"
+  ],
+  "temps": [
+   "non"
+  ],
+  "train": [
+   "prendre"
+  ],
+  "travail": [
+   "aller",
+   "bien",
+   "non"
+  ],
+  "trouver": [
+   "non"
+  ],
+  "tu": [
+   "bien",
+   "cafe",
+   "comprendre",
+   "lait",
+   "malade",
+   "voir"
+  ],
+  "vendredi": [
+   "papa",
+   "yo"
+  ],
+  "viande": [
+   "acheter",
+   "aimer",
+   "manger",
+   "vouloir"
+  ],
+  "ville": [
+   "aller",
+   "grand"
+  ],
+  "vouloir": [
+   "s-il-vous-plait"
+  ],
+  "yo": [
+   "apprendre",
+   "argent",
+   "avion",
+   "bus",
+   "cafe",
+   "chien",
+   "comprendre",
+   "content",
+   "correr",
+   "dormir",
+   "ecole",
+   "fatigue",
+   "francais",
+   "frere",
+   "fruit",
+   "lait",
+   "livre",
+   "mal",
+   "malade",
+   "maman",
+   "medecin",
+   "papa",
+   "parler",
+   "payer",
+   "pharmacie",
+   "poisson",
+   "pomme",
+   "rue",
+   "savoir",
+   "sed",
+   "soeur",
+   "telephone",
+   "temps",
+   "train",
+   "travail",
+   "viande",
+   "ville",
+   "voir"
+  ]
+ },
+ "frases": [
+  {
+   "id": "bonjour-maman",
+   "frase": "Bonjour maman !",
+   "orden_signos": [
+    "bonjour",
+    "maman"
+   ],
+   "glosa": "BONJOUR MAMAN",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonjour",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonsoir-maman",
+   "frase": "Bonsoir maman !",
+   "orden_signos": [
+    "bonsoir",
+    "maman"
+   ],
+   "glosa": "BONSOIR MAMAN",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonsoir",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "au-revoir-maman",
+   "frase": "Au revoir maman !",
+   "orden_signos": [
+    "au-revoir",
+    "maman"
+   ],
+   "glosa": "AU-REVOIR MAMAN",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "au-revoir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "merci-maman",
+   "frase": "Merci maman.",
+   "orden_signos": [
+    "merci",
+    "maman"
+   ],
+   "glosa": "MERCI MAMAN",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "merci",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonjour-papa",
+   "frase": "Bonjour papa !",
+   "orden_signos": [
+    "bonjour",
+    "papa"
+   ],
+   "glosa": "BONJOUR PAPA",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonjour",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "papa",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonsoir-papa",
+   "frase": "Bonsoir papa !",
+   "orden_signos": [
+    "bonsoir",
+    "papa"
+   ],
+   "glosa": "BONSOIR PAPA",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonsoir",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "papa",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "au-revoir-papa",
+   "frase": "Au revoir papa !",
+   "orden_signos": [
+    "au-revoir",
+    "papa"
+   ],
+   "glosa": "AU-REVOIR PAPA",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "au-revoir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "papa",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "merci-papa",
+   "frase": "Merci papa.",
+   "orden_signos": [
+    "merci",
+    "papa"
+   ],
+   "glosa": "MERCI PAPA",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "merci",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "papa",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonjour-famille",
+   "frase": "Bonjour famille !",
+   "orden_signos": [
+    "bonjour",
+    "famille"
+   ],
+   "glosa": "BONJOUR FAMILLE",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonjour",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "famille",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonsoir-famille",
+   "frase": "Bonsoir famille !",
+   "orden_signos": [
+    "bonsoir",
+    "famille"
+   ],
+   "glosa": "BONSOIR FAMILLE",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonsoir",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "famille",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "au-revoir-famille",
+   "frase": "Au revoir famille !",
+   "orden_signos": [
+    "au-revoir",
+    "famille"
+   ],
+   "glosa": "AU-REVOIR FAMILLE",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "au-revoir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "famille",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "merci-famille",
+   "frase": "Merci famille.",
+   "orden_signos": [
+    "merci",
+    "famille"
+   ],
+   "glosa": "MERCI FAMILLE",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "merci",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "famille",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonjour-ami",
+   "frase": "Bonjour ami !",
+   "orden_signos": [
+    "bonjour",
+    "ami"
+   ],
+   "glosa": "BONJOUR AMI",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonjour",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ami",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonsoir-ami",
+   "frase": "Bonsoir ami !",
+   "orden_signos": [
+    "bonsoir",
+    "ami"
+   ],
+   "glosa": "BONSOIR AMI",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonsoir",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ami",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "au-revoir-ami",
+   "frase": "Au revoir ami !",
+   "orden_signos": [
+    "au-revoir",
+    "ami"
+   ],
+   "glosa": "AU-REVOIR AMI",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "au-revoir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ami",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "merci-ami",
+   "frase": "Merci ami.",
+   "orden_signos": [
+    "merci",
+    "ami"
+   ],
+   "glosa": "MERCI AMI",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "merci",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ami",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonjour-professeur",
+   "frase": "Bonjour professeur !",
+   "orden_signos": [
+    "bonjour",
+    "professeur"
+   ],
+   "glosa": "BONJOUR PROFESSEUR",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonjour",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "professeur",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonsoir-professeur",
+   "frase": "Bonsoir professeur !",
+   "orden_signos": [
+    "bonsoir",
+    "professeur"
+   ],
+   "glosa": "BONSOIR PROFESSEUR",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonsoir",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "professeur",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "au-revoir-professeur",
+   "frase": "Au revoir professeur !",
+   "orden_signos": [
+    "au-revoir",
+    "professeur"
+   ],
+   "glosa": "AU-REVOIR PROFESSEUR",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "au-revoir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "professeur",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "merci-professeur",
+   "frase": "Merci professeur.",
+   "orden_signos": [
+    "merci",
+    "professeur"
+   ],
+   "glosa": "MERCI PROFESSEUR",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "merci",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "professeur",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonjour-femme",
+   "frase": "Bonjour madame !",
+   "orden_signos": [
+    "bonjour",
+    "femme"
+   ],
+   "glosa": "BONJOUR FEMME",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonjour",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "femme",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonsoir-femme",
+   "frase": "Bonsoir madame !",
+   "orden_signos": [
+    "bonsoir",
+    "femme"
+   ],
+   "glosa": "BONSOIR FEMME",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonsoir",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "femme",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "au-revoir-femme",
+   "frase": "Au revoir madame !",
+   "orden_signos": [
+    "au-revoir",
+    "femme"
+   ],
+   "glosa": "AU-REVOIR FEMME",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "au-revoir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "femme",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "merci-femme",
+   "frase": "Merci madame.",
+   "orden_signos": [
+    "merci",
+    "femme"
+   ],
+   "glosa": "MERCI FEMME",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "merci",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "femme",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonjour-homme",
+   "frase": "Bonjour monsieur !",
+   "orden_signos": [
+    "bonjour",
+    "homme"
+   ],
+   "glosa": "BONJOUR HOMME",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonjour",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "homme",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonsoir-homme",
+   "frase": "Bonsoir monsieur !",
+   "orden_signos": [
+    "bonsoir",
+    "homme"
+   ],
+   "glosa": "BONSOIR HOMME",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonsoir",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "homme",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "au-revoir-homme",
+   "frase": "Au revoir monsieur !",
+   "orden_signos": [
+    "au-revoir",
+    "homme"
+   ],
+   "glosa": "AU-REVOIR HOMME",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "au-revoir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "homme",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "merci-homme",
+   "frase": "Merci monsieur.",
+   "orden_signos": [
+    "merci",
+    "homme"
+   ],
+   "glosa": "MERCI HOMME",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "merci",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "homme",
+     "archivo": "h.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonjour-enfant",
+   "frase": "Bonjour enfant !",
+   "orden_signos": [
+    "bonjour",
+    "enfant"
+   ],
+   "glosa": "BONJOUR ENFANT",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonjour",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "enfant",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonsoir-enfant",
+   "frase": "Bonsoir enfant !",
+   "orden_signos": [
+    "bonsoir",
+    "enfant"
+   ],
+   "glosa": "BONSOIR ENFANT",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonsoir",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "enfant",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "au-revoir-enfant",
+   "frase": "Au revoir enfant !",
+   "orden_signos": [
+    "au-revoir",
+    "enfant"
+   ],
+   "glosa": "AU-REVOIR ENFANT",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "au-revoir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "enfant",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "merci-enfant",
+   "frase": "Merci enfant.",
+   "orden_signos": [
+    "merci",
+    "enfant"
+   ],
+   "glosa": "MERCI ENFANT",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "merci",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "enfant",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pardon-femme",
+   "frase": "Pardon, madame.",
+   "orden_signos": [
+    "pardon",
+    "femme"
+   ],
+   "glosa": "PARDON FEMME",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "pardon",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "femme",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-bien",
+   "frase": "Comment ça va ?",
+   "orden_signos": [
+    "tu",
+    "bien"
+   ],
+   "glosa": "TU BIEN",
+   "gramatica": "Question : mot interrogatif ou marque de question à la fin, avec expression du visage.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bien",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bien-merci",
+   "frase": "Ça va bien, merci.",
+   "orden_signos": [
+    "bien",
+    "merci"
+   ],
+   "glosa": "BIEN MERCI",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bien",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "merci",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "oui-merci",
+   "frase": "Oui, merci.",
+   "orden_signos": [
+    "oui",
+    "merci"
+   ],
+   "glosa": "OUI MERCI",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "oui",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "merci",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "merci-non",
+   "frase": "Non, merci.",
+   "orden_signos": [
+    "merci",
+    "non"
+   ],
+   "glosa": "MERCI NON",
+   "gramatica": "Négation (NON) à la fin de la phrase.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "merci",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "non",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "lundi-yo-ecole-aller",
+   "frase": "Lundi, je vais à l'école.",
+   "orden_signos": [
+    "lundi",
+    "yo",
+    "ecole",
+    "aller"
+   ],
+   "glosa": "LUNDI YO ECOLE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "lundi",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ecole",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "lundi-papa-travail",
+   "frase": "Lundi, papa travaille.",
+   "orden_signos": [
+    "lundi",
+    "papa",
+    "travail"
+   ],
+   "glosa": "LUNDI PAPA TRAVAIL",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "lundi",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "papa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "travail",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mardi-yo-ecole-aller",
+   "frase": "Mardi, je vais à l'école.",
+   "orden_signos": [
+    "mardi",
+    "yo",
+    "ecole",
+    "aller"
+   ],
+   "glosa": "MARDI YO ECOLE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "mardi",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ecole",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mardi-papa-travail",
+   "frase": "Mardi, papa travaille.",
+   "orden_signos": [
+    "mardi",
+    "papa",
+    "travail"
+   ],
+   "glosa": "MARDI PAPA TRAVAIL",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "mardi",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "papa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "travail",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mercredi-yo-ecole-aller",
+   "frase": "Mercredi, je vais à l'école.",
+   "orden_signos": [
+    "mercredi",
+    "yo",
+    "ecole",
+    "aller"
+   ],
+   "glosa": "MERCREDI YO ECOLE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "mercredi",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ecole",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mercredi-papa-travail",
+   "frase": "Mercredi, papa travaille.",
+   "orden_signos": [
+    "mercredi",
+    "papa",
+    "travail"
+   ],
+   "glosa": "MERCREDI PAPA TRAVAIL",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "mercredi",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "papa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "travail",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "jeudi-yo-ecole-aller",
+   "frase": "Jeudi, je vais à l'école.",
+   "orden_signos": [
+    "jeudi",
+    "yo",
+    "ecole",
+    "aller"
+   ],
+   "glosa": "JEUDI YO ECOLE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "jeudi",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ecole",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "jeudi-papa-travail",
+   "frase": "Jeudi, papa travaille.",
+   "orden_signos": [
+    "jeudi",
+    "papa",
+    "travail"
+   ],
+   "glosa": "JEUDI PAPA TRAVAIL",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "jeudi",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "papa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "travail",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "vendredi-yo-ecole-aller",
+   "frase": "Vendredi, je vais à l'école.",
+   "orden_signos": [
+    "vendredi",
+    "yo",
+    "ecole",
+    "aller"
+   ],
+   "glosa": "VENDREDI YO ECOLE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "vendredi",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ecole",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "vendredi-papa-travail",
+   "frase": "Vendredi, papa travaille.",
+   "orden_signos": [
+    "vendredi",
+    "papa",
+    "travail"
+   ],
+   "glosa": "VENDREDI PAPA TRAVAIL",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "vendredi",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "papa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "travail",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "samedi-yo-ville-aller",
+   "frase": "Samedi, je vais en ville.",
+   "orden_signos": [
+    "samedi",
+    "yo",
+    "ville",
+    "aller"
+   ],
+   "glosa": "SAMEDI YO VILLE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "samedi",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ville",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "samedi-papa-travail",
+   "frase": "Samedi, papa travaille.",
+   "orden_signos": [
+    "samedi",
+    "papa",
+    "travail"
+   ],
+   "glosa": "SAMEDI PAPA TRAVAIL",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "samedi",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "papa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "travail",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dimanche-yo-ville-aller",
+   "frase": "Dimanche, je vais en ville.",
+   "orden_signos": [
+    "dimanche",
+    "yo",
+    "ville",
+    "aller"
+   ],
+   "glosa": "DIMANCHE YO VILLE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "dimanche",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ville",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dimanche-papa-travail",
+   "frase": "Dimanche, papa travaille.",
+   "orden_signos": [
+    "dimanche",
+    "papa",
+    "travail"
+   ],
+   "glosa": "DIMANCHE PAPA TRAVAIL",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "dimanche",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "papa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "travail",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "aujourd-hui-yo-ecole-aller",
+   "frase": "Aujourd'hui, je vais à l'école.",
+   "orden_signos": [
+    "aujourd-hui",
+    "yo",
+    "ecole",
+    "aller"
+   ],
+   "glosa": "AUJOURD-HUI YO ECOLE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "aujourd-hui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ecole",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "aujourd-hui-yo-travail-aller",
+   "frase": "Aujourd'hui, je vais au travail.",
+   "orden_signos": [
+    "aujourd-hui",
+    "yo",
+    "travail",
+    "aller"
+   ],
+   "glosa": "AUJOURD-HUI YO TRAVAIL ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "aujourd-hui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "travail",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "aujourd-hui-maman-hopital-aller",
+   "frase": "Aujourd'hui, maman va à l'hôpital.",
+   "orden_signos": [
+    "aujourd-hui",
+    "maman",
+    "hopital",
+    "aller"
+   ],
+   "glosa": "AUJOURD-HUI MAMAN HOPITAL ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "salud",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "aujourd-hui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "hopital",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "aujourd-hui-ville-aller",
+   "frase": "Aujourd'hui, nous allons en ville.",
+   "orden_signos": [
+    "aujourd-hui",
+    "ville",
+    "aller"
+   ],
+   "glosa": "AUJOURD-HUI VILLE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "aujourd-hui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ville",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "aujourd-hui-soir-maison-yo-dormir",
+   "frase": "Ce soir, je dors à la maison.",
+   "orden_signos": [
+    "aujourd-hui",
+    "soir",
+    "maison",
+    "yo",
+    "dormir"
+   ],
+   "glosa": "AUJOURD-HUI SOIR MAISON YO DORMIR",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "aujourd-hui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "soir",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "maison",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "aujourd-hui-matin-yo-cafe-boire",
+   "frase": "Ce matin, je bois du café.",
+   "orden_signos": [
+    "aujourd-hui",
+    "matin",
+    "yo",
+    "cafe",
+    "boire"
+   ],
+   "glosa": "AUJOURD-HUI MATIN YO CAFE BOIRE",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "aujourd-hui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "matin",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "boire",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "demain-yo-ecole-aller",
+   "frase": "Demain, je vais à l'école.",
+   "orden_signos": [
+    "demain",
+    "yo",
+    "ecole",
+    "aller"
+   ],
+   "glosa": "DEMAIN YO ECOLE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "demain",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ecole",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "demain-yo-travail-aller",
+   "frase": "Demain, je vais au travail.",
+   "orden_signos": [
+    "demain",
+    "yo",
+    "travail",
+    "aller"
+   ],
+   "glosa": "DEMAIN YO TRAVAIL ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "demain",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "travail",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "demain-maman-hopital-aller",
+   "frase": "Demain, maman va à l'hôpital.",
+   "orden_signos": [
+    "demain",
+    "maman",
+    "hopital",
+    "aller"
+   ],
+   "glosa": "DEMAIN MAMAN HOPITAL ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "salud",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "demain",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "hopital",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "demain-ville-aller",
+   "frase": "Demain, nous allons en ville.",
+   "orden_signos": [
+    "demain",
+    "ville",
+    "aller"
+   ],
+   "glosa": "DEMAIN VILLE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "demain",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ville",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "demain-soir-maison-yo-dormir",
+   "frase": "Demain soir, je dors à la maison.",
+   "orden_signos": [
+    "demain",
+    "soir",
+    "maison",
+    "yo",
+    "dormir"
+   ],
+   "glosa": "DEMAIN SOIR MAISON YO DORMIR",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "demain",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "soir",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "maison",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "demain-matin-yo-cafe-boire",
+   "frase": "Demain matin, je bois du café.",
+   "orden_signos": [
+    "demain",
+    "matin",
+    "yo",
+    "cafe",
+    "boire"
+   ],
+   "glosa": "DEMAIN MATIN YO CAFE BOIRE",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "demain",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "matin",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "boire",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hier-yo-ecole-aller",
+   "frase": "Hier, je suis allé à l'école.",
+   "orden_signos": [
+    "hier",
+    "yo",
+    "ecole",
+    "aller"
+   ],
+   "glosa": "HIER YO ECOLE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "hier",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ecole",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hier-yo-travail-aller",
+   "frase": "Hier, je suis allé au travail.",
+   "orden_signos": [
+    "hier",
+    "yo",
+    "travail",
+    "aller"
+   ],
+   "glosa": "HIER YO TRAVAIL ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "hier",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "travail",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hier-maman-hopital-aller",
+   "frase": "Hier, maman est allée à l'hôpital.",
+   "orden_signos": [
+    "hier",
+    "maman",
+    "hopital",
+    "aller"
+   ],
+   "glosa": "HIER MAMAN HOPITAL ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "salud",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "hier",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "hopital",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hier-ville-aller",
+   "frase": "Hier, nous sommes allés en ville.",
+   "orden_signos": [
+    "hier",
+    "ville",
+    "aller"
+   ],
+   "glosa": "HIER VILLE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "hier",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ville",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hier-soir-maison-yo-dormir",
+   "frase": "Hier soir, j'ai dormi à la maison.",
+   "orden_signos": [
+    "hier",
+    "soir",
+    "maison",
+    "yo",
+    "dormir"
+   ],
+   "glosa": "HIER SOIR MAISON YO DORMIR",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "hier",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "soir",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "maison",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hier-matin-yo-cafe-boire",
+   "frase": "Hier matin, j'ai bu du café.",
+   "orden_signos": [
+    "hier",
+    "matin",
+    "yo",
+    "cafe",
+    "boire"
+   ],
+   "glosa": "HIER MATIN YO CAFE BOIRE",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "hier",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "matin",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "boire",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "matin-yo-ecole-aller",
+   "frase": "Le matin, je vais à l'école.",
+   "orden_signos": [
+    "matin",
+    "yo",
+    "ecole",
+    "aller"
+   ],
+   "glosa": "MATIN YO ECOLE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "matin",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ecole",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "soir-maison-famille-manger",
+   "frase": "Le soir, la famille mange à la maison.",
+   "orden_signos": [
+    "soir",
+    "maison",
+    "famille",
+    "manger"
+   ],
+   "glosa": "SOIR MAISON FAMILLE MANGER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "soir",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "maison",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "famille",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "manger",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "nuit-yo-dormir",
+   "frase": "La nuit, je dors.",
+   "orden_signos": [
+    "nuit",
+    "yo",
+    "dormir"
+   ],
+   "glosa": "NUIT YO DORMIR",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "nuit",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "demain-yo-train-prendre",
+   "frase": "Demain, je prends le train.",
+   "orden_signos": [
+    "demain",
+    "yo",
+    "train",
+    "prendre"
+   ],
+   "glosa": "DEMAIN YO TRAIN PRENDRE",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "demain",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "train",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "prendre",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "aujourd-hui-yo-bus-prendre",
+   "frase": "Aujourd'hui, je prends le bus.",
+   "orden_signos": [
+    "aujourd-hui",
+    "yo",
+    "bus",
+    "prendre"
+   ],
+   "glosa": "AUJOURD-HUI YO BUS PRENDRE",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "aujourd-hui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bus",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "prendre",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hier-yo-avion-prendre",
+   "frase": "Hier, j'ai pris l'avion.",
+   "orden_signos": [
+    "hier",
+    "yo",
+    "avion",
+    "prendre"
+   ],
+   "glosa": "HIER YO AVION PRENDRE",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "hier",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "avion",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "prendre",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "demain-yo-medecin-aller",
+   "frase": "Demain, je vais chez le médecin.",
+   "orden_signos": [
+    "demain",
+    "yo",
+    "medecin",
+    "aller"
+   ],
+   "glosa": "DEMAIN YO MEDECIN ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "salud",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "demain",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "medecin",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "samedi-yo-pharmacie-aller",
+   "frase": "Samedi, je vais à la pharmacie.",
+   "orden_signos": [
+    "samedi",
+    "yo",
+    "pharmacie",
+    "aller"
+   ],
+   "glosa": "SAMEDI YO PHARMACIE ALLER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "samedi",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pharmacie",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-pomme-manger",
+   "frase": "Je mange une pomme.",
+   "orden_signos": [
+    "yo",
+    "pomme",
+    "manger"
+   ],
+   "glosa": "YO POMME MANGER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pomme",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "manger",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-pomme-vouloir",
+   "frase": "Je veux une pomme.",
+   "orden_signos": [
+    "yo",
+    "pomme",
+    "vouloir"
+   ],
+   "glosa": "YO POMME VOULOIR",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pomme",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pomme-vouloir-s-il-vous-plait",
+   "frase": "Je veux une pomme, s'il vous plaît.",
+   "orden_signos": [
+    "pomme",
+    "vouloir",
+    "s-il-vous-plait"
+   ],
+   "glosa": "POMME VOULOIR S-IL-VOUS-PLAIT",
+   "gramatica": "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "pomme",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "s-il-vous-plait",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-pomme-aimer-non",
+   "frase": "Je n'aime pas la pomme.",
+   "orden_signos": [
+    "yo",
+    "pomme",
+    "aimer",
+    "non"
+   ],
+   "glosa": "YO POMME AIMER NON",
+   "gramatica": "Négation (NON) à la fin de la phrase.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pomme",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aimer",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "non",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maman-pomme-acheter",
+   "frase": "Maman achète une pomme.",
+   "orden_signos": [
+    "maman",
+    "pomme",
+    "acheter"
+   ],
+   "glosa": "MAMAN POMME ACHETER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pomme",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "acheter",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-poisson-manger",
+   "frase": "Je mange du poisson.",
+   "orden_signos": [
+    "yo",
+    "poisson",
+    "manger"
+   ],
+   "glosa": "YO POISSON MANGER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "poisson",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "manger",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-poisson-vouloir",
+   "frase": "Je veux du poisson.",
+   "orden_signos": [
+    "yo",
+    "poisson",
+    "vouloir"
+   ],
+   "glosa": "YO POISSON VOULOIR",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "poisson",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "poisson-vouloir-s-il-vous-plait",
+   "frase": "Je veux du poisson, s'il vous plaît.",
+   "orden_signos": [
+    "poisson",
+    "vouloir",
+    "s-il-vous-plait"
+   ],
+   "glosa": "POISSON VOULOIR S-IL-VOUS-PLAIT",
+   "gramatica": "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "poisson",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "s-il-vous-plait",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-poisson-aimer-non",
+   "frase": "Je n'aime pas le poisson.",
+   "orden_signos": [
+    "yo",
+    "poisson",
+    "aimer",
+    "non"
+   ],
+   "glosa": "YO POISSON AIMER NON",
+   "gramatica": "Négation (NON) à la fin de la phrase.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "poisson",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aimer",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "non",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maman-poisson-acheter",
+   "frase": "Maman achète du poisson.",
+   "orden_signos": [
+    "maman",
+    "poisson",
+    "acheter"
+   ],
+   "glosa": "MAMAN POISSON ACHETER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "poisson",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "acheter",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-viande-manger",
+   "frase": "Je mange de la viande.",
+   "orden_signos": [
+    "yo",
+    "viande",
+    "manger"
+   ],
+   "glosa": "YO VIANDE MANGER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "viande",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "manger",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-viande-vouloir",
+   "frase": "Je veux de la viande.",
+   "orden_signos": [
+    "yo",
+    "viande",
+    "vouloir"
+   ],
+   "glosa": "YO VIANDE VOULOIR",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "viande",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "viande-vouloir-s-il-vous-plait",
+   "frase": "Je veux de la viande, s'il vous plaît.",
+   "orden_signos": [
+    "viande",
+    "vouloir",
+    "s-il-vous-plait"
+   ],
+   "glosa": "VIANDE VOULOIR S-IL-VOUS-PLAIT",
+   "gramatica": "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "viande",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "s-il-vous-plait",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-viande-aimer-non",
+   "frase": "Je n'aime pas la viande.",
+   "orden_signos": [
+    "yo",
+    "viande",
+    "aimer",
+    "non"
+   ],
+   "glosa": "YO VIANDE AIMER NON",
+   "gramatica": "Négation (NON) à la fin de la phrase.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "viande",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aimer",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "non",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maman-viande-acheter",
+   "frase": "Maman achète de la viande.",
+   "orden_signos": [
+    "maman",
+    "viande",
+    "acheter"
+   ],
+   "glosa": "MAMAN VIANDE ACHETER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "viande",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "acheter",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-fruit-manger",
+   "frase": "Je mange un fruit.",
+   "orden_signos": [
+    "yo",
+    "fruit",
+    "manger"
+   ],
+   "glosa": "YO FRUIT MANGER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fruit",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "manger",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-fruit-vouloir",
+   "frase": "Je veux un fruit.",
+   "orden_signos": [
+    "yo",
+    "fruit",
+    "vouloir"
+   ],
+   "glosa": "YO FRUIT VOULOIR",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fruit",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "fruit-vouloir-s-il-vous-plait",
+   "frase": "Je veux un fruit, s'il vous plaît.",
+   "orden_signos": [
+    "fruit",
+    "vouloir",
+    "s-il-vous-plait"
+   ],
+   "glosa": "FRUIT VOULOIR S-IL-VOUS-PLAIT",
+   "gramatica": "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "fruit",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "s-il-vous-plait",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-fruit-aimer-non",
+   "frase": "Je n'aime pas les fruits.",
+   "orden_signos": [
+    "yo",
+    "fruit",
+    "aimer",
+    "non"
+   ],
+   "glosa": "YO FRUIT AIMER NON",
+   "gramatica": "Négation (NON) à la fin de la phrase.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fruit",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aimer",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "non",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maman-fruit-acheter",
+   "frase": "Maman achète un fruit.",
+   "orden_signos": [
+    "maman",
+    "fruit",
+    "acheter"
+   ],
+   "glosa": "MAMAN FRUIT ACHETER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fruit",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "acheter",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-lait-boire",
+   "frase": "Je bois du lait.",
+   "orden_signos": [
+    "yo",
+    "lait",
+    "boire"
+   ],
+   "glosa": "YO LAIT BOIRE",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "lait",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "boire",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "lait-vouloir-s-il-vous-plait",
+   "frase": "Je veux du lait, s'il vous plaît.",
+   "orden_signos": [
+    "lait",
+    "vouloir",
+    "s-il-vous-plait"
+   ],
+   "glosa": "LAIT VOULOIR S-IL-VOUS-PLAIT",
+   "gramatica": "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "lait",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "s-il-vous-plait",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-lait-vouloir",
+   "frase": "Tu veux du lait ?",
+   "orden_signos": [
+    "tu",
+    "lait",
+    "vouloir"
+   ],
+   "glosa": "TU LAIT VOULOIR",
+   "gramatica": "Question : mot interrogatif ou marque de question à la fin, avec expression du visage.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "lait",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-cafe-boire",
+   "frase": "Je bois du café.",
+   "orden_signos": [
+    "yo",
+    "cafe",
+    "boire"
+   ],
+   "glosa": "YO CAFE BOIRE",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "boire",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cafe-vouloir-s-il-vous-plait",
+   "frase": "Je veux du café, s'il vous plaît.",
+   "orden_signos": [
+    "cafe",
+    "vouloir",
+    "s-il-vous-plait"
+   ],
+   "glosa": "CAFE VOULOIR S-IL-VOUS-PLAIT",
+   "gramatica": "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "s-il-vous-plait",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-cafe-vouloir",
+   "frase": "Tu veux du café ?",
+   "orden_signos": [
+    "tu",
+    "cafe",
+    "vouloir"
+   ],
+   "glosa": "TU CAFE VOULOIR",
+   "gramatica": "Question : mot interrogatif ou marque de question à la fin, avec expression du visage.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-sed-lait-boire-vouloir",
+   "frase": "J'ai soif, je veux du lait.",
+   "orden_signos": [
+    "yo",
+    "sed",
+    "lait",
+    "boire",
+    "vouloir"
+   ],
+   "glosa": "YO SED LAIT BOIRE VOULOIR",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sed",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "lait",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "boire",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cafe-chaud",
+   "frase": "Le café est chaud.",
+   "orden_signos": [
+    "cafe",
+    "chaud"
+   ],
+   "glosa": "CAFE CHAUD",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "chaud",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "lait-froid",
+   "frase": "Le lait est froid.",
+   "orden_signos": [
+    "lait",
+    "froid"
+   ],
+   "glosa": "LAIT FROID",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "lait",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "froid",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pomme-rouge",
+   "frase": "La pomme est rouge.",
+   "orden_signos": [
+    "pomme",
+    "rouge"
+   ],
+   "glosa": "POMME ROUGE",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "pomme",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "rouge",
+     "archivo": "r.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "pomme-vert",
+   "frase": "La pomme est verte.",
+   "orden_signos": [
+    "pomme",
+    "vert"
+   ],
+   "glosa": "POMME VERT",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "pomme",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vert",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "matin-yo-fruit-manger",
+   "frase": "Le matin, je mange un fruit.",
+   "orden_signos": [
+    "matin",
+    "yo",
+    "fruit",
+    "manger"
+   ],
+   "glosa": "MATIN YO FRUIT MANGER",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "matin",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fruit",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "manger",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "famille-poisson-manger",
+   "frase": "À midi, la famille mange du poisson.",
+   "orden_signos": [
+    "famille",
+    "poisson",
+    "manger"
+   ],
+   "glosa": "FAMILLE POISSON MANGER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "famille",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "poisson",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "manger",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maison-maman",
+   "frase": "Ma mère est à la maison.",
+   "orden_signos": [
+    "maison",
+    "maman"
+   ],
+   "glosa": "MAISON MAMAN",
+   "gramatica": "Lieu (fond) avant la personne ou l'objet (figure) ; pas de verbe « être ».",
+   "tema": "familia",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "maison",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-maman-aimer",
+   "frase": "J'aime ma mère.",
+   "orden_signos": [
+    "yo",
+    "maman",
+    "aimer"
+   ],
+   "glosa": "YO MAMAN AIMER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "familia",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aimer",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maison-papa",
+   "frase": "Mon père est à la maison.",
+   "orden_signos": [
+    "maison",
+    "papa"
+   ],
+   "glosa": "MAISON PAPA",
+   "gramatica": "Lieu (fond) avant la personne ou l'objet (figure) ; pas de verbe « être ».",
+   "tema": "familia",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "maison",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "papa",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-papa-aimer",
+   "frase": "J'aime mon père.",
+   "orden_signos": [
+    "yo",
+    "papa",
+    "aimer"
+   ],
+   "glosa": "YO PAPA AIMER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "familia",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "papa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aimer",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maison-frere",
+   "frase": "Mon frère est à la maison.",
+   "orden_signos": [
+    "maison",
+    "frere"
+   ],
+   "glosa": "MAISON FRERE",
+   "gramatica": "Lieu (fond) avant la personne ou l'objet (figure) ; pas de verbe « être ».",
+   "tema": "familia",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "maison",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "frere",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-frere-aimer",
+   "frase": "J'aime mon frère.",
+   "orden_signos": [
+    "yo",
+    "frere",
+    "aimer"
+   ],
+   "glosa": "YO FRERE AIMER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "familia",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "frere",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aimer",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maison-soeur",
+   "frase": "Ma sœur est à la maison.",
+   "orden_signos": [
+    "maison",
+    "soeur"
+   ],
+   "glosa": "MAISON SOEUR",
+   "gramatica": "Lieu (fond) avant la personne ou l'objet (figure) ; pas de verbe « être ».",
+   "tema": "familia",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "maison",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "soeur",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-soeur-aimer",
+   "frase": "J'aime ma sœur.",
+   "orden_signos": [
+    "yo",
+    "soeur",
+    "aimer"
+   ],
+   "glosa": "YO SOEUR AIMER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "familia",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "soeur",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aimer",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "famille-grand",
+   "frase": "Ma famille est grande.",
+   "orden_signos": [
+    "famille",
+    "grand"
+   ],
+   "glosa": "FAMILLE GRAND",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "familia",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "famille",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "grand",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "enfant-petit",
+   "frase": "L'enfant est petit.",
+   "orden_signos": [
+    "enfant",
+    "petit"
+   ],
+   "glosa": "ENFANT PETIT",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "familia",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "enfant",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "petit",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "enfant-dormir",
+   "frase": "L'enfant dort.",
+   "orden_signos": [
+    "enfant",
+    "dormir"
+   ],
+   "glosa": "ENFANT DORMIR",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "familia",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "enfant",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ami-content",
+   "frase": "Mon ami est content.",
+   "orden_signos": [
+    "ami",
+    "content"
+   ],
+   "glosa": "AMI CONTENT",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "familia",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "ami",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "content",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ami-triste",
+   "frase": "Mon ami est triste.",
+   "orden_signos": [
+    "ami",
+    "triste"
+   ],
+   "glosa": "AMI TRISTE",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "familia",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "ami",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "triste",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "femme-travail",
+   "frase": "La femme travaille.",
+   "orden_signos": [
+    "femme",
+    "travail"
+   ],
+   "glosa": "FEMME TRAVAIL",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "femme",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "travail",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "homme-coche-chercher",
+   "frase": "L'homme cherche la voiture.",
+   "orden_signos": [
+    "homme",
+    "coche",
+    "chercher"
+   ],
+   "glosa": "HOMME COCHE CHERCHER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "personas",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "homme",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "coche",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "chercher",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "chien-petit",
+   "frase": "Le chien est petit.",
+   "orden_signos": [
+    "chien",
+    "petit"
+   ],
+   "glosa": "CHIEN PETIT",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "chien",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "petit",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-chien-aimer",
+   "frase": "J'aime le chien.",
+   "orden_signos": [
+    "yo",
+    "chien",
+    "aimer"
+   ],
+   "glosa": "YO CHIEN AIMER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "chien",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aimer",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "demain-maison-frere-venir",
+   "frase": "Demain, mon frère vient à la maison.",
+   "orden_signos": [
+    "demain",
+    "maison",
+    "frere",
+    "venir"
+   ],
+   "glosa": "DEMAIN MAISON FRERE VENIR",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "familia",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "demain",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "maison",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "frere",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "venir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-francais-apprendre",
+   "frase": "J'apprends le français.",
+   "orden_signos": [
+    "yo",
+    "francais",
+    "apprendre"
+   ],
+   "glosa": "YO FRANCAIS APPRENDRE",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "francais",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "apprendre",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-comprendre",
+   "frase": "Je comprends.",
+   "orden_signos": [
+    "yo",
+    "comprendre"
+   ],
+   "glosa": "YO COMPRENDRE",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprendre",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-comprendre-non",
+   "frase": "Je ne comprends pas.",
+   "orden_signos": [
+    "yo",
+    "comprendre",
+    "non"
+   ],
+   "glosa": "YO COMPRENDRE NON",
+   "gramatica": "Négation (NON) à la fin de la phrase.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprendre",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "non",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "professeur-parler",
+   "frase": "Le professeur parle.",
+   "orden_signos": [
+    "professeur",
+    "parler"
+   ],
+   "glosa": "PROFESSEUR PARLER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "professeur",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "parler",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "professeur-livre-donner",
+   "frase": "Le professeur donne un livre.",
+   "orden_signos": [
+    "professeur",
+    "livre",
+    "donner"
+   ],
+   "glosa": "PROFESSEUR LIVRE DONNER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "professeur",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "livre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "donner",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-livre-voir",
+   "frase": "Je regarde un livre.",
+   "orden_signos": [
+    "yo",
+    "livre",
+    "voir"
+   ],
+   "glosa": "YO LIVRE VOIR",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "livre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-comprendre",
+   "frase": "Tu comprends ?",
+   "orden_signos": [
+    "tu",
+    "comprendre"
+   ],
+   "glosa": "TU COMPRENDRE",
+   "gramatica": "Question : mot interrogatif ou marque de question à la fin, avec expression du visage.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprendre",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-apprendre-vouloir-s-il-vous-plait",
+   "frase": "Je veux apprendre, s'il vous plaît.",
+   "orden_signos": [
+    "yo",
+    "apprendre",
+    "vouloir",
+    "s-il-vous-plait"
+   ],
+   "glosa": "YO APPRENDRE VOULOIR S-IL-VOUS-PLAIT",
+   "gramatica": "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "apprendre",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "s-il-vous-plait",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ecole-grand",
+   "frase": "L'école est grande.",
+   "orden_signos": [
+    "ecole",
+    "grand"
+   ],
+   "glosa": "ECOLE GRAND",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "ecole",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "grand",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "enfant-ecole-aller",
+   "frase": "L'enfant va à l'école.",
+   "orden_signos": [
+    "enfant",
+    "ecole",
+    "aller"
+   ],
+   "glosa": "ENFANT ECOLE ALLER",
+   "gramatica": "Lieu (fond) avant la personne ou l'objet (figure) ; pas de verbe « être ».",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "enfant",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ecole",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-savoir",
+   "frase": "Je sais.",
+   "orden_signos": [
+    "yo",
+    "savoir"
+   ],
+   "glosa": "YO SAVOIR",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "savoir",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-savoir-non",
+   "frase": "Je ne sais pas.",
+   "orden_signos": [
+    "yo",
+    "savoir",
+    "non"
+   ],
+   "glosa": "YO SAVOIR NON",
+   "gramatica": "Négation (NON) à la fin de la phrase.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "savoir",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "non",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-parler-pouvoir",
+   "frase": "Je peux parler.",
+   "orden_signos": [
+    "yo",
+    "parler",
+    "pouvoir"
+   ],
+   "glosa": "YO PARLER POUVOIR",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "parler",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pouvoir",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "aide-s-il-vous-plait",
+   "frase": "Tu peux m'aider, s'il vous plaît ?",
+   "orden_signos": [
+    "aide",
+    "s-il-vous-plait"
+   ],
+   "glosa": "AIDE S-IL-VOUS-PLAIT",
+   "gramatica": "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+   "tema": "escuela",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "aide",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "s-il-vous-plait",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-malade",
+   "frase": "Je suis malade.",
+   "orden_signos": [
+    "yo",
+    "malade"
+   ],
+   "glosa": "YO MALADE",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "salud",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "malade",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-malade-non",
+   "frase": "Je ne suis pas malade.",
+   "orden_signos": [
+    "yo",
+    "malade",
+    "non"
+   ],
+   "glosa": "YO MALADE NON",
+   "gramatica": "Négation (NON) à la fin de la phrase.",
+   "tema": "salud",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "malade",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "non",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-fatigue",
+   "frase": "Je suis fatigué.",
+   "orden_signos": [
+    "yo",
+    "fatigue"
+   ],
+   "glosa": "YO FATIGUE",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "salud",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fatigue",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-mal",
+   "frase": "J'ai mal.",
+   "orden_signos": [
+    "yo",
+    "mal"
+   ],
+   "glosa": "YO MAL",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "salud",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mal",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maman-malade-hopital-aller",
+   "frase": "Maman est malade, elle va à l'hôpital.",
+   "orden_signos": [
+    "maman",
+    "malade",
+    "hopital",
+    "aller"
+   ],
+   "glosa": "MAMAN MALADE HOPITAL ALLER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "salud",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "malade",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "hopital",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aller",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "medecin-venir",
+   "frase": "Le médecin vient.",
+   "orden_signos": [
+    "medecin",
+    "venir"
+   ],
+   "glosa": "MEDECIN VENIR",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "salud",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "medecin",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "venir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-malade",
+   "frase": "Tu es malade ?",
+   "orden_signos": [
+    "tu",
+    "malade"
+   ],
+   "glosa": "TU MALADE",
+   "gramatica": "Question : mot interrogatif ou marque de question à la fin, avec expression du visage.",
+   "tema": "salud",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "malade",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "papa-fatigue-dormir",
+   "frase": "Papa est fatigué, il dort.",
+   "orden_signos": [
+    "papa",
+    "fatigue",
+    "dormir"
+   ],
+   "glosa": "PAPA FATIGUE DORMIR",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "salud",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "papa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fatigue",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ouvrir-s-il-vous-plait",
+   "frase": "Ouvre, s'il vous plaît.",
+   "orden_signos": [
+    "ouvrir",
+    "s-il-vous-plait"
+   ],
+   "glosa": "OUVRIR S-IL-VOUS-PLAIT",
+   "gramatica": "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "ouvrir",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "s-il-vous-plait",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "fermer-s-il-vous-plait",
+   "frase": "Ferme, s'il vous plaît.",
+   "orden_signos": [
+    "fermer",
+    "s-il-vous-plait"
+   ],
+   "glosa": "FERMER S-IL-VOUS-PLAIT",
+   "gramatica": "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "fermer",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "s-il-vous-plait",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "attendre-s-il-vous-plait",
+   "frase": "Attends, s'il vous plaît.",
+   "orden_signos": [
+    "attendre",
+    "s-il-vous-plait"
+   ],
+   "glosa": "ATTENDRE S-IL-VOUS-PLAIT",
+   "gramatica": "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "attendre",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "s-il-vous-plait",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-telephone-chercher",
+   "frase": "Je cherche mon téléphone.",
+   "orden_signos": [
+    "yo",
+    "telephone",
+    "chercher"
+   ],
+   "glosa": "YO TELEPHONE CHERCHER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "telephone",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "chercher",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-telephone-trouver",
+   "frase": "J'ai trouvé le téléphone.",
+   "orden_signos": [
+    "yo",
+    "telephone",
+    "trouver"
+   ],
+   "glosa": "YO TELEPHONE TROUVER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "telephone",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "trouver",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-livre-trouver-non",
+   "frase": "Je ne trouve pas le livre.",
+   "orden_signos": [
+    "yo",
+    "livre",
+    "trouver",
+    "non"
+   ],
+   "glosa": "YO LIVRE TROUVER NON",
+   "gramatica": "Négation (NON) à la fin de la phrase.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "livre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "trouver",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "non",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "livre-donner-s-il-vous-plait",
+   "frase": "Donne-moi le livre, s'il te plaît.",
+   "orden_signos": [
+    "livre",
+    "donner",
+    "s-il-vous-plait"
+   ],
+   "glosa": "LIVRE DONNER S-IL-VOUS-PLAIT",
+   "gramatica": "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "livre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "donner",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "s-il-vous-plait",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-dormir-vouloir",
+   "frase": "Je veux dormir.",
+   "orden_signos": [
+    "yo",
+    "dormir",
+    "vouloir"
+   ],
+   "glosa": "YO DORMIR VOULOIR",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maison-grand",
+   "frase": "La maison est grande.",
+   "orden_signos": [
+    "maison",
+    "grand"
+   ],
+   "glosa": "MAISON GRAND",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "maison",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "grand",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maison-petit",
+   "frase": "La maison est petite.",
+   "orden_signos": [
+    "maison",
+    "petit"
+   ],
+   "glosa": "MAISON PETIT",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "maison",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "petit",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-voir",
+   "frase": "Je vois.",
+   "orden_signos": [
+    "yo",
+    "voir"
+   ],
+   "glosa": "YO VOIR",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-voir",
+   "frase": "Tu vois ?",
+   "orden_signos": [
+    "tu",
+    "voir"
+   ],
+   "glosa": "TU VOIR",
+   "gramatica": "Question : mot interrogatif ou marque de question à la fin, avec expression du visage.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "escuchar-s-il-vous-plait",
+   "frase": "Écoute, s'il te plaît.",
+   "orden_signos": [
+    "escuchar",
+    "s-il-vous-plait"
+   ],
+   "glosa": "ESCUCHAR S-IL-VOUS-PLAIT",
+   "gramatica": "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+   "tema": "casa",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "escuchar",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "s-il-vous-plait",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-argent-non",
+   "frase": "Je n'ai pas d'argent.",
+   "orden_signos": [
+    "yo",
+    "argent",
+    "non"
+   ],
+   "glosa": "YO ARGENT NON",
+   "gramatica": "Négation (NON) à la fin de la phrase.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "argent",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "non",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-payer",
+   "frase": "Je paie.",
+   "orden_signos": [
+    "yo",
+    "payer"
+   ],
+   "glosa": "YO PAYER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "payer",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-payer-vouloir-s-il-vous-plait",
+   "frase": "Je veux payer, s'il vous plaît.",
+   "orden_signos": [
+    "yo",
+    "payer",
+    "vouloir",
+    "s-il-vous-plait"
+   ],
+   "glosa": "YO PAYER VOULOIR S-IL-VOUS-PLAIT",
+   "gramatica": "Demande : objet + VOULOIR, « s'il vous plaît » à la fin.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "payer",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vouloir",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "s-il-vous-plait",
+     "archivo": "s.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "maman-lait-acheter",
+   "frase": "Maman achète du lait.",
+   "orden_signos": [
+    "maman",
+    "lait",
+    "acheter"
+   ],
+   "glosa": "MAMAN LAIT ACHETER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "comida",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "maman",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "lait",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "acheter",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-livre-acheter",
+   "frase": "Je vais acheter un livre.",
+   "orden_signos": [
+    "yo",
+    "livre",
+    "acheter"
+   ],
+   "glosa": "YO LIVRE ACHETER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "livre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "acheter",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "coche-blanc",
+   "frase": "La voiture est blanche.",
+   "orden_signos": [
+    "coche",
+    "blanc"
+   ],
+   "glosa": "COCHE BLANC",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "coche",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "blanc",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "coche-bleu",
+   "frase": "La voiture est bleue.",
+   "orden_signos": [
+    "coche",
+    "bleu"
+   ],
+   "glosa": "COCHE BLEU",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "coche",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bleu",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "coche-jaune",
+   "frase": "La voiture est jaune.",
+   "orden_signos": [
+    "coche",
+    "jaune"
+   ],
+   "glosa": "COCHE JAUNE",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "coche",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jaune",
+     "archivo": "j.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "coche-noir",
+   "frase": "La voiture est noire.",
+   "orden_signos": [
+    "coche",
+    "noir"
+   ],
+   "glosa": "COCHE NOIR",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "coche",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "noir",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "coche-rouge",
+   "frase": "La voiture est rouge.",
+   "orden_signos": [
+    "coche",
+    "rouge"
+   ],
+   "glosa": "COCHE ROUGE",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "coche",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "rouge",
+     "archivo": "r.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "coche-vert",
+   "frase": "La voiture est verte.",
+   "orden_signos": [
+    "coche",
+    "vert"
+   ],
+   "glosa": "COCHE VERT",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "coche",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vert",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "coche-petit",
+   "frase": "La voiture est petite.",
+   "orden_signos": [
+    "coche",
+    "petit"
+   ],
+   "glosa": "COCHE PETIT",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "coche",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "petit",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "coche-grand",
+   "frase": "La voiture est grande.",
+   "orden_signos": [
+    "coche",
+    "grand"
+   ],
+   "glosa": "COCHE GRAND",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "coche",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "grand",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "rue-grand",
+   "frase": "La rue est grande.",
+   "orden_signos": [
+    "rue",
+    "grand"
+   ],
+   "glosa": "RUE GRAND",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "rue",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "grand",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ville-grand",
+   "frase": "La ville est grande.",
+   "orden_signos": [
+    "ville",
+    "grand"
+   ],
+   "glosa": "VILLE GRAND",
+   "gramatica": "Adjectif (couleur, état) après le nom.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "ville",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "grand",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-rue-chercher",
+   "frase": "Je cherche la rue.",
+   "orden_signos": [
+    "yo",
+    "rue",
+    "chercher"
+   ],
+   "glosa": "YO RUE CHERCHER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "rue",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "chercher",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bus-venir",
+   "frase": "Le bus arrive.",
+   "orden_signos": [
+    "bus",
+    "venir"
+   ],
+   "glosa": "BUS VENIR",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bus",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "venir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "demain-train",
+   "frase": "Demain, le train.",
+   "orden_signos": [
+    "demain",
+    "train"
+   ],
+   "glosa": "DEMAIN TRAIN",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "calle",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "demain",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "train",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-correr",
+   "frase": "Je cours.",
+   "orden_signos": [
+    "yo",
+    "correr"
+   ],
+   "glosa": "YO CORRER",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "ocio",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "correr",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "aujourd-hui-froid",
+   "frase": "Il fait froid aujourd'hui.",
+   "orden_signos": [
+    "aujourd-hui",
+    "froid"
+   ],
+   "glosa": "AUJOURD-HUI FROID",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "tiempo",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "aujourd-hui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "froid",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "aujourd-hui-chaud",
+   "frase": "Il fait chaud aujourd'hui.",
+   "orden_signos": [
+    "aujourd-hui",
+    "chaud"
+   ],
+   "glosa": "AUJOURD-HUI CHAUD",
+   "gramatica": "Temps d'abord (quand), puis le lieu, puis le reste.",
+   "tema": "tiempo",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "aujourd-hui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "chaud",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-temps-non",
+   "frase": "Je n'ai pas le temps.",
+   "orden_signos": [
+    "yo",
+    "temps",
+    "non"
+   ],
+   "glosa": "YO TEMPS NON",
+   "gramatica": "Négation (NON) à la fin de la phrase.",
+   "tema": "tiempo",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "temps",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "non",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-travail-bien",
+   "frase": "Je travaille bien.",
+   "orden_signos": [
+    "yo",
+    "travail",
+    "bien"
+   ],
+   "glosa": "YO TRAVAIL BIEN",
+   "gramatica": "Ordre : temps → lieu → thème/sujet → objet → verbe/action ; le verbe à la fin.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "travail",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bien",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "demain-yo-travail-non",
+   "frase": "Je ne travaille pas demain.",
+   "orden_signos": [
+    "demain",
+    "yo",
+    "travail",
+    "non"
+   ],
+   "glosa": "DEMAIN YO TRAVAIL NON",
+   "gramatica": "Négation (NON) à la fin de la phrase.",
+   "tema": "trabajo",
+   "origen": "plantilla",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "demain",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "travail",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "non",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonjour-yo-content",
+   "frase": "Bonjour, je suis content de te voir.",
+   "orden_signos": [
+    "bonjour",
+    "yo",
+    "content"
+   ],
+   "glosa": "BONJOUR YO CONTENT",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "bonjour",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "content",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "au-revoir-demain",
+   "frase": "Au revoir, à demain !",
+   "orden_signos": [
+    "au-revoir",
+    "demain"
+   ],
+   "glosa": "AU-REVOIR DEMAIN",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "au-revoir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "demain",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bonsoir-nuit",
+   "frase": "Bonsoir, bonne nuit !",
+   "orden_signos": [
+    "bonsoir",
+    "nuit"
+   ],
+   "glosa": "BONSOIR NUIT",
+   "gramatica": "Salutation puis la personne à qui l'on parle.",
+   "tema": "saludos",
+   "origen": "plantilla",
+   "n_signos": 2,
+   "palabras": [
+    {
+     "palabra": "bonsoir",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nuit",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 48,
+   "video": null,
+   "puntos": null
+  }
+ ]
+}
