@@ -12,8 +12,9 @@
   "Petición: objeto + verbo, «por favor» al final.",
   "Saludo y después la persona o la pregunta."
  ],
- "n_frases": 250,
+ "n_frases": 270,
  "vocabulario": [
+  "abrazar",
   "abrazo",
   "abrigo",
   "abrir",
@@ -26,10 +27,13 @@
   "ahorrar",
   "alegre",
   "amigo",
+  "antes",
   "antibiotico",
+  "aprender",
   "autobus",
   "avion",
   "ayuda",
+  "ayudar",
   "año",
   "baloncesto",
   "beber",
@@ -48,6 +52,7 @@
   "cansado",
   "caro",
   "casa",
+  "celebrar",
   "cita",
   "clase",
   "coca-cola",
@@ -65,7 +70,9 @@
   "deber",
   "decir",
   "dentista",
+  "descansar",
   "despacio",
+  "despertar",
   "dia",
   "diarrea",
   "dibujar",
@@ -91,6 +98,7 @@
   "feliz",
   "feliz-navidad",
   "fiebre",
+  "foto",
   "frio",
   "fruta",
   "futbol",
@@ -110,12 +118,15 @@
   "hotel",
   "hoy",
   "invierno",
+  "invitar",
   "inyeccion",
   "ir",
+  "jardin",
   "jarra-de-agua",
   "jersey",
   "jueves",
   "jugar",
+  "lavar",
   "leche",
   "leer",
   "libro",
@@ -133,11 +144,13 @@
   "medicina",
   "medico",
   "mensajes",
+  "mercado",
   "mesa",
   "metro",
   "mi-mio",
   "minuto",
   "mucho",
+  "nadar",
   "naranja",
   "natacion",
   "navidad",
@@ -146,6 +159,7 @@
   "necesitas-algo",
   "nieta",
   "nieve",
+  "niño",
   "no",
   "noche",
   "nombre",
@@ -159,6 +173,8 @@
   "pan",
   "pantalon",
   "pareja",
+  "parque",
+  "pasear",
   "pasta",
   "pastillas",
   "pedir",
@@ -174,10 +190,12 @@
   "poder",
   "por-favor",
   "por-que",
+  "practicar",
   "precio",
   "pregunta",
   "primo",
   "profesor",
+  "pueblo",
   "que",
   "que-aproveche",
   "que-tal",
@@ -206,6 +224,7 @@
   "tenedor",
   "tener",
   "tenis",
+  "terminar",
   "tienda",
   "todos-los-dias",
   "tomar",
@@ -221,10 +240,12 @@
   "verano",
   "verdura",
   "vestido",
+  "viajar",
   "viernes",
   "vino",
   "visitar",
   "vivir",
+  "volver",
   "whatsapp",
   "yo",
   "yogur",
@@ -305,6 +326,7 @@
   "necesitas",
   "necesitas-algo",
   "nieta",
+  "noche",
   "oscuro",
   "padre",
   "pagar",
@@ -405,7 +427,8 @@
   ],
   "beber": [
    "agua",
-   "querer"
+   "querer",
+   "trabajar"
   ],
   "beso": [
    "familia"
@@ -438,11 +461,15 @@
    "que-tal"
   ],
   "casa": [
+   "comer",
+   "descansar",
    "ir",
    "limpiar",
+   "llegar",
    "mi-mio",
    "pequeño",
-   "quedar"
+   "quedar",
+   "volver"
   ],
   "cita": [
    "ahora",
@@ -455,16 +482,22 @@
    "caro",
    "comprar",
    "conducir",
-   "ir"
+   "ir",
+   "nuevo"
   ],
   "comer": [
+   "celebrar",
+   "niño",
    "querer"
   ],
   "comida": [
+   "cocinar",
    "por-favor",
    "querer"
   ],
   "comprar": [
+   "casa",
+   "dinero",
    "querer"
   ],
   "conocer": [
@@ -499,6 +532,8 @@
   ],
   "dormir": [
    "ahora",
+   "antes",
+   "bien",
    "querer"
   ],
   "ensalada": [
@@ -523,13 +558,16 @@
    "pantalon"
   ],
   "familia": [
+   "abrazar",
    "bien",
    "comer",
    "donde",
    "encantar",
+   "jardin",
    "mi-mio",
    "que-tal",
    "querer",
+   "visitar",
    "vivir"
   ],
   "feliz": [
@@ -593,7 +631,10 @@
    "ahora",
    "cuando-futuro",
    "donde",
+   "medicina",
+   "nadar",
    "necesitar",
+   "pan",
    "por-favor",
    "querer"
   ],
@@ -611,6 +652,7 @@
   ],
   "leer": [
    "ahora",
+   "aprender",
    "gustar"
   ],
   "limonada": [
@@ -618,7 +660,8 @@
   ],
   "llegar": [
    "cuando-futuro",
-   "hora"
+   "hora",
+   "yo"
   ],
   "lunes": [
    "yo"
@@ -716,6 +759,7 @@
    "bien"
   ],
   "pagar": [
+   "casa",
    "cuanto"
   ],
   "pan": [
@@ -790,6 +834,7 @@
   ],
   "ropa": [
    "comprar",
+   "lavar",
    "nuevo"
   ],
   "sabado": [
@@ -820,6 +865,7 @@
    "dar"
   ],
   "tener": [
+   "profesor",
    "que",
    "sed"
   ],
@@ -832,6 +878,7 @@
   "trabajar": [
    "deber",
    "donde",
+   "ir",
    "mucho"
   ],
   "tren": [
@@ -847,12 +894,15 @@
    "año",
    "beber",
    "bien",
+   "cansado",
+   "casa",
    "comer",
    "entender",
    "escuchar",
    "nombre",
    "oir",
    "perro",
+   "pregunta",
    "que-tal",
    "querer",
    "quien",
@@ -877,6 +927,7 @@
   ],
   "verano": [
    "natacion",
+   "nosotros",
    "yo"
   ],
   "verdura": [
@@ -902,8 +953,10 @@
    "abuela",
    "agua",
    "amigo",
+   "aprender",
    "autobus",
    "ayuda",
+   "ayudar",
    "caer",
    "cafe",
    "cansado",
@@ -912,6 +965,7 @@
    "coche",
    "cocinar",
    "dentista",
+   "despertar",
    "diarrea",
    "dibujar",
    "dinero",
@@ -935,6 +989,7 @@
    "libro",
    "medicina",
    "medico",
+   "mercado",
    "metro",
    "pan",
    "pareja",
@@ -971,10 +1026,12 @@
    "por-favor"
   ],
   "cafe": [
+   "beber",
    "querer"
   ],
   "hoy": [
    "frio",
+   "lluvia",
    "sol",
    "yo"
   ],
@@ -987,12 +1044,14 @@
   ],
   "dinero": [
    "ahorrar",
-   "necesitar"
+   "necesitar",
+   "pagar"
   ],
   "precio": [
    "cuanto"
   ],
   "cansado": [
+   "casa",
    "dormir"
   ],
   "entender": [
@@ -1009,6 +1068,7 @@
    "estudiar"
   ],
   "telefono": [
+   "foto",
    "perder"
   ],
   "cocinar": [
@@ -1017,10 +1077,12 @@
   ],
   "perro": [
    "gustar",
+   "pasear",
    "tener"
   ],
   "nosotros": [
-   "playa"
+   "playa",
+   "viajar"
   ],
   "playa": [
    "gustar",
@@ -1056,6 +1118,7 @@
   ],
   "nuevo": [
    "buscar",
+   "comprar",
    "querer"
   ],
   "caro": [
@@ -1071,13 +1134,107 @@
    "explicar"
   ],
   "explicar": [
-   "bien"
+   "bien",
+   "pedir"
   ],
   "pregunta": [
    "tener"
   ],
   "trabajo": [
-   "nuevo"
+   "nuevo",
+   "terminar"
+  ],
+  "mercado": [
+   "comprar",
+   "ir"
+  ],
+  "limpiar": [
+   "ropa"
+  ],
+  "lavar": [
+   "comida"
+  ],
+  "noche": [
+   "yo"
+  ],
+  "gustar": [
+   "dormir",
+   "mucho"
+  ],
+  "amigo": [
+   "enviar",
+   "invitar"
+  ],
+  "invitar": [
+   "casa"
+  ],
+  "nadar": [
+   "sol"
+  ],
+  "sol": [
+   "gustar"
+  ],
+  "terminar": [
+   "casa"
+  ],
+  "volver": [
+   "familia"
+  ],
+  "ahorrar": [
+   "coche"
+  ],
+  "lluvia": [
+   "yo"
+  ],
+  "quedar": [
+   "libro"
+  ],
+  "tomar": [
+   "descansar"
+  ],
+  "descansar": [
+   "dormir",
+   "necesitar"
+  ],
+  "jardin": [
+   "comer"
+  ],
+  "niño": [
+   "jugar"
+  ],
+  "foto": [
+   "amigo"
+  ],
+  "ayudar": [
+   "comida"
+  ],
+  "estudiar": [
+   "libro"
+  ],
+  "aprender": [
+   "practicar",
+   "querer"
+  ],
+  "despertar": [
+   "cafe"
+  ],
+  "pasear": [
+   "parque"
+  ],
+  "parque": [
+   "jugar"
+  ],
+  "jugar": [
+   "gustar"
+  ],
+  "viajar": [
+   "pueblo"
+  ],
+  "pueblo": [
+   "familia"
+  ],
+  "practicar": [
+   "gustar"
   ]
  },
  "frases": [
@@ -9218,6 +9375,1118 @@
     }
    ],
    "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mañana-yo-mercado-ir-pan-comprar-casa-volver",
+   "frase": "Mañana voy al mercado, compro pan y vuelvo a casa",
+   "orden_signos": [
+    "mañana",
+    "yo",
+    "mercado",
+    "ir",
+    "pan",
+    "comprar",
+    "casa",
+    "volver"
+   ],
+   "glosa": "MAÑANA YO MERCADO IR PAN COMPRAR CASA VOLVER",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 8,
+   "palabras": [
+    {
+     "palabra": "mañana",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mercado",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ir",
+     "archivo": "i.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pan",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "volver",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 192,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hoy-yo-casa-limpiar-ropa-lavar-comida-cocinar",
+   "frase": "Hoy limpio la casa, lavo la ropa y cocino la comida",
+   "orden_signos": [
+    "hoy",
+    "yo",
+    "casa",
+    "limpiar",
+    "ropa",
+    "lavar",
+    "comida",
+    "cocinar"
+   ],
+   "glosa": "HOY YO CASA LIMPIAR ROPA LAVAR COMIDA COCINAR",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 8,
+   "palabras": [
+    {
+     "palabra": "hoy",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "limpiar",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ropa",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "lavar",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comida",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cocinar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 192,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "noche-yo-libro-leer-gustar-dormir-antes",
+   "frase": "Por la noche me gusta leer un libro antes de dormir",
+   "orden_signos": [
+    "noche",
+    "yo",
+    "libro",
+    "leer",
+    "gustar",
+    "dormir",
+    "antes"
+   ],
+   "glosa": "NOCHE YO LIBRO LEER GUSTAR DORMIR ANTES",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "noche",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "libro",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "leer",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gustar",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "antes",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-amigo-invitar-casa-comer-celebrar",
+   "frase": "Invito a mi amigo a casa a comer y celebrar",
+   "orden_signos": [
+    "yo",
+    "amigo",
+    "invitar",
+    "casa",
+    "comer",
+    "celebrar"
+   ],
+   "glosa": "YO AMIGO INVITAR CASA COMER CELEBRAR",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "amigo",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "invitar",
+     "archivo": "i.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comer",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "celebrar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mañana-nosotros-playa-ir-nadar-sol-gustar",
+   "frase": "Mañana vamos a la playa a nadar y tomar el sol",
+   "orden_signos": [
+    "mañana",
+    "nosotros",
+    "playa",
+    "ir",
+    "nadar",
+    "sol",
+    "gustar"
+   ],
+   "glosa": "MAÑANA NOSOTROS PLAYA IR NADAR SOL GUSTAR",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "mañana",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nosotros",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "playa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ir",
+     "archivo": "i.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nadar",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sol",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gustar",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-trabajo-terminar-casa-volver-familia-abrazar",
+   "frase": "Cuando termino el trabajo vuelvo a casa y abrazo a mi familia",
+   "orden_signos": [
+    "yo",
+    "trabajo",
+    "terminar",
+    "casa",
+    "volver",
+    "familia",
+    "abrazar"
+   ],
+   "glosa": "YO TRABAJO TERMINAR CASA VOLVER FAMILIA ABRAZAR",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "trabajo",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "terminar",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "volver",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "abrazar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-pregunta-tener-profesor-explicar-pedir",
+   "frase": "Si tienes una pregunta, pide al profesor que lo explique",
+   "orden_signos": [
+    "tu",
+    "pregunta",
+    "tener",
+    "profesor",
+    "explicar",
+    "pedir"
+   ],
+   "glosa": "TU PREGUNTA TENER PROFESOR EXPLICAR PEDIR",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pregunta",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tener",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "profesor",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "explicar",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pedir",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-dinero-ahorrar-coche-nuevo-comprar-querer",
+   "frase": "Ahorro dinero porque quiero comprar un coche nuevo",
+   "orden_signos": [
+    "yo",
+    "dinero",
+    "ahorrar",
+    "coche",
+    "nuevo",
+    "comprar",
+    "querer"
+   ],
+   "glosa": "YO DINERO AHORRAR COCHE NUEVO COMPRAR QUERER",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dinero",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ahorrar",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "coche",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nuevo",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "querer",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hoy-lluvia-yo-casa-quedar-libro-leer",
+   "frase": "Hoy llueve, me quedo en casa leyendo un libro",
+   "orden_signos": [
+    "hoy",
+    "lluvia",
+    "yo",
+    "casa",
+    "quedar",
+    "libro",
+    "leer"
+   ],
+   "glosa": "HOY LLUVIA YO CASA QUEDAR LIBRO LEER",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "hoy",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "lluvia",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "quedar",
+     "archivo": "q.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "libro",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "leer",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-medico-ir-medicina-tomar-descansar-necesitar",
+   "frase": "Voy al médico, tomo la medicina y necesito descansar",
+   "orden_signos": [
+    "yo",
+    "medico",
+    "ir",
+    "medicina",
+    "tomar",
+    "descansar",
+    "necesitar"
+   ],
+   "glosa": "YO MEDICO IR MEDICINA TOMAR DESCANSAR NECESITAR",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "medico",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ir",
+     "archivo": "i.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "medicina",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tomar",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "descansar",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "necesitar",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "domingo-familia-jardin-comer-niño-jugar",
+   "frase": "El domingo la familia come en el jardín y los niños juegan",
+   "orden_signos": [
+    "domingo",
+    "familia",
+    "jardin",
+    "comer",
+    "niño",
+    "jugar"
+   ],
+   "glosa": "DOMINGO FAMILIA JARDIN COMER NIÑO JUGAR",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "domingo",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jardin",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comer",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "niño",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jugar",
+     "archivo": "j.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-telefono-foto-amigo-enviar",
+   "frase": "Hago una foto con el teléfono y se la envío a mi amigo",
+   "orden_signos": [
+    "yo",
+    "telefono",
+    "foto",
+    "amigo",
+    "enviar"
+   ],
+   "glosa": "YO TELEFONO FOTO AMIGO ENVIAR",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "telefono",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "foto",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "amigo",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "enviar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-casa-llegar-yo-ayudar-comida-cocinar",
+   "frase": "Cuando llegues a casa te ayudo a cocinar",
+   "orden_signos": [
+    "tu",
+    "casa",
+    "llegar",
+    "yo",
+    "ayudar",
+    "comida",
+    "cocinar"
+   ],
+   "glosa": "TU CASA LLEGAR YO AYUDAR COMIDA COCINAR",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llegar",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ayudar",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comida",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cocinar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-escuela-estudiar-libro-leer-aprender-querer",
+   "frase": "Estudio en la escuela, leo libros y quiero aprender",
+   "orden_signos": [
+    "yo",
+    "escuela",
+    "estudiar",
+    "libro",
+    "leer",
+    "aprender",
+    "querer"
+   ],
+   "glosa": "YO ESCUELA ESTUDIAR LIBRO LEER APRENDER QUERER",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escuela",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "estudiar",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "libro",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "leer",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aprender",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "querer",
+     "archivo": "q.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mañana-yo-despertar-cafe-beber-trabajar-ir",
+   "frase": "Mañana me despierto, bebo café y voy a trabajar",
+   "orden_signos": [
+    "mañana",
+    "yo",
+    "despertar",
+    "cafe",
+    "beber",
+    "trabajar",
+    "ir"
+   ],
+   "glosa": "MAÑANA YO DESPERTAR CAFE BEBER TRABAJAR IR",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "mañana",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "despertar",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "beber",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "trabajar",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ir",
+     "archivo": "i.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-perro-pasear-parque-jugar-gustar",
+   "frase": "Me gusta pasear al perro y jugar en el parque",
+   "orden_signos": [
+    "yo",
+    "perro",
+    "pasear",
+    "parque",
+    "jugar",
+    "gustar"
+   ],
+   "glosa": "YO PERRO PASEAR PARQUE JUGAR GUSTAR",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "perro",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pasear",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "parque",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jugar",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gustar",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "tu-cansado-casa-descansar-dormir-bien",
+   "frase": "Si estás cansado, descansa en casa y duerme bien",
+   "orden_signos": [
+    "tu",
+    "cansado",
+    "casa",
+    "descansar",
+    "dormir",
+    "bien"
+   ],
+   "glosa": "TU CANSADO CASA DESCANSAR DORMIR BIEN",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "tu",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cansado",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "descansar",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "bien",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-mercado-comprar-dinero-pagar-casa-volver",
+   "frase": "Compro en el mercado, pago y vuelvo a casa",
+   "orden_signos": [
+    "yo",
+    "mercado",
+    "comprar",
+    "dinero",
+    "pagar",
+    "casa",
+    "volver"
+   ],
+   "glosa": "YO MERCADO COMPRAR DINERO PAGAR CASA VOLVER",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mercado",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dinero",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pagar",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "volver",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "verano-nosotros-viajar-pueblo-familia-visitar",
+   "frase": "En verano viajamos al pueblo a visitar a la familia",
+   "orden_signos": [
+    "verano",
+    "nosotros",
+    "viajar",
+    "pueblo",
+    "familia",
+    "visitar"
+   ],
+   "glosa": "VERANO NOSOTROS VIAJAR PUEBLO FAMILIA VISITAR",
+   "gramatica": "Tiempo primero (cuándo), luego sujeto, objeto y verbo al final.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "verano",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nosotros",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "viajar",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pueblo",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "visitar",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "yo-aprender-practicar-gustar-mucho",
+   "frase": "Me gusta mucho aprender y practicar",
+   "orden_signos": [
+    "yo",
+    "aprender",
+    "practicar",
+    "gustar",
+    "mucho"
+   ],
+   "glosa": "YO APRENDER PRACTICAR GUSTAR MUCHO",
+   "gramatica": "Sujeto + objeto + verbo (SOV), sin artículos.",
+   "tema": "frases-largas",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "yo",
+     "archivo": "y.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aprender",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "practicar",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "gustar",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mucho",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
    "video": null,
    "puntos": null
   }
