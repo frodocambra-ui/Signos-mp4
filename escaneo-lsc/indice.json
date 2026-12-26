@@ -2,73 +2,73 @@
  "version": "2026-12-27",
  "idioma": "lsc",
  "formato": "palabras con puntos (pose, mano_izq, mano_der, cara, blendshapes) por fotograma, centrados entre hombros (igual que escaneo/ de LSE)",
- "n_palabras": 1159,
+ "n_palabras": 1219,
  "partes": [
   {
    "archivo": "a.json",
-   "n": 141,
-   "bytes": 22388345,
-   "sha1": "feb1f761a1d7"
+   "n": 146,
+   "bytes": 23194243,
+   "sha1": "39a36e370541"
   },
   {
    "archivo": "b.json",
-   "n": 63,
-   "bytes": 10156366,
-   "sha1": "14e1ac9fb3dc"
+   "n": 71,
+   "bytes": 11401892,
+   "sha1": "3ec2ac028d76"
   },
   {
    "archivo": "c.json",
-   "n": 161,
-   "bytes": 25578136,
-   "sha1": "ae9cb1751a95"
+   "n": 172,
+   "bytes": 27290029,
+   "sha1": "f13594b3edd5"
   },
   {
    "archivo": "d.json",
-   "n": 57,
-   "bytes": 9102222,
-   "sha1": "98e881f1f887"
+   "n": 58,
+   "bytes": 9257075,
+   "sha1": "5f3eea3af4ae"
   },
   {
    "archivo": "e.json",
-   "n": 65,
-   "bytes": 10416250,
-   "sha1": "aed2f996e685"
+   "n": 75,
+   "bytes": 11971839,
+   "sha1": "67726e67ad88"
   },
   {
    "archivo": "f.json",
-   "n": 51,
-   "bytes": 8563179,
-   "sha1": "a2815953792e"
+   "n": 56,
+   "bytes": 9341039,
+   "sha1": "c461041bc9ea"
   },
   {
    "archivo": "g.json",
-   "n": 41,
-   "bytes": 6561486,
-   "sha1": "72244ea494d7"
+   "n": 44,
+   "bytes": 7026486,
+   "sha1": "a3277e4bab58"
   },
   {
    "archivo": "h.json",
-   "n": 12,
-   "bytes": 1839097,
-   "sha1": "a35bbd1cb9a3"
+   "n": 14,
+   "bytes": 2150881,
+   "sha1": "a806014ff7a7"
   },
   {
    "archivo": "j.json",
-   "n": 8,
-   "bytes": 1299055,
-   "sha1": "8d89dfe51422"
+   "n": 10,
+   "bytes": 1608053,
+   "sha1": "b21a8eb7bcdf"
   },
   {
    "archivo": "l.json",
-   "n": 29,
-   "bytes": 4620533,
-   "sha1": "23662e012ac6"
+   "n": 33,
+   "bytes": 5233316,
+   "sha1": "25cf1498f523"
   },
   {
    "archivo": "m.json",
-   "n": 78,
-   "bytes": 12433792,
-   "sha1": "c9a1a512c15b"
+   "n": 80,
+   "bytes": 12744086,
+   "sha1": "e4d1b078bdf5"
   },
   {
    "archivo": "n.json",
@@ -84,9 +84,9 @@
   },
   {
    "archivo": "p.json",
-   "n": 131,
-   "bytes": 20956373,
-   "sha1": "1bceba56232f"
+   "n": 136,
+   "bytes": 21722923,
+   "sha1": "13b33225af67"
   },
   {
    "archivo": "q.json",
@@ -102,9 +102,9 @@
   },
   {
    "archivo": "s.json",
-   "n": 65,
-   "bytes": 10496686,
-   "sha1": "a49bb9803537"
+   "n": 66,
+   "bytes": 10651954,
+   "sha1": "7013f6e720fb"
   },
   {
    "archivo": "t.json",
@@ -138,9 +138,9 @@
   },
   {
    "archivo": "i.json",
-   "n": 11,
-   "bytes": 1765566,
-   "sha1": "5251df4414ff"
+   "n": 12,
+   "bytes": 1920356,
+   "sha1": "2611af28c5fe"
   },
   {
    "archivo": "w.json",
