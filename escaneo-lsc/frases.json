@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12",
+ "version": "2026-12-26",
  "idioma": "lsc",
  "formato": "frases de uso diario en orden de la lengua de signos (LSC). orden_signos = nombres de palabra que existen en esta carpeta y en videos/lsc/palabras/. Para reconocer rápido: tras reconocer un signo, mirar primero transiciones[signo]; inicios = signos que abren frase. palabras[].archivo = parte de esta carpeta con la plantilla. video/puntos = null (aún sin vídeo de frase escaneado).",
  "gramatica_general": [
@@ -12,7 +12,7 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 756,
+ "n_frases": 776,
  "vocabulario": [
   "a-baix",
   "a-dalt",
@@ -20,8 +20,10 @@
   "a-prop",
   "a-veure",
   "abans-d-ahir",
+  "abracar",
   "abric",
   "abril",
+  "acabar",
   "accident",
   "aconsellar",
   "adeu",
@@ -206,6 +208,7 @@
   "clar-clara",
   "classe",
   "coberts",
+  "cobrar",
   "coca",
   "cogombre",
   "coixi",
@@ -221,6 +224,7 @@
   "congelador",
   "conill",
   "content",
+  "convidar",
   "corbata",
   "correr",
   "correu-electronic",
@@ -249,9 +253,11 @@
   "dents",
   "deprimit-deprimida",
   "desar",
+  "descansar",
   "desembre",
   "despatx",
   "despertador-vibrador",
+  "despertar-se",
   "despres",
   "detergent",
   "diari",
@@ -474,6 +480,7 @@
   "mil",
   "millor",
   "minut",
+  "mirar",
   "missatge",
   "mitges",
   "mitjons",
@@ -813,6 +820,7 @@
   "anec",
   "aniversari-festa",
   "anxova",
+  "aprendre",
   "arbre",
   "ase",
   "assignatura",
@@ -911,6 +919,7 @@
   "familia",
   "farmacia",
   "febrer",
+  "feina",
   "fer-falta",
   "festa-major",
   "fins",
@@ -1231,6 +1240,7 @@
    "festa",
    "gracies",
    "malalt",
+   "mirar",
    "simpatic",
    "sord",
    "telefon-mobil",
@@ -1240,6 +1250,10 @@
    "beure"
   ],
   "anar": [
+   "desar",
+   "descansar",
+   "nedar",
+   "pa",
    "voler"
   ],
   "anec": [
@@ -1258,6 +1272,7 @@
    "dormir"
   ],
   "aprendre": [
+   "signar",
    "voler"
   ],
   "arbre": [
@@ -1321,9 +1336,11 @@
    "jugar"
   ],
   "avui": [
+   "casa",
    "millor",
    "pitjor",
    "pluja",
+   "roba",
    "tarda",
    "tren",
    "vent",
@@ -1338,6 +1355,7 @@
    "flor"
   ],
   "banc-edifici": [
+   "anar",
    "diners"
   ],
   "banyador": [
@@ -1373,6 +1391,7 @@
    "jove"
   ],
   "beure": [
+   "treballar",
    "voler"
   ],
   "biblioteca": [
@@ -1484,6 +1503,7 @@
   ],
   "cafe": [
    "amarg-amarga",
+   "beure",
    "calent-calenta",
    "cullereta",
    "fer",
@@ -1536,7 +1556,8 @@
    "bosc"
   ],
   "caminar": [
-   "agradar"
+   "agradar",
+   "jugar"
   ],
   "camio": [
    "vermell"
@@ -1598,6 +1619,7 @@
   ],
   "casa": [
    "a-prop",
+   "convidar",
    "darrere",
    "davant",
    "dins-dintre",
@@ -1762,6 +1784,7 @@
    "garatge",
    "haver-hi",
    "mil",
+   "nou",
    "nou-nova",
    "parquing",
    "vendre"
@@ -1779,6 +1802,7 @@
    "comprar"
   ],
   "cuina": [
+   "menjar",
    "microones",
    "nevera"
   ],
@@ -1803,8 +1827,12 @@
   ],
   "dema": [
    "calor",
+   "despertar-se",
    "familia",
    "mati",
+   "mercat",
+   "neu",
+   "platja",
    "tranquil",
    "yo"
   ],
@@ -1863,6 +1891,8 @@
   ],
   "diners": [
    "caixa",
+   "cobrar",
+   "desar",
    "pagar",
    "treure"
   ],
@@ -2044,6 +2074,7 @@
   "estiu": [
    "calor",
    "mar",
+   "poble",
    "vacances",
    "yo"
   ],
@@ -2055,6 +2086,7 @@
   ],
   "estudiar": [
    "institut",
+   "llibre",
    "voler"
   ],
   "euro": [
@@ -2072,6 +2104,7 @@
    "vermell"
   ],
   "familia": [
+   "abracar",
    "adeu",
    "aplaudir-signants",
    "carta",
@@ -2079,6 +2112,7 @@
    "centre-comercial",
    "estimar",
    "festa",
+   "jardi-de-casa",
    "menjar",
    "muntanya",
    "museu",
@@ -2087,6 +2121,7 @@
    "platja",
    "restaurant",
    "supermercat",
+   "veure",
    "viatge"
   ],
   "farina": [
@@ -2109,6 +2144,7 @@
    "fred"
   ],
   "feina": [
+   "acabar",
    "anar",
    "casa"
   ],
@@ -2127,6 +2163,7 @@
   "festa": [
    "amic",
    "anar",
+   "fer",
    "haver-hi"
   ],
   "festa-major": [
@@ -2254,7 +2291,8 @@
   ],
   "gos": [
    "casa",
-   "gros-grossa"
+   "gros-grossa",
+   "parc"
   ],
   "got": [
    "buit-buida"
@@ -2347,7 +2385,8 @@
    "voler"
   ],
   "jardi-de-casa": [
-   "flor"
+   "flor",
+   "menjar"
   ],
   "joc": [
    "jugar",
@@ -2357,6 +2396,7 @@
    "yo"
   ],
   "jugar": [
+   "agradar",
    "voler"
   ],
   "juliol": [
@@ -2509,12 +2549,16 @@
   "menjar": [
    "bo",
    "dolent",
+   "fer",
+   "festa",
+   "nen",
    "voler"
   ],
   "mentida": [
    "no"
   ],
   "mercat": [
+   "anar",
    "carxofa",
    "croqueta",
    "fruita",
@@ -2632,7 +2676,8 @@
    "fer"
   ],
   "nedar": [
-   "agradar"
+   "agradar",
+   "sol"
   ],
   "negre": [
    "agradar",
@@ -2664,9 +2709,11 @@
    "petit-petita"
   ],
   "neteja": [
-   "fer"
+   "fer",
+   "roba"
   ],
   "neu": [
+   "casa",
    "fred",
    "per-tot-arreu"
   ],
@@ -2677,6 +2724,7 @@
    "farmacia",
    "festa",
    "fosc-fosca",
+   "llibre",
    "lluna",
    "poble",
    "yo"
@@ -2814,6 +2862,7 @@
   ],
   "parc": [
    "arbre",
+   "caminar",
    "passejar"
   ],
   "pare": [
@@ -2976,7 +3025,8 @@
   ],
   "poble": [
    "bar",
-   "festa"
+   "festa",
+   "viatge"
   ],
   "policia": [
    "ambulancia",
@@ -3074,7 +3124,8 @@
    "nou"
   ],
   "rentadora": [
-   "comprar"
+   "comprar",
+   "portar"
   ],
   "repetir": [
    "si-us-plau"
@@ -3086,6 +3137,7 @@
    "yo"
   ],
   "roba": [
+   "desar",
    "rentadora"
   ],
   "sabateria": [
@@ -3159,6 +3211,7 @@
    "quant"
   ],
   "signar": [
+   "agradar",
    "aprendre",
    "saber"
   ],
@@ -3176,7 +3229,8 @@
    "llegir"
   ],
   "sol": [
-   "calor"
+   "calor",
+   "mirar"
   ],
   "sopa": [
    "fer",
@@ -3235,6 +3289,7 @@
   ],
   "taula": [
    "a-baix",
+   "fer",
    "plat",
    "sobre-damunt",
    "sota-a-sota"
@@ -3247,6 +3302,7 @@
    "anar"
   ],
   "telefon": [
+   "fotografia",
    "llegir",
    "parlar",
    "perdre",
@@ -3313,6 +3369,7 @@
    "educat-educada"
   ],
   "treballar": [
+   "anar",
    "yo"
   ],
   "tren": [
@@ -3413,6 +3470,7 @@
    "botiga"
   ],
   "venir": [
+   "familia",
    "quan",
    "quan-futur"
   ],
@@ -3436,6 +3494,7 @@
    "voler"
   ],
   "viatge": [
+   "fer",
    "passaport",
    "platja"
   ],
@@ -3664,6 +3723,56 @@
    "viatge",
    "vint",
    "xandall"
+  ],
+  "comprar": [
+   "casa",
+   "voler"
+  ],
+  "desar": [
+   "cotxe",
+   "menjar"
+  ],
+  "llegir": [
+   "agradar",
+   "aprendre"
+  ],
+  "agradar": [
+   "content",
+   "dormir"
+  ],
+  "convidar": [
+   "menjar"
+  ],
+  "acabar": [
+   "casa"
+  ],
+  "nou": [
+   "comprar"
+  ],
+  "quedar-se": [
+   "cafe",
+   "llibre"
+  ],
+  "descansar": [
+   "casa"
+  ],
+  "fer": [
+   "amic",
+   "desar",
+   "familia",
+   "taula"
+  ],
+  "despertar-se": [
+   "cafe"
+  ],
+  "portar": [
+   "planxa"
+  ],
+  "planxa": [
+   "fer"
+  ],
+  "cobrar": [
+   "banc-edifici"
   ]
  },
  "frases": [
@@ -29854,6 +29963,1016 @@
     }
    ],
    "frames_total": 48,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dema-mercat-anar-pa-comprar-casa-venir",
+   "frase": "Demà vaig al mercat, compro pa i vinc a casa",
+   "orden_signos": [
+    "dema",
+    "mercat",
+    "anar",
+    "pa",
+    "comprar",
+    "casa",
+    "venir"
+   ],
+   "glosa": "DEMA MERCAT ANAR PA COMPRAR CASA VENIR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mercat",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "venir",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "avui-casa-neteja-roba-desar-menjar-fer",
+   "frase": "Avui faig la neteja de casa, deso la roba i faig el menjar",
+   "orden_signos": [
+    "avui",
+    "casa",
+    "neteja",
+    "roba",
+    "desar",
+    "menjar",
+    "fer"
+   ],
+   "glosa": "AVUI CASA NETEJA ROBA DESAR MENJAR FER",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "avui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "neteja",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "roba",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "desar",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "nit-llibre-llegir-agradar-dormir",
+   "frase": "De nit m'agrada llegir un llibre i dormir",
+   "orden_signos": [
+    "nit",
+    "llibre",
+    "llegir",
+    "agradar",
+    "dormir"
+   ],
+   "glosa": "NIT LLIBRE LLEGIR AGRADAR DORMIR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "nit",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llibre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llegir",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agradar",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "amic-casa-convidar-menjar-festa-fer",
+   "frase": "Convido l'amic a casa a menjar i fer festa",
+   "orden_signos": [
+    "amic",
+    "casa",
+    "convidar",
+    "menjar",
+    "festa",
+    "fer"
+   ],
+   "glosa": "AMIC CASA CONVIDAR MENJAR FESTA FER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "amic",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "convidar",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "festa",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dema-platja-anar-nedar-sol-mirar",
+   "frase": "Demà anem a la platja a nedar i mirar el sol",
+   "orden_signos": [
+    "dema",
+    "platja",
+    "anar",
+    "nedar",
+    "sol",
+    "mirar"
+   ],
+   "glosa": "DEMA PLATJA ANAR NEDAR SOL MIRAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "platja",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nedar",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "sol",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mirar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "feina-acabar-casa-venir-familia-abracar",
+   "frase": "Quan acabo la feina vinc a casa i abraço la família",
+   "orden_signos": [
+    "feina",
+    "acabar",
+    "casa",
+    "venir",
+    "familia",
+    "abracar"
+   ],
+   "glosa": "FEINA ACABAR CASA VENIR FAMILIA ABRACAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "feina",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "acabar",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "venir",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "abracar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "diners-desar-cotxe-nou-comprar-voler",
+   "frase": "Deso els diners perquè vull comprar un cotxe nou",
+   "orden_signos": [
+    "diners",
+    "desar",
+    "cotxe",
+    "nou",
+    "comprar",
+    "voler"
+   ],
+   "glosa": "DINERS DESAR COTXE NOU COMPRAR VOLER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "diners",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "desar",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cotxe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nou",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comprar",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "avui-pluja-casa-quedar-se-llibre-llegir",
+   "frase": "Avui plou, em quedo a casa llegint un llibre",
+   "orden_signos": [
+    "avui",
+    "pluja",
+    "casa",
+    "quedar-se",
+    "llibre",
+    "llegir"
+   ],
+   "glosa": "AVUI PLUJA CASA QUEDAR-SE LLIBRE LLEGIR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "avui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pluja",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "quedar-se",
+     "archivo": "q.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llibre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llegir",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "metge-anar-descansar-casa-dormir",
+   "frase": "Vaig al metge, descanso a casa i dormo",
+   "orden_signos": [
+    "metge",
+    "anar",
+    "descansar",
+    "casa",
+    "dormir"
+   ],
+   "glosa": "METGE ANAR DESCANSAR CASA DORMIR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "metge",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "descansar",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dormir",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "diumenge-familia-jardi-de-casa-menjar-nen-jugar",
+   "frase": "Diumenge la família menja al jardí de casa i els nens juguen",
+   "orden_signos": [
+    "diumenge",
+    "familia",
+    "jardi-de-casa",
+    "menjar",
+    "nen",
+    "jugar"
+   ],
+   "glosa": "DIUMENGE FAMILIA JARDI-DE-CASA MENJAR NEN JUGAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "diumenge",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jardi-de-casa",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nen",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jugar",
+     "archivo": "j.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "telefon-fotografia-fer-amic-mirar",
+   "frase": "Faig una fotografia amb el telèfon i la miro amb l'amic",
+   "orden_signos": [
+    "telefon",
+    "fotografia",
+    "fer",
+    "amic",
+    "mirar"
+   ],
+   "glosa": "TELEFON FOTOGRAFIA FER AMIC MIRAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "telefon",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fotografia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "amic",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mirar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "escola-estudiar-llibre-llegir-aprendre-voler",
+   "frase": "Estudio a l'escola, llegeixo llibres i vull aprendre",
+   "orden_signos": [
+    "escola",
+    "estudiar",
+    "llibre",
+    "llegir",
+    "aprendre",
+    "voler"
+   ],
+   "glosa": "ESCOLA ESTUDIAR LLIBRE LLEGIR APRENDRE VOLER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "escola",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "estudiar",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llibre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llegir",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "aprendre",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "voler",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dema-despertar-se-cafe-beure-treballar-anar",
+   "frase": "Demà em desperto, bec cafè i vaig a treballar",
+   "orden_signos": [
+    "dema",
+    "despertar-se",
+    "cafe",
+    "beure",
+    "treballar",
+    "anar"
+   ],
+   "glosa": "DEMA DESPERTAR-SE CAFE BEURE TREBALLAR ANAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "despertar-se",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "beure",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "treballar",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "gos-parc-caminar-jugar-agradar",
+   "frase": "M'agrada caminar amb el gos i jugar al parc",
+   "orden_signos": [
+    "gos",
+    "parc",
+    "caminar",
+    "jugar",
+    "agradar"
+   ],
+   "glosa": "GOS PARC CAMINAR JUGAR AGRADAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "gos",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "parc",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "caminar",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jugar",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agradar",
+     "archivo": "a.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "estiu-poble-viatge-fer-familia-veure",
+   "frase": "A l'estiu fem un viatge al poble a veure la família",
+   "orden_signos": [
+    "estiu",
+    "poble",
+    "viatge",
+    "fer",
+    "familia",
+    "veure"
+   ],
+   "glosa": "ESTIU POBLE VIATGE FER FAMILIA VEURE",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "estiu",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "poble",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "viatge",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "veure",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "aprendre-signar-agradar-content",
+   "frase": "M'agrada aprendre a signar i estic content",
+   "orden_signos": [
+    "aprendre",
+    "signar",
+    "agradar",
+    "content"
+   ],
+   "glosa": "APRENDRE SIGNAR AGRADAR CONTENT",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 4,
+   "palabras": [
+    {
+     "palabra": "aprendre",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "signar",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "agradar",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "content",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 96,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "avui-roba-rentadora-portar-planxa-fer-desar",
+   "frase": "Avui porto la roba a la rentadora, faig la planxa i la deso",
+   "orden_signos": [
+    "avui",
+    "roba",
+    "rentadora",
+    "portar",
+    "planxa",
+    "fer",
+    "desar"
+   ],
+   "glosa": "AVUI ROBA RENTADORA PORTAR PLANXA FER DESAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "avui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "roba",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "rentadora",
+     "archivo": "r.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "portar",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "planxa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "desar",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cuina-menjar-fer-taula-fer",
+   "frase": "A la cuina faig el menjar i faig la taula",
+   "orden_signos": [
+    "cuina",
+    "menjar",
+    "fer",
+    "taula",
+    "fer"
+   ],
+   "glosa": "CUINA MENJAR FER TAULA FER",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "cuina",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "taula",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fer",
+     "archivo": "f.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "diners-cobrar-banc-edifici-anar-desar",
+   "frase": "Cobro els diners, vaig al banc i els deso",
+   "orden_signos": [
+    "diners",
+    "cobrar",
+    "banc-edifici",
+    "anar",
+    "desar"
+   ],
+   "glosa": "DINERS COBRAR BANC-EDIFICI ANAR DESAR",
+   "gramatica": "Objecte abans del verb (SOV); el verb al final.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 5,
+   "palabras": [
+    {
+     "palabra": "diners",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cobrar",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "banc-edifici",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "anar",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "desar",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 120,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dema-neu-casa-quedar-se-cafe-beure",
+   "frase": "Demà nevarà, em quedo a casa bevent cafè",
+   "orden_signos": [
+    "dema",
+    "neu",
+    "casa",
+    "quedar-se",
+    "cafe",
+    "beure"
+   ],
+   "glosa": "DEMA NEU CASA QUEDAR-SE CAFE BEURE",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "neu",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "quedar-se",
+     "archivo": "q.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cafe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "beure",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
    "video": null,
    "puntos": null
   }
