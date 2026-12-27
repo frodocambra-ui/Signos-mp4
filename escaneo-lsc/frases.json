@@ -12,13 +12,14 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 916,
+ "n_frases": 936,
  "vocabulario": [
   "a-baix",
   "a-dalt",
   "a-poc-a-poc",
   "a-prop",
   "a-veure",
+  "abans",
   "abans-d-ahir",
   "abella",
   "abracar",
@@ -91,6 +92,7 @@
   "aplaudir-signants",
   "aprendre",
   "apunts",
+  "ara",
   "arbre",
   "armari",
   "armari-de-cuina",
@@ -1038,6 +1040,7 @@
   "a-baix",
   "a-dalt",
   "a-poc-a-poc",
+  "abans",
   "abans-d-ahir",
   "abric",
   "abril",
@@ -1060,6 +1063,7 @@
   "aniversari-festa",
   "anxova",
   "aprendre",
+  "ara",
   "arbre",
   "artista",
   "ase",
@@ -1411,6 +1415,10 @@
    "natacio"
   ],
   "ahir": [
+   "dinar",
+   "llibre",
+   "mar",
+   "pa",
    "yo"
   ],
   "aigua": [
@@ -1610,7 +1618,11 @@
    "auriculars",
    "casa",
    "colze",
+   "dinar",
+   "llibre",
+   "mar",
    "millor",
+   "pa",
    "pitjor",
    "pluja",
    "portatil",
@@ -2031,6 +2043,7 @@
    "avinguda",
    "helicopter",
    "parada-de-tramvia",
+   "viatjar",
    "viure"
   ],
   "classe": [
@@ -2167,13 +2180,17 @@
   "dema": [
    "calor",
    "despertar-se",
+   "dinar",
    "familia",
    "festa",
    "llac",
+   "llibre",
+   "mar",
    "mati",
    "mercat",
    "muntanya",
    "neu",
+   "pa",
    "platja",
    "tranquil",
    "yo",
@@ -2196,8 +2213,10 @@
    "aixecar-se"
   ],
   "despres": [
+   "carta",
    "dinar",
-   "feina"
+   "feina",
+   "festa"
   ],
   "detergent": [
    "rentadora"
@@ -2230,6 +2249,7 @@
    "tennis"
   ],
   "dinar": [
+   "cuinar",
    "nosaltres",
    "yo"
   ],
@@ -2542,6 +2562,7 @@
   "festa": [
    "amic",
    "anar",
+   "ballar",
    "ballari",
    "bombo",
    "brac-de-gitano",
@@ -2630,6 +2651,7 @@
    "jugar"
   ],
   "futur": [
+   "ciutat",
    "yo"
   ],
   "gall": [
@@ -2912,6 +2934,7 @@
    "canya-de-pescar",
    "mariner",
    "navegar",
+   "nedar",
    "observar",
    "peix",
    "pescador",
@@ -3294,6 +3317,7 @@
    "fuet",
    "llet",
    "melmelada",
+   "menjar",
    "pernil",
    "prou",
    "tallar",
@@ -3371,7 +3395,8 @@
    "fer-falta"
   ],
   "passat": [
-   "any"
+   "any",
+   "ciutat"
   ],
   "passeig": [
    "parada-de-taxi"
@@ -3545,6 +3570,7 @@
    "fer"
   ],
   "present": [
+   "carta",
    "yo"
   ],
   "pressec": [
@@ -5105,6 +5131,13 @@
   ],
   "vela": [
    "barca"
+  ],
+  "abans": [
+   "carta",
+   "festa"
+  ],
+  "ara": [
+   "festa"
   ]
  },
  "frases": [
@@ -39795,6 +39828,686 @@
     }
    ],
    "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ahir-pa-menjar",
+   "frase": "Ahir vaig menjar pa",
+   "orden_signos": [
+    "ahir",
+    "pa",
+    "menjar"
+   ],
+   "glosa": "AHIR PA MENJAR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "ahir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "avui-pa-menjar",
+   "frase": "Avui menjo pa",
+   "orden_signos": [
+    "avui",
+    "pa",
+    "menjar"
+   ],
+   "glosa": "AVUI PA MENJAR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "avui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dema-pa-menjar",
+   "frase": "Demà menjaré pa",
+   "orden_signos": [
+    "dema",
+    "pa",
+    "menjar"
+   ],
+   "glosa": "DEMA PA MENJAR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pa",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ahir-llibre-llegir",
+   "frase": "Ahir vaig llegir un llibre",
+   "orden_signos": [
+    "ahir",
+    "llibre",
+    "llegir"
+   ],
+   "glosa": "AHIR LLIBRE LLEGIR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "ahir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llibre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llegir",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "avui-llibre-llegir",
+   "frase": "Avui llegeixo un llibre",
+   "orden_signos": [
+    "avui",
+    "llibre",
+    "llegir"
+   ],
+   "glosa": "AVUI LLIBRE LLEGIR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "avui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llibre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llegir",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dema-llibre-llegir",
+   "frase": "Demà llegiré un llibre",
+   "orden_signos": [
+    "dema",
+    "llibre",
+    "llegir"
+   ],
+   "glosa": "DEMA LLIBRE LLEGIR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llibre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llegir",
+     "archivo": "l.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ahir-mar-nedar",
+   "frase": "Ahir vaig nedar al mar",
+   "orden_signos": [
+    "ahir",
+    "mar",
+    "nedar"
+   ],
+   "glosa": "AHIR MAR NEDAR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "ahir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mar",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nedar",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "avui-mar-nedar",
+   "frase": "Avui nedo al mar",
+   "orden_signos": [
+    "avui",
+    "mar",
+    "nedar"
+   ],
+   "glosa": "AVUI MAR NEDAR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "avui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mar",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nedar",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dema-mar-nedar",
+   "frase": "Demà nedaré al mar",
+   "orden_signos": [
+    "dema",
+    "mar",
+    "nedar"
+   ],
+   "glosa": "DEMA MAR NEDAR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mar",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nedar",
+     "archivo": "n.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ahir-dinar-cuinar",
+   "frase": "Ahir vaig cuinar el dinar",
+   "orden_signos": [
+    "ahir",
+    "dinar",
+    "cuinar"
+   ],
+   "glosa": "AHIR DINAR CUINAR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "ahir",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dinar",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cuinar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "avui-dinar-cuinar",
+   "frase": "Avui cuino el dinar",
+   "orden_signos": [
+    "avui",
+    "dinar",
+    "cuinar"
+   ],
+   "glosa": "AVUI DINAR CUINAR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "avui",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dinar",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cuinar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "dema-dinar-cuinar",
+   "frase": "Demà cuinaré el dinar",
+   "orden_signos": [
+    "dema",
+    "dinar",
+    "cuinar"
+   ],
+   "glosa": "DEMA DINAR CUINAR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "dema",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "dinar",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cuinar",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "abans-carta-escriure",
+   "frase": "Abans vaig escriure una carta",
+   "orden_signos": [
+    "abans",
+    "carta",
+    "escriure"
+   ],
+   "glosa": "ABANS CARTA ESCRIURE",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "abans",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "carta",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escriure",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "present-carta-escriure",
+   "frase": "Ara escric una carta",
+   "orden_signos": [
+    "present",
+    "carta",
+    "escriure"
+   ],
+   "glosa": "PRESENT CARTA ESCRIURE",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "present",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "carta",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escriure",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "despres-carta-escriure",
+   "frase": "Després escriuré una carta",
+   "orden_signos": [
+    "despres",
+    "carta",
+    "escriure"
+   ],
+   "glosa": "DESPRES CARTA ESCRIURE",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "despres",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "carta",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escriure",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "abans-festa-ballar",
+   "frase": "Abans vaig ballar a la festa",
+   "orden_signos": [
+    "abans",
+    "festa",
+    "ballar"
+   ],
+   "glosa": "ABANS FESTA BALLAR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "abans",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "festa",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ballar",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "ara-festa-ballar",
+   "frase": "Ara ballo a la festa",
+   "orden_signos": [
+    "ara",
+    "festa",
+    "ballar"
+   ],
+   "glosa": "ARA FESTA BALLAR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "ara",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "festa",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ballar",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "despres-festa-ballar",
+   "frase": "Després ballaré a la festa",
+   "orden_signos": [
+    "despres",
+    "festa",
+    "ballar"
+   ],
+   "glosa": "DESPRES FESTA BALLAR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "despres",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "festa",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ballar",
+     "archivo": "b.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "passat-ciutat-viatjar",
+   "frase": "En el passat vaig viatjar a la ciutat",
+   "orden_signos": [
+    "passat",
+    "ciutat",
+    "viatjar"
+   ],
+   "glosa": "PASSAT CIUTAT VIATJAR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "passat",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ciutat",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "viatjar",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "futur-ciutat-viatjar",
+   "frase": "En el futur viatjaré a la ciutat",
+   "orden_signos": [
+    "futur",
+    "ciutat",
+    "viatjar"
+   ],
+   "glosa": "FUTUR CIUTAT VIATJAR",
+   "gramatica": "Temps primer (passat/present/futur), després objecte o lloc i verb al final.",
+   "tema": "temps-passat-present-futur",
+   "origen": "curada",
+   "n_signos": 3,
+   "palabras": [
+    {
+     "palabra": "futur",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "ciutat",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "viatjar",
+     "archivo": "v.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 72,
    "video": null,
    "puntos": null
   }
