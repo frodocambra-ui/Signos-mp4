@@ -12,7 +12,7 @@
   "Interrogatiu al final, amb expressió facial de pregunta.",
   "Subjecte (jo) per assenyalament, sense signe propi; verb al final."
  ],
- "n_frases": 876,
+ "n_frases": 896,
  "vocabulario": [
   "a-baix",
   "a-dalt",
@@ -32,6 +32,7 @@
   "administrar",
   "adormit",
   "adquirir",
+  "advocat",
   "aeroport",
   "afectuos-afectuosa",
   "afilar",
@@ -90,6 +91,7 @@
   "apunts",
   "arbre",
   "armari",
+  "armari-de-cuina",
   "armilla",
   "arquitecte",
   "arracades",
@@ -133,6 +135,7 @@
   "bar",
   "barat-barata",
   "barba",
+  "barca",
   "barra-de-pa",
   "barret",
   "barri",
@@ -187,6 +190,7 @@
   "cafetera",
   "cafeteria",
   "caixa",
+  "caixer",
   "calaix",
   "calamar",
   "calces",
@@ -257,6 +261,7 @@
   "clar-clara",
   "classe",
   "clavar",
+  "client",
   "cloissa",
   "coberts",
   "cobrar",
@@ -292,6 +297,7 @@
   "cortina",
   "cosi",
   "cosir",
+  "costa",
   "cotxe",
   "cotxet",
   "covard-covarda",
@@ -423,6 +429,7 @@
   "fanal",
   "far",
   "farina",
+  "farmaceutic",
   "farmacia",
   "febre",
   "febrer",
@@ -459,7 +466,9 @@
   "fruita",
   "fruiteria",
   "fuet",
+  "fum",
   "furgoneta",
+  "fuster",
   "futbol",
   "futur",
   "gall",
@@ -498,6 +507,7 @@
   "guix",
   "ham",
   "hamburguesa",
+  "handbol",
   "haver-hi",
   "helicopter",
   "hivern",
@@ -517,6 +527,8 @@
   "internet",
   "jaqueta",
   "jardi-de-casa",
+  "jardi-public",
+  "jardiner",
   "joc",
   "joieria",
   "jove",
@@ -540,12 +552,14 @@
   "llencar",
   "llencol",
   "llentia",
+  "lleo",
   "llet",
   "lleuger-lleugera",
   "llibre",
   "llibreria",
   "llibreta",
   "llit",
+  "llum-de-sostre",
   "llum-de-taula",
   "llumins",
   "lluna",
@@ -571,10 +585,12 @@
   "marc",
   "mare",
   "mareig",
+  "mariner",
   "marisc",
   "masia",
   "mati",
   "matinada",
+  "mecanic",
   "medecina",
   "medusa",
   "mel",
@@ -617,6 +633,7 @@
   "musclo",
   "museu",
   "musica",
+  "mussol",
   "nadal",
   "nadar",
   "nado",
@@ -669,6 +686,8 @@
   "pages",
   "pal-de-fregar",
   "paleta",
+  "palmera",
+  "panet",
   "pantalla",
   "pantalo-o-pantalons",
   "panxa",
@@ -691,6 +710,7 @@
   "passat",
   "passeig",
   "passejar",
+  "pasta",
   "pasta-de-dents",
   "pastanaga",
   "pastis",
@@ -699,6 +719,7 @@
   "patata",
   "pati",
   "patinet",
+  "patins",
   "pebre",
   "pebrot",
   "peix",
@@ -716,6 +737,7 @@
   "persiana",
   "persona",
   "pesat-pesada",
+  "pescador",
   "pescar",
   "pesol",
   "petit-petita",
@@ -824,6 +846,7 @@
   "sant-jordi",
   "sardina",
   "sec-seca",
+  "secretari",
   "segur-segura",
   "semafor",
   "sentiment",
@@ -858,7 +881,9 @@
   "sucre",
   "supermercat",
   "tallar",
+  "tallat",
   "tamboret",
+  "tancar",
   "tancat-tancada",
   "tarda",
   "tardor",
@@ -867,6 +892,7 @@
   "tassa",
   "taula",
   "tauleta",
+  "tauro",
   "taxi",
   "teatre",
   "teclat",
@@ -880,10 +906,12 @@
   "tetera",
   "texans",
   "tia",
+  "tigre",
   "timbre",
   "timid-timida",
   "tiquet",
   "tisores",
+  "tobogan",
   "tocar",
   "tomaquet",
   "tonyina",
@@ -923,11 +951,13 @@
   "urgencia",
   "vaca",
   "vacances",
+  "vacuna",
   "vaixell",
   "valent-valenta",
   "vambes",
   "vedella",
   "vei",
+  "veler",
   "vell-home",
   "vell-vella-cosa",
   "vella-dona",
@@ -942,6 +972,7 @@
   "vermell",
   "vespre",
   "veure",
+  "vi-negre",
   "viatge",
   "viatjar",
   "videojoc",
@@ -950,6 +981,7 @@
   "visita",
   "viure",
   "volar",
+  "volca",
   "voler",
   "vomit",
   "vorera",
@@ -1126,6 +1158,7 @@
   "internet",
   "jaqueta",
   "jardi-de-casa",
+  "jardi-public",
   "joc",
   "joieria",
   "juliol",
@@ -1472,7 +1505,9 @@
   "arbre": [
    "al-voltant",
    "enfilar-se",
-   "gran"
+   "gran",
+   "plantar",
+   "volar"
   ],
   "armari": [
    "desar",
@@ -1593,6 +1628,7 @@
   ],
   "beure": [
    "crema-catalana",
+   "familia",
    "treballar",
    "voler"
   ],
@@ -1666,6 +1702,7 @@
    "acampar",
    "caminar",
    "esquirol",
+   "mussol",
    "papallona",
    "passejar"
   ],
@@ -1683,6 +1720,7 @@
    "aliments",
    "anar",
    "anar-a-buscar",
+   "caixer",
    "obert-oberta"
   ],
   "brac": [
@@ -1816,7 +1854,8 @@
    "cotxe",
    "fanal",
    "furgoneta",
-   "llarg-llarga"
+   "llarg-llarga",
+   "mecanic"
   ],
   "carretera": [
    "cotxe"
@@ -1858,6 +1897,7 @@
    "familia",
    "feinejar",
    "fora",
+   "fuster",
    "home",
    "lampista",
    "lleig-lletja",
@@ -2021,6 +2061,7 @@
    "accident",
    "aturar",
    "aturar-se",
+   "capo",
    "car-cara",
    "carrer",
    "casa",
@@ -2046,6 +2087,7 @@
    "comprar"
   ],
   "cuina": [
+   "armari-de-cuina",
    "calamar",
    "capsa",
    "cuinar",
@@ -2184,6 +2226,7 @@
    "esqui",
    "familia",
    "futbol",
+   "handbol",
    "mati",
    "tennis"
   ],
@@ -2345,6 +2388,7 @@
   ],
   "estiu": [
    "calor",
+   "costa",
    "mar",
    "platja",
    "poble",
@@ -2400,7 +2444,8 @@
    "seure",
    "supermercat",
    "veure",
-   "viatge"
+   "viatge",
+   "xerrar"
   ],
   "farina": [
    "fer"
@@ -2423,6 +2468,7 @@
   ],
   "feina": [
    "acabar",
+   "advocat",
    "anar",
    "arquitecte",
    "casa",
@@ -2430,7 +2476,8 @@
    "diners",
    "escriptori",
    "factura",
-   "fotocopiadora"
+   "fotocopiadora",
+   "secretari"
   ],
   "fer-falta": [
    "ajudar"
@@ -2451,7 +2498,8 @@
    "cava",
    "desitjar",
    "fer",
-   "haver-hi"
+   "haver-hi",
+   "vi-negre"
   ],
   "festa-major": [
    "musica"
@@ -2650,6 +2698,7 @@
   "hospital": [
    "casa",
    "comptagotes",
+   "farmaceutic",
    "mare",
    "on",
    "portar",
@@ -2700,6 +2749,7 @@
    "content",
    "foc",
    "mare",
+   "observar",
    "voler"
   ],
   "juliol": [
@@ -2809,8 +2859,12 @@
   "mar": [
    "anar",
    "canya-de-pescar",
+   "mariner",
    "navegar",
+   "observar",
    "peix",
+   "pescador",
+   "tauro",
    "vaixell"
   ],
   "marc": [
@@ -2842,6 +2896,7 @@
    "parc",
    "raspall",
    "raspall-de-dents",
+   "tallat",
    "tetera",
    "yo"
   ],
@@ -2978,7 +3033,8 @@
    "bolet",
    "bosc",
    "llamp",
-   "viatjar"
+   "viatjar",
+   "volca"
   ],
   "museu": [
    "entregar",
@@ -3033,7 +3089,8 @@
    "petit-petita",
    "por",
    "regalar",
-   "salsitxa"
+   "salsitxa",
+   "tobogan"
   ],
   "nena": [
    "curios-curiosa",
@@ -3075,6 +3132,7 @@
    "llanterna",
    "llar-de-foc",
    "llibre",
+   "llum-de-sostre",
    "lluna",
    "poble",
    "yo"
@@ -3224,7 +3282,8 @@
    "cotxet",
    "gronxador",
    "passejar",
-   "patinet"
+   "patinet",
+   "patins"
   ],
   "pare": [
    "germa",
@@ -4286,19 +4345,24 @@
    "familia",
    "llibre",
    "marisc",
-   "mirar"
+   "mirar",
+   "pasta",
+   "tancar"
   ],
   "marisc": [
    "cuinar"
   ],
   "zoo": [
    "cocodril",
+   "lleo",
    "ocell"
   ],
   "observar": [
    "caminar",
+   "carta",
    "casa",
    "content",
+   "descansar",
    "jugar",
    "nen",
    "por",
@@ -4389,8 +4453,10 @@
    "vaixell"
   ],
   "navegar": [
+   "escapar",
    "mar",
-   "observar"
+   "observar",
+   "peix"
   ],
   "arquitecte": [
    "oficina"
@@ -4599,7 +4665,8 @@
   "prendre": [
    "barra-de-pa",
    "descansar",
-   "esmorzar"
+   "esmorzar",
+   "panet"
   ],
   "cotxet": [
    "nen"
@@ -4735,7 +4802,8 @@
    "pantalla"
   ],
   "participar": [
-   "empat"
+   "empat",
+   "jugar"
   ],
   "empat": [
    "content"
@@ -4751,6 +4819,108 @@
   ],
   "escapar": [
    "descansar"
+  ],
+  "armari-de-cuina": [
+   "obrir"
+  ],
+  "pasta": [
+   "cuinar"
+  ],
+  "llum-de-sostre": [
+   "obrir"
+  ],
+  "tallat": [
+   "prendre"
+  ],
+  "panet": [
+   "menjar"
+  ],
+  "vi-negre": [
+   "beure"
+  ],
+  "advocat": [
+   "client"
+  ],
+  "client": [
+   "diners",
+   "observar"
+  ],
+  "caixer": [
+   "client"
+  ],
+  "fuster": [
+   "porta"
+  ],
+  "tancar": [
+   "descansar"
+  ],
+  "jardi-public": [
+   "jardiner"
+  ],
+  "jardiner": [
+   "arbre"
+  ],
+  "plantar": [
+   "nen"
+  ],
+  "mariner": [
+   "navegar",
+   "veler"
+  ],
+  "veler": [
+   "navegar"
+  ],
+  "pescador": [
+   "barca"
+  ],
+  "barca": [
+   "mariner",
+   "peix"
+  ],
+  "secretari": [
+   "carta"
+  ],
+  "mecanic": [
+   "cotxe"
+  ],
+  "farmaceutic": [
+   "vacuna"
+  ],
+  "vacuna": [
+   "nen"
+  ],
+  "handbol": [
+   "amic"
+  ],
+  "patins": [
+   "nen"
+  ],
+  "tobogan": [
+   "jugar"
+  ],
+  "lleo": [
+   "tigre"
+  ],
+  "tigre": [
+   "nen"
+  ],
+  "mussol": [
+   "arbre"
+  ],
+  "tauro": [
+   "barca"
+  ],
+  "volca": [
+   "fum"
+  ],
+  "fum": [
+   "observar"
+  ],
+  "costa": [
+   "palmera"
+  ],
+  "palmera": [
+   "mar"
   ]
  },
  "frases": [
@@ -37267,6 +37437,1082 @@
     {
      "palabra": "descansar",
      "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "cuina-armari-de-cuina-obrir-pasta-cuinar-menjar",
+   "frase": "A la cuina obro l'armari de cuina, cuino la pasta i menjo",
+   "orden_signos": [
+    "cuina",
+    "armari-de-cuina",
+    "obrir",
+    "pasta",
+    "cuinar",
+    "menjar"
+   ],
+   "glosa": "CUINA ARMARI-DE-CUINA OBRIR PASTA CUINAR MENJAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "cuina",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "armari-de-cuina",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "obrir",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pasta",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cuinar",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "nit-llum-de-sostre-obrir-llibre-llegir-descansar",
+   "frase": "De nit obro el llum de sostre, llegeixo un llibre i descanso",
+   "orden_signos": [
+    "nit",
+    "llum-de-sostre",
+    "obrir",
+    "llibre",
+    "llegir",
+    "descansar"
+   ],
+   "glosa": "NIT LLUM-DE-SOSTRE OBRIR LLIBRE LLEGIR DESCANSAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "nit",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llum-de-sostre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "obrir",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llibre",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "llegir",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "descansar",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mati-tallat-prendre-panet-menjar-treballar",
+   "frase": "Al matí prenc un tallat, menjo un panet i treballo",
+   "orden_signos": [
+    "mati",
+    "tallat",
+    "prendre",
+    "panet",
+    "menjar",
+    "treballar"
+   ],
+   "glosa": "MATI TALLAT PRENDRE PANET MENJAR TREBALLAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "mati",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tallat",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "prendre",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "panet",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "treballar",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "festa-vi-negre-beure-familia-xerrar-content",
+   "frase": "A la festa bevem vi negre, la família xerra i està contenta",
+   "orden_signos": [
+    "festa",
+    "vi-negre",
+    "beure",
+    "familia",
+    "xerrar",
+    "content"
+   ],
+   "glosa": "FESTA VI-NEGRE BEURE FAMILIA XERRAR CONTENT",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "festa",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vi-negre",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "beure",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "familia",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "xerrar",
+     "archivo": "x.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "content",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "feina-advocat-client-observar-carta-guardar",
+   "frase": "A la feina l'advocat observa el client i desa la carta",
+   "orden_signos": [
+    "feina",
+    "advocat",
+    "client",
+    "observar",
+    "carta",
+    "guardar"
+   ],
+   "glosa": "FEINA ADVOCAT CLIENT OBSERVAR CARTA GUARDAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "feina",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "advocat",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "client",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "observar",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "carta",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "guardar",
+     "archivo": "g.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "botiga-caixer-client-diners-comptar-pagar",
+   "frase": "A la botiga el caixer compta els diners i el client paga",
+   "orden_signos": [
+    "botiga",
+    "caixer",
+    "client",
+    "diners",
+    "comptar",
+    "pagar"
+   ],
+   "glosa": "BOTIGA CAIXER CLIENT DINERS COMPTAR PAGAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "botiga",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "caixer",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "client",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "diners",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "comptar",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pagar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "casa-fuster-porta-obrir-tancar-descansar",
+   "frase": "A casa el fuster obre la porta, la tanca i descansa",
+   "orden_signos": [
+    "casa",
+    "fuster",
+    "porta",
+    "obrir",
+    "tancar",
+    "descansar"
+   ],
+   "glosa": "CASA FUSTER PORTA OBRIR TANCAR DESCANSAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fuster",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "porta",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "obrir",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tancar",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "descansar",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "jardi-public-jardiner-arbre-plantar-nen-observar",
+   "frase": "Al jardí públic el jardiner planta un arbre i el nen l'observa",
+   "orden_signos": [
+    "jardi-public",
+    "jardiner",
+    "arbre",
+    "plantar",
+    "nen",
+    "observar"
+   ],
+   "glosa": "JARDI-PUBLIC JARDINER ARBRE PLANTAR NEN OBSERVAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "jardi-public",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jardiner",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "arbre",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "plantar",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nen",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "observar",
+     "archivo": "o.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mar-mariner-veler-navegar-peix-pescar",
+   "frase": "Al mar el mariner navega amb el veler i pesca peix",
+   "orden_signos": [
+    "mar",
+    "mariner",
+    "veler",
+    "navegar",
+    "peix",
+    "pescar"
+   ],
+   "glosa": "MAR MARINER VELER NAVEGAR PEIX PESCAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "mar",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mariner",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "veler",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "navegar",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "peix",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pescar",
+     "archivo": "p.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mar-pescador-barca-peix-pescar-cuina-menjar",
+   "frase": "Al mar el pescador pesca peix des de la barca i el menja a la cuina",
+   "orden_signos": [
+    "mar",
+    "pescador",
+    "barca",
+    "peix",
+    "pescar",
+    "cuina",
+    "menjar"
+   ],
+   "glosa": "MAR PESCADOR BARCA PEIX PESCAR CUINA MENJAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "mar",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pescador",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "barca",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "peix",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "pescar",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cuina",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "menjar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "feina-secretari-carta-imprimir-guardar-treballar",
+   "frase": "A la feina el secretari imprimeix la carta, la desa i treballa",
+   "orden_signos": [
+    "feina",
+    "secretari",
+    "carta",
+    "imprimir",
+    "guardar",
+    "treballar"
+   ],
+   "glosa": "FEINA SECRETARI CARTA IMPRIMIR GUARDAR TREBALLAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "feina",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "secretari",
+     "archivo": "s.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "carta",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "imprimir",
+     "archivo": "i.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "guardar",
+     "archivo": "g.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "treballar",
+     "archivo": "t.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "carrer-mecanic-cotxe-capo-obrir-mirar",
+   "frase": "Al carrer el mecànic obre el capó del cotxe i el mira",
+   "orden_signos": [
+    "carrer",
+    "mecanic",
+    "cotxe",
+    "capo",
+    "obrir",
+    "mirar"
+   ],
+   "glosa": "CARRER MECANIC COTXE CAPO OBRIR MIRAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "carrer",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mecanic",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "cotxe",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "capo",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "obrir",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mirar",
+     "archivo": "m.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "hospital-farmaceutic-vacuna-nen-observar-descansar",
+   "frase": "A l'hospital el farmacèutic observa la vacuna, el nen descansa",
+   "orden_signos": [
+    "hospital",
+    "farmaceutic",
+    "vacuna",
+    "nen",
+    "observar",
+    "descansar"
+   ],
+   "glosa": "HOSPITAL FARMACEUTIC VACUNA NEN OBSERVAR DESCANSAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "hospital",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "farmaceutic",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "vacuna",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nen",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "observar",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "descansar",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "diumenge-handbol-amic-participar-jugar-content-xerrar",
+   "frase": "Diumenge participo a l'handbol amb l'amic, juguem, estem contents i xerrem",
+   "orden_signos": [
+    "diumenge",
+    "handbol",
+    "amic",
+    "participar",
+    "jugar",
+    "content",
+    "xerrar"
+   ],
+   "glosa": "DIUMENGE HANDBOL AMIC PARTICIPAR JUGAR CONTENT XERRAR",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "diumenge",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "handbol",
+     "archivo": "h.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "amic",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "participar",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jugar",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "content",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "xerrar",
+     "archivo": "x.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "parc-patins-nen-tobogan-jugar-observar-content",
+   "frase": "Al parc el nen juga amb els patins i el tobogan, l'observo i està content",
+   "orden_signos": [
+    "parc",
+    "patins",
+    "nen",
+    "tobogan",
+    "jugar",
+    "observar",
+    "content"
+   ],
+   "glosa": "PARC PATINS NEN TOBOGAN JUGAR OBSERVAR CONTENT",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "parc",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "patins",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nen",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tobogan",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "jugar",
+     "archivo": "j.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "observar",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "content",
+     "archivo": "c.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "zoo-lleo-tigre-nen-observar-por-escapar",
+   "frase": "Al zoo el nen observa el lleó i el tigre, té por i escapa",
+   "orden_signos": [
+    "zoo",
+    "lleo",
+    "tigre",
+    "nen",
+    "observar",
+    "por",
+    "escapar"
+   ],
+   "glosa": "ZOO LLEO TIGRE NEN OBSERVAR POR ESCAPAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "zoo",
+     "archivo": "z.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "lleo",
+     "archivo": "l.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tigre",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nen",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "observar",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "por",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escapar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "bosc-mussol-arbre-volar-nen-observar",
+   "frase": "Al bosc el mussol vola a l'arbre i el nen l'observa",
+   "orden_signos": [
+    "bosc",
+    "mussol",
+    "arbre",
+    "volar",
+    "nen",
+    "observar"
+   ],
+   "glosa": "BOSC MUSSOL ARBRE VOLAR NEN OBSERVAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "bosc",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mussol",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "arbre",
+     "archivo": "a.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "volar",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "nen",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "observar",
+     "archivo": "o.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "mar-tauro-barca-mariner-navegar-escapar",
+   "frase": "Al mar el tauró és a prop de la barca, el mariner navega i escapa",
+   "orden_signos": [
+    "mar",
+    "tauro",
+    "barca",
+    "mariner",
+    "navegar",
+    "escapar"
+   ],
+   "glosa": "MAR TAURO BARCA MARINER NAVEGAR ESCAPAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 6,
+   "palabras": [
+    {
+     "palabra": "mar",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "tauro",
+     "archivo": "t.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "barca",
+     "archivo": "b.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mariner",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "navegar",
+     "archivo": "n.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escapar",
+     "archivo": "e.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 144,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "muntanya-volca-fum-observar-casa-escapar-descansar",
+   "frase": "A la muntanya observo el fum del volcà, escapo a casa i descanso",
+   "orden_signos": [
+    "muntanya",
+    "volca",
+    "fum",
+    "observar",
+    "casa",
+    "escapar",
+    "descansar"
+   ],
+   "glosa": "MUNTANYA VOLCA FUM OBSERVAR CASA ESCAPAR DESCANSAR",
+   "gramatica": "Lloc primer (fons), després la persona (figura); sense verb «ser/estar».",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "muntanya",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "volca",
+     "archivo": "v.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "fum",
+     "archivo": "f.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "observar",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "casa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "escapar",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "descansar",
+     "archivo": "d.json",
+     "n_frames": 24
+    }
+   ],
+   "frames_total": 168,
+   "video": null,
+   "puntos": null
+  },
+  {
+   "id": "estiu-costa-palmera-mar-observar-descansar-content",
+   "frase": "A l'estiu, a la costa, observo la palmera i el mar, descanso i estic content",
+   "orden_signos": [
+    "estiu",
+    "costa",
+    "palmera",
+    "mar",
+    "observar",
+    "descansar",
+    "content"
+   ],
+   "glosa": "ESTIU COSTA PALMERA MAR OBSERVAR DESCANSAR CONTENT",
+   "gramatica": "Temps primer (quan), després la resta.",
+   "tema": "frases-llargues",
+   "origen": "curada",
+   "n_signos": 7,
+   "palabras": [
+    {
+     "palabra": "estiu",
+     "archivo": "e.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "costa",
+     "archivo": "c.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "palmera",
+     "archivo": "p.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "mar",
+     "archivo": "m.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "observar",
+     "archivo": "o.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "descansar",
+     "archivo": "d.json",
+     "n_frames": 24
+    },
+    {
+     "palabra": "content",
+     "archivo": "c.json",
      "n_frames": 24
     }
    ],
