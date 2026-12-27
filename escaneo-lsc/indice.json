@@ -1,1 +1,171 @@
-{"version":"2026-12-27","idioma":"lsc","formato":"palabras con puntos (pose, mano_izq, mano_der, cara, blendshapes) por fotograma, centrados entre hombros (igual que escaneo/ de LSE)","n_palabras":1219,"partes":[{"archivo":"a.json","n":146,"bytes":23194243,"sha1":"39a36e370541"},{"archivo":"b.json","n":71,"bytes":11401892,"sha1":"3ec2ac028d76"},{"archivo":"c.json","n":172,"bytes":22529248,"sha1":"5aa656e81a9a"},{"archivo":"d.json","n":58,"bytes":9257075,"sha1":"5f3eea3af4ae"},{"archivo":"e.json","n":75,"bytes":11971839,"sha1":"67726e67ad88"},{"archivo":"f.json","n":56,"bytes":9341039,"sha1":"c461041bc9ea"},{"archivo":"g.json","n":44,"bytes":7026486,"sha1":"a3277e4bab58"},{"archivo":"h.json","n":14,"bytes":2150881,"sha1":"a806014ff7a7"},{"archivo":"j.json","n":10,"bytes":1608053,"sha1":"b21a8eb7bcdf"},{"archivo":"l.json","n":33,"bytes":5233316,"sha1":"25cf1498f523"},{"archivo":"m.json","n":80,"bytes":12744086,"sha1":"e4d1b078bdf5"},{"archivo":"n.json","n":34,"bytes":5760495,"sha1":"5702d8d7bb8b"},{"archivo":"o.json","n":24,"bytes":3824174,"sha1":"50e01fa2d4ce"},{"archivo":"p.json","n":136,"bytes":21722923,"sha1":"13b33225af67"},{"archivo":"q.json","n":16,"bytes":2550121,"sha1":"45bf705edb08"},{"archivo":"r.json","n":35,"bytes":5562961,"sha1":"23729f49973e"},{"archivo":"s.json","n":66,"bytes":10651954,"sha1":"7013f6e720fb"},{"archivo":"t.json","n":70,"bytes":11215764,"sha1":"1d7029240503"},{"archivo":"u.json","n":10,"bytes":1539829,"sha1":"b6348122afc5"},{"archivo":"v.json","n":37,"bytes":5998531,"sha1":"b413cbbdc67d"},{"archivo":"x.json","n":13,"bytes":2073455,"sha1":"4d9c7a3e98da"},{"archivo":"y.json","n":1,"bytes":140560,"sha1":"52145502ff40"},{"archivo":"i.json","n":12,"bytes":1920356,"sha1":"2611af28c5fe"},{"archivo":"w.json","n":2,"bytes":316020,"sha1":"51572a581c9b"},{"archivo":"k.json","n":1,"bytes":161676,"sha1":"2a21d084d3f1"},{"archivo":"z.json","n":3,"bytes":474287,"sha1":"d4c88dd70461"}],"fallos":[],"frases":{"archivo":"frases.json","n":756,"bytes":548674,"sha1":"0cd8d4321d68"}}
+{
+ "version": "2026-12-27",
+ "idioma": "lsc",
+ "formato": "palabras con puntos (pose, mano_izq, mano_der, cara, blendshapes) por fotograma, centrados entre hombros (igual que escaneo/ de LSE)",
+ "n_palabras": 1279,
+ "partes": [
+  {
+   "archivo": "a.json",
+   "n": 151,
+   "bytes": 19737242,
+   "sha1": "8f8db6eebb0e"
+  },
+  {
+   "archivo": "b.json",
+   "n": 72,
+   "bytes": 9902780,
+   "sha1": "55b2743b00ec"
+  },
+  {
+   "archivo": "c.json",
+   "n": 178,
+   "bytes": 22999821,
+   "sha1": "7ff10585af28"
+  },
+  {
+   "archivo": "d.json",
+   "n": 59,
+   "bytes": 8311418,
+   "sha1": "d3f4c693a00b"
+  },
+  {
+   "archivo": "e.json",
+   "n": 76,
+   "bytes": 9616354,
+   "sha1": "207c09817999"
+  },
+  {
+   "archivo": "f.json",
+   "n": 58,
+   "bytes": 8089813,
+   "sha1": "36200b8c8809"
+  },
+  {
+   "archivo": "g.json",
+   "n": 44,
+   "bytes": 7026486,
+   "sha1": "a3277e4bab58"
+  },
+  {
+   "archivo": "h.json",
+   "n": 15,
+   "bytes": 1914633,
+   "sha1": "36058bcd0d81"
+  },
+  {
+   "archivo": "j.json",
+   "n": 12,
+   "bytes": 1607739,
+   "sha1": "9ab9e9bdc1e6"
+  },
+  {
+   "archivo": "l.json",
+   "n": 38,
+   "bytes": 4604442,
+   "sha1": "4c8112cc9bac"
+  },
+  {
+   "archivo": "m.json",
+   "n": 87,
+   "bytes": 12024611,
+   "sha1": "023f9eac36aa"
+  },
+  {
+   "archivo": "n.json",
+   "n": 34,
+   "bytes": 5760495,
+   "sha1": "5702d8d7bb8b"
+  },
+  {
+   "archivo": "o.json",
+   "n": 26,
+   "bytes": 3342856,
+   "sha1": "07a8764e3749"
+  },
+  {
+   "archivo": "p.json",
+   "n": 144,
+   "bytes": 19101587,
+   "sha1": "dff266db99f5"
+  },
+  {
+   "archivo": "q.json",
+   "n": 16,
+   "bytes": 2550121,
+   "sha1": "45bf705edb08"
+  },
+  {
+   "archivo": "r.json",
+   "n": 38,
+   "bytes": 4535270,
+   "sha1": "6add674018bd"
+  },
+  {
+   "archivo": "s.json",
+   "n": 67,
+   "bytes": 9965031,
+   "sha1": "045a06f847f0"
+  },
+  {
+   "archivo": "t.json",
+   "n": 76,
+   "bytes": 10102431,
+   "sha1": "0c95a930fd2c"
+  },
+  {
+   "archivo": "u.json",
+   "n": 10,
+   "bytes": 1539829,
+   "sha1": "b6348122afc5"
+  },
+  {
+   "archivo": "v.json",
+   "n": 45,
+   "bytes": 6310817,
+   "sha1": "982c386a76dc"
+  },
+  {
+   "archivo": "x.json",
+   "n": 14,
+   "bytes": 1597508,
+   "sha1": "641f6ad4d8f1"
+  },
+  {
+   "archivo": "y.json",
+   "n": 1,
+   "bytes": 140560,
+   "sha1": "52145502ff40"
+  },
+  {
+   "archivo": "i.json",
+   "n": 12,
+   "bytes": 1920356,
+   "sha1": "2611af28c5fe"
+  },
+  {
+   "archivo": "w.json",
+   "n": 2,
+   "bytes": 316020,
+   "sha1": "51572a581c9b"
+  },
+  {
+   "archivo": "k.json",
+   "n": 1,
+   "bytes": 161676,
+   "sha1": "2a21d084d3f1"
+  },
+  {
+   "archivo": "z.json",
+   "n": 3,
+   "bytes": 474287,
+   "sha1": "d4c88dd70461"
+  }
+ ],
+ "fallos": [],
+ "frases": {
+  "archivo": "frases.json",
+  "n": 756,
+  "bytes": 548674,
+  "sha1": "0cd8d4321d68"
+ }
+}
