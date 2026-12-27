@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "lsc-abecedario": 29,
+    "lsc-frases": 189,
+    "lsc-palabras": 1458,
+    "lse-abecedario": 29,
+    "lse-frases": 304,
+    "lse-palabras": 920,
+    "lsf-abecedario": 25,
+    "lsf-palabras": 105,
+    "nelson-lsc-palabras": 55,
+    "nelson-palabras": 94
+  },
+  "errors": [],
+  "warnings": [
+    "lsc-abecedario: 1 nombres no ASCII ['Ç'] (revisar que la URL se codifique bien; la ñ ya hizo perder 19 palabras una vez)",
+    "lse-abecedario: 1 nombres no ASCII ['Ñ'] (revisar que la URL se codifique bien; la ñ ya hizo perder 19 palabras una vez)",
+    "lse-frases: 20 nombres no ASCII ['de-la-mañana', 'domingo-familia-jardin-comer-niño-jugar', 'hora-2-mañana', 'mañana-ir', 'mañana-lluvia']... (revisar que la URL se codifique bien; la ñ ya hizo perder 19 palabras una vez)",
+    "lse-palabras: 19 nombres no ASCII ['año', 'baño', 'cumpleaños', 'cuñada', 'cuñado']... (revisar que la URL se codifique bien; la ñ ya hizo perder 19 palabras una vez)",
+    "lsc-palabras: faltan palabras críticas ['ajuda', 'emergencia', 'velocitat', 'escanejar', 'traduir', 'cercar', 'pausa', 'tornar'] (se deletrearán o no saldrán)",
+    "lsf-palabras: faltan palabras críticas ['de-rien'] (se deletrearán o no saldrán)",
+    "sin carpeta videos/ en el root: no se ha podido contrastar el índice contra las carpetas reales"
+  ],
+  "critical_missing": {
+    "lsc-palabras": [
+      "ajuda",
+      "emergencia",
+      "velocitat",
+      "escanejar",
+      "traduir",
+      "cercar",
+      "pausa",
+      "tornar"
+    ],
+    "lsf-palabras": [
+      "de-rien"
+    ]
+  },
+  "folder_checked": false
+}
