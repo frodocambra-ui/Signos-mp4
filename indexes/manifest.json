@@ -1,12 +1,12 @@
 {
-  "nelson-palabras": 94,
-  "nelson-lsc-palabras": 55,
-  "lse-palabras": 920,
-  "lsc-palabras": 1668,
-  "lsf-palabras": 105,
-  "lse-frases": 304,
-  "lsc-frases": 189,
-  "lse-abecedario": 29,
   "lsc-abecedario": 29,
-  "lsf-abecedario": 25
+  "lsc-frases": 189,
+  "lsc-palabras": 1698,
+  "lse-abecedario": 29,
+  "lse-frases": 304,
+  "lse-palabras": 920,
+  "lsf-abecedario": 25,
+  "lsf-palabras": 105,
+  "nelson-lsc-palabras": 55,
+  "nelson-palabras": 94
 }
