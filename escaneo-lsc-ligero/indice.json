@@ -2,67 +2,67 @@
  "version": "2026-12-27",
  "idioma": "lsc",
  "formato": "ligero: una grabación por palabra (Susan 9:16 si existe), puntos sin cara, pose recortada a 75 números, 2 decimales, JSON minificado en gzip por letra",
- "n_palabras": 1159,
+ "n_palabras": 1219,
  "partes": [
   {
    "archivo": "a.json.gz",
-   "n": 141,
-   "bytes": 823218,
-   "sha1": "f591e0291253"
+   "n": 146,
+   "bytes": 853834,
+   "sha1": "a68d7399accd"
   },
   {
    "archivo": "b.json.gz",
-   "n": 63,
-   "bytes": 372913,
-   "sha1": "7cf120c1f19d"
+   "n": 71,
+   "bytes": 419674,
+   "sha1": "9d323efd0bef"
   },
   {
    "archivo": "c.json.gz",
-   "n": 161,
-   "bytes": 935662,
-   "sha1": "f140d9b7d10e"
+   "n": 172,
+   "bytes": 996782,
+   "sha1": "7134f2264d65"
   },
   {
    "archivo": "d.json.gz",
-   "n": 57,
-   "bytes": 335342,
-   "sha1": "609e80869cb4"
+   "n": 58,
+   "bytes": 341144,
+   "sha1": "15f3becc3539"
   },
   {
    "archivo": "e.json.gz",
-   "n": 65,
-   "bytes": 381046,
-   "sha1": "9af0cd2202b3"
+   "n": 75,
+   "bytes": 439461,
+   "sha1": "dfd45e94f6f5"
   },
   {
    "archivo": "f.json.gz",
-   "n": 51,
-   "bytes": 303612,
-   "sha1": "9578588e0f6c"
+   "n": 56,
+   "bytes": 333362,
+   "sha1": "378f89bc5577"
   },
   {
    "archivo": "g.json.gz",
-   "n": 41,
-   "bytes": 240624,
-   "sha1": "a4dbb95c50ba"
+   "n": 44,
+   "bytes": 257260,
+   "sha1": "d765a02728ce"
   },
   {
    "archivo": "h.json.gz",
-   "n": 12,
-   "bytes": 73973,
-   "sha1": "6c48ef5d74ad"
+   "n": 14,
+   "bytes": 85167,
+   "sha1": "cf039a27efe1"
   },
   {
    "archivo": "i.json.gz",
-   "n": 11,
-   "bytes": 67015,
-   "sha1": "1e26b6f08528"
+   "n": 12,
+   "bytes": 72447,
+   "sha1": "33915f82f698"
   },
   {
    "archivo": "j.json.gz",
-   "n": 8,
-   "bytes": 47903,
-   "sha1": "54a5b6225392"
+   "n": 10,
+   "bytes": 59027,
+   "sha1": "790669c98dc6"
   },
   {
    "archivo": "k.json.gz",
@@ -72,15 +72,15 @@
   },
   {
    "archivo": "l.json.gz",
-   "n": 29,
-   "bytes": 169839,
-   "sha1": "f48eed43c9cb"
+   "n": 33,
+   "bytes": 191671,
+   "sha1": "fedbdb527a88"
   },
   {
    "archivo": "m.json.gz",
-   "n": 78,
-   "bytes": 455300,
-   "sha1": "b66ee53f3d18"
+   "n": 80,
+   "bytes": 466762,
+   "sha1": "2f01fb538a25"
   },
   {
    "archivo": "n.json.gz",
@@ -96,9 +96,9 @@
   },
   {
    "archivo": "p.json.gz",
-   "n": 131,
-   "bytes": 776073,
-   "sha1": "30695f24ae45"
+   "n": 136,
+   "bytes": 804973,
+   "sha1": "e80e1f76a7e1"
   },
   {
    "archivo": "q.json.gz",
@@ -114,9 +114,9 @@
   },
   {
    "archivo": "s.json.gz",
-   "n": 65,
-   "bytes": 377872,
-   "sha1": "ad831f14e0ab"
+   "n": 66,
+   "bytes": 383981,
+   "sha1": "5b3f407f4e45"
   },
   {
    "archivo": "t.json.gz",
