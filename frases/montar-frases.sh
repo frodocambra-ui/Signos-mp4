@@ -53742,3 +53742,9 @@ HHNiZ3AAAAAAcm9sbAAAAAEAAADOAAAAAQAAAGJ1ZHRhAAAAWm1ldGEAAAAAAAAAIWhkbHIAAAAA
 AAAAAG1kaXJhcHBsAAAAAAAAAAAAAAAALWlsc3QAAAAlqXRvbwAAAB1kYXRhAAAAAQAAAABMYXZm
 NjMuMTYuMTAw
 B64
+git config user.name "github-actions[bot]"
+git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+git add 'videos/lsc/palabras/tacte.mp4' 'videos/lsc/palabras/tall.mp4' 'videos/lsc/palabras/taller.mp4' 'videos/lsc/palabras/talo.mp4' 'videos/lsc/palabras/tambor-de-rentadora.mp4'
+git commit -m "Tirada 1 T LSC de Viggle (1/6)" || echo "Sense canvis"
+git pull --rebase origin main
+git push origin HEAD:main
