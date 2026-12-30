@@ -26570,3 +26570,9 @@ xHLYTnhK9RcjDwst6B+Mvulw9E2agCu0WKQeBFl+YUGDVi4EdYk+7qhNzTcfrlL7XKqez6m/FGIJ
 DpL3CfOb7i/dcH+xdGvTg/h3DT0KsLztE95q6QwIG+OFV3UUNvv1yAPtB6Trhn4rRP/Hf/8Prmlb
 wbxtdAA=
 B64
+git config user.name "github-actions[bot]"
+git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+git add 'escaneo-lsc-ligero/a.json.gz'
+git commit -m "Escaneo LSC ampliado 1/9: a" || echo "Sense canvis"
+git pull --rebase origin main
+git push origin HEAD:main
