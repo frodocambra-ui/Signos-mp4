@@ -60089,3 +60089,9 @@ dGEAAAAAAAAAIWhkbHIAAAAAAAAAAG1kaXJhcHBsAAAAAAAAAAAAAAAALWlsc3QAAAAlqXRvbwAA
 AB1kYXRhAAAAAQAAAABMYXZmNjMuMTYuMTAw
 
 B64
+git config user.name "github-actions[bot]"
+git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+git add 'videos/lsc/palabras/transmetre-la-informacio.mp4' 'videos/lsc/palabras/transport.mp4' 'videos/lsc/palabras/transposicio-de-normativa-europea.mp4' 'videos/lsc/palabras/trasplantament.mp4' 'videos/lsc/palabras/traumatoleg.mp4'
+git commit -m "Tiradas 3 y 4 LSC de Viggle (1/11)" || echo "Sense canvis"
+git pull --rebase origin main
+git push origin HEAD:main
